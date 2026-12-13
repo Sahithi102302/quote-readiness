@@ -1,0 +1,55 @@
+{
+  "_about": "The public SAM.gov notice record for this solicitation, as shown on its notice page. Fetched 2026-11-13.",
+  "notice_id": "95f3ea7083d64d4489c3f33fe2974ec9",
+  "url": "https://sam.gov/opp/95f3ea7083d64d4489c3f33fe2974ec9/view",
+  "solicitation_number": "36C26226Q1184",
+  "title": "Q522--Teleradiology Interpretation Services",
+  "notice_type": "Sources Sought",
+  "posted": "2026-07-16T23:26:43+00:00",
+  "response_deadline": "2026-07-27T17:00:00-07:00",
+  "response_deadline_time_zone": "America/Los_Angeles",
+  "set_aside": "SDVOSBC",
+  "naics": [
+    "621512"
+  ],
+  "product_service_code": "Q522",
+  "place_of_performance": {
+    "streetAddress": "Remotely - Contractor designated location"
+  },
+  "contacts": [
+    {
+      "type": "primary",
+      "fullName": "Michael Kahyai",
+      "title": "Contracting Officer",
+      "email": "michael.kahyai@va.gov",
+      "phone": "(951) 601-4540"
+    }
+  ],
+  "description": "Teleradiology Interpretation Services\n\nBoard Certified Radiology Physician Interpretation Services.  The Contractor shall provide comprehensive teleradiology services offering full spectrum specialty and subspecialty interpretations of diagnostic imaging examinations on a 24/7/365 basis.  \n\nA single award IDIQ with a base year and two option years is anticipated; with a Period of Performance to begin between October   December 2026.  Ensure attached Draft PWS is reviewed.  Provide any questions or comments related to the Draft PWS with your submission.  The attached Draft Cost Worksheet outlines the estimated annual amounts and types of interpretations that are needed.  Please include your estimated costs with your submission.",
+  "attachments": [
+    {
+      "name": "Draft PWS Teleradiology Interpretation Services.pdf",
+      "posted": "2026-07-16T23:26:43.99+00:00",
+      "bytes": 470304,
+      "sha256": "b3419c8a2096bfcf3e9aa3f53745676d9b98f6454c40d4278266fdfcc044aa81"
+    },
+    {
+      "name": "Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+      "posted": "2026-07-16T23:26:43.99+00:00",
+      "bytes": 32143,
+      "sha256": "147207f98f4816723c2a31e984c19ab1f1ebb9dd135b06308420baf88db9dea6"
+    },
+    {
+      "name": "Announcment Info Teleradiology Interpretation Services.pdf",
+      "posted": "2026-07-16T23:26:43.99+00:00",
+      "bytes": 86595,
+      "sha256": "72f71874a26c8abc6816ca0df0527d5592176d4bff34893a9c051646f96e4385"
+    },
+    {
+      "name": "36C26226Q1184.docx",
+      "posted": "2026-07-16T23:26:43.99+00:00",
+      "bytes": 15922,
+      "sha256": "353026cf59f125ed11db7e9080ab911c96809ab2728e78bae66bea91b335458a"
+    }
+  ]
+}

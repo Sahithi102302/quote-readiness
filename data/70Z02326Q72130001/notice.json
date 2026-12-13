@@ -1,0 +1,58 @@
+{
+  "_about": "The public SAM.gov notice record for this solicitation, as shown on its notice page. Fetched 2026-11-13.",
+  "notice_id": "c649a408b5f24a8fa2694771845c1697",
+  "url": "https://sam.gov/opp/c649a408b5f24a8fa2694771845c1697/view",
+  "solicitation_number": "70Z02326Q72130001",
+  "title": "Forensic Laptops",
+  "notice_type": "Solicitation",
+  "posted": "2026-09-10T20:36:59+00:00",
+  "response_deadline": "2026-09-11T13:00:00-04:00",
+  "response_deadline_time_zone": "America/New_York",
+  "set_aside": "SBA",
+  "naics": [
+    "449210"
+  ],
+  "product_service_code": "7E20",
+  "place_of_performance": {},
+  "contacts": [
+    {
+      "type": "primary",
+      "fullName": "KIYA YOUNG",
+      "email": "KIYA.A.YOUNG@USCG.MIL",
+      "phone": "5716073444"
+    },
+    {
+      "type": "secondary",
+      "fullName": "Wendy Paulo",
+      "email": "wendy.l.paulo@uscg.mil",
+      "phone": "5716089799"
+    }
+  ],
+  "description": "Amemdment 1:  Amendment 0001 is issued to provide the Government’s responses to vendor questions received for RFQ No. 70Z02326Q72110005, clarify the controlling RFQ number for quotation submissions, and clarify that offerors may correct formulas in Attachment 2, Pricing Schedule. All other terms and conditions remain unchanged.\n\nThis is a combined synopsis/solicitation for commercial products or commercial services prepared in \n\naccordance with the format in FAR subpart 12.6, as supplemented with additional information \n\nincluded in this notice. This announcement constitutes the only solicitation. Quotations are being \n\nrequested, and a written solicitation will not be issued.\n\nThe solicitation is issued as Request for Quotation (RFQ) No. 70Z02326Q72110005. The United \n\nStates Coast Guard (USCG), Office of Contracts Support, invites your company to submit a \n\nquotation.\n\nThe solicitation document, incorporated clauses, and provisions are those in effect through Federal \n\nAcquisition Circular 2026-01.\n\nThis RFQ is a Small Business set-aside, North American Industry Classification System (NAICS) \n\nCode 449210, $34 million business size standard, and Product Service Code (PSC) 7B21, in \n\naccordance with Attachment 1, Statement of Requirements.\n\nThis is a for Forensic laptops in accordance with Attachment 1, Statement of Requirements.\n\nRequirement. The Government requires thirty-six (36) forensic laptops, warranty/support coverage, and \n\nshipping/delivery in accordance with Attachment 1, Statement of Requirements.\n\nA list of item numbers, items, quantities, and units of measure is provided in Attachment 2, Pricing \n\nSchedule.\n\nDescriptions of requirements are provided in Attachment 1, Statement of Requirements.\n\nDelivery\n\nDelivery shall be completed within fifteen (15) days after receipt of order (ARO). \n\nDelivery and acceptance shall be made at the following location:\n\nATTN: Richard Knight & Adam Brim\n\nUSCG Headquarters\n\n2703 Martin Luther King Junior Ave SE \n\nWashington, DC 20032\n\nMail Stop: 7331\n\nFOB point: Destination\n\nFAR Provision 52.212-1\n\nFAR provision 52.212-1, Instructions to Offerors, Commercial Products and Commercial \n\nServices, applies to this acquisition and is amended to supplement the provision with the following \n\nterms and conditions.\n\nQuote Content and Submission Instructions\n\nQuotes shall be divided into two separate, independent volumes and organized as follows:\n\nVolume I: Technical Capability\n\nVolume I shall be submitted in PDF format using 12-point font. The page length of Volume I shall be \n\nlimited to four (4) pages, inclusive of assumptions.\n\nVolume I shall provide sufficiently detailed information to demonstrate the Offeror’s understanding of\n\nand ability to meet the requirements in Attachment 1, Statement of Requirements. \n\nAt a minimum, Volume I shall include:\n\n1. The proposed laptop make/model and part number;\n\n2. A technical specification sheet or narrative demonstrating compliance with each minimum \n\nrequirement;\n\n3. Identification of any proposed “equal” item and explanation of how it meets or exceeds the\n\nbrand-name item;\n\n4. Warranty and support description;\n\n5. Confirmation that the Government may remove and retain storage drives without voiding \n\nwarranty;\n\n6. Confirmation that no-return drive RMA service, or equivalent, is included;\n\n7. Confirmation that no-return core component RMA service, or equivalent, is included; and\n\n8. Proposed delivery schedule.\n\nVolume II: Price\n\nVolume II shall include:\n\n1. Completed Attachment 2, Pricing Schedule;\n\n2. Completed representations and certifications, as applicable;\n\n3. Completed provisions and clause fill-ins, as applicable; and\n\n4. Any price assumptions, if applicable.\n\nPrice shall be submitted separately from Volume I. The pricing submission shall address the \n\nrequirements specified in Attachment 1, Statement of Requirements.\n\nQuestions\n\nQuestions regarding this solicitation shall be submitted via email to the Contract Specialist and \n\nContracting Officer no later than September 8, 2026.\n\nQuestions shall be submitted to:\n\nKiya Young\n\nContract Specialist\n\nEmail: Kiya.A.Young@uscg.mil\n\nWendy L. Paulo\n\nContracting Officer\n\nEmail: wendy.L.paulo@uscg.mil\n\nPhone: 571-608-9799\n\nThe Government may post responses to questions by amendment, if determined necessary",
+  "attachments": [
+    {
+      "name": "Questions for RFQ 70Z02326Q72110005.xlsx",
+      "posted": "2026-09-10T20:36:59.622+00:00",
+      "bytes": 17620,
+      "sha256": "6fbff59ab58ad32d076b6a678390faeacd3078362f1b8585245f1bed839394f8"
+    },
+    {
+      "name": "final Combined Synopsis Solicitation.pdf",
+      "posted": "2026-09-02T19:07:06.869+00:00",
+      "bytes": 171787,
+      "sha256": "41c30da89392d847b15f0e92eb34ee6df4ec44ae422c86fe31d2a2532b31ba0b"
+    },
+    {
+      "name": "Statement of Requirements.docx",
+      "posted": "2026-09-02T19:07:06.869+00:00",
+      "bytes": 29438,
+      "sha256": "d5ee03d4f4933093fb7aec809dc0a6b4636da95f6c5a2379b5951fb443e75194"
+    },
+    {
+      "name": "Pricing Worksheet.xlsx",
+      "posted": "2026-09-02T19:07:06.869+00:00",
+      "bytes": 17106,
+      "sha256": "7bbafc85b611bea31d891fa921b0e30e411910196b298082c7b88de6bbe46b99"
+    }
+  ]
+}

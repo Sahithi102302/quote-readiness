@@ -1,0 +1,52 @@
+{
+  "_about": "The public SAM.gov notice record for this solicitation, as shown on its notice page. Fetched 2026-11-15.",
+  "notice_id": "1151370e5e41470f97d5b510683b5a4b",
+  "url": "https://sam.gov/opp/1151370e5e41470f97d5b510683b5a4b/view",
+  "solicitation_number": "140A2326Q0259",
+  "title": "DELL PRO TOWER PLUS DESKTOP",
+  "notice_type": "Solicitation",
+  "posted": "2026-08-19T01:06:41+00:00",
+  "response_deadline": "2026-09-02T14:00:00-05:00",
+  "response_deadline_time_zone": "America/Chicago",
+  "set_aside": "ISBEE",
+  "naics": [
+    "334118"
+  ],
+  "product_service_code": "7B20",
+  "place_of_performance": {},
+  "contacts": [
+    {
+      "type": "primary",
+      "fullName": "Morris, Jeff",
+      "email": "jeff.morris@bie.edu",
+      "phone": "5053642130"
+    }
+  ],
+  "description": "DELL PRO TOWER PLUS DESKTOP",
+  "attachments": [
+    {
+      "name": "Sol_140A2326Q0259.pdf",
+      "posted": "2026-08-19T01:06:41.323+00:00",
+      "bytes": 492111,
+      "sha256": "c46f3b4d5fd8050714bb0f1f835dcc3055909b4ca833c4accc45f274f940dd6c"
+    },
+    {
+      "name": "Attachment_3_IEE_Representation_Form.pdf",
+      "posted": "2026-08-19T01:06:41.323+00:00",
+      "bytes": 40051,
+      "sha256": "cf7c452974ea07b4b942ffd1579660f01b2321ff7b21cda7ece7769b00f71323"
+    },
+    {
+      "name": "Attachment_2_DIAR_1452_280-2_Supplement.docx",
+      "posted": "2026-08-19T01:06:41.323+00:00",
+      "bytes": 18340,
+      "sha256": "c5c10087e363d0cde383a7b41f981ee9419254992476ecfdf427f5be8951edff"
+    },
+    {
+      "name": "Attachment_1_Characteristics__SIPI_Desktops.docx",
+      "posted": "2026-08-19T01:06:41.323+00:00",
+      "bytes": 21808,
+      "sha256": "1aa4a01533c450fb9036a9525e7fe438e02c360969cf550cea61ff1dd896d5b3"
+    }
+  ]
+}

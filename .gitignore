@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local configuration and credentials
+.env
+.env.local
+*.pem
+*.key
+
+# Generated caches and indexes
+.cache/
+cache/
+*.sqlite
+*.sqlite3
+
+# Model weights
+models/
+*.gguf
+*.safetensors
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

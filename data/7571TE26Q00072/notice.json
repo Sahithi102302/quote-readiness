@@ -1,0 +1,50 @@
+{
+  "_about": "The public SAM.gov notice record for this solicitation, as shown on its notice page. Fetched 2026-11-15.",
+  "notice_id": "6a6a6fb49c554c64a7240e3b917faccc",
+  "url": "https://sam.gov/opp/6a6a6fb49c554c64a7240e3b917faccc/view",
+  "solicitation_number": "7571TE26Q00072",
+  "title": "IHS- Cisco Network Hardware and Software",
+  "notice_type": "Combined Synopsis/Solicitation",
+  "posted": "2026-07-13T18:33:23+00:00",
+  "response_deadline": "2026-07-22T12:00:00-04:00",
+  "response_deadline_time_zone": "America/New_York",
+  "set_aside": "BICiv",
+  "naics": [
+    "541519"
+  ],
+  "product_service_code": "7G21",
+  "place_of_performance": {
+    "zip": "20852",
+    "state": "Maryland",
+    "country": "UNITED STATES"
+  },
+  "contacts": [
+    {
+      "type": "primary",
+      "fullName": "Carlton Taylor",
+      "email": "carlton.taylor@hhs.gov",
+      "phone": "3013483490"
+    }
+  ],
+  "description": "This is a combined synopsis/solicitation for commercial products prepared in accordance with the FAR Subpart 12.6, as supplemented with additional information included in this notice. This announcement constitutes the only solicitation; quotes are being requested and a written solicitation will not be issued. The Government intends to make a single firm-fixed price award.\n\nThe Indian Health Service (IHS) has a requirement for brand-name Cisco equipment and associated components. This requirement is brand-name only.\n\nThe solicitation is a Buy Indian Set-aside under North American Industry Classification System (NAICS) code 541519 Other Computer Related Services-Information Technology Value Added Resellers with an associated small business size standard of 150 employees.\n\nThe Contractor shall deliver, package, and ship the Products in the quantities and in accordance with the specifications set forth in the “Statement of Work” and “Bill of Materials”. For more details see attachments A and B.\n\nSee Attachment A – SOW\n\nSee Attachment B – BOM\n\nThe delivery is 60 days ARO\n\nThe provision at 52.212-1, Instructions to Offerors – Commercial Products and Commercial Services (SEP 2023), applies to this acquisition. Offerors shall submit quotes electronically to:\n\nEmail: carlton.taylor@hhs.gov\n\nSubject Line: 7571TE26Q00072  – CISCO Network Hardware and software\n\nQuestions Due: 7/17/2026, 12:00 pm EST\n\nThe provision at 52.212-2, Evaluation – Commercial Products and Commercial Services (NOV 2021), applies to this acquisition. The following factors shall be used to evaluate offers/quotes:\n\n1.  Lowest Price Technically Acceptable (LPTA)\n\nOffers are due: 7/22/2026 12:00 pm EST\n\nFor additional information or questions about the solicitation, contact Carlton Taylor, Contract Specialist at carlton.taylor@hhs.gov or (301) 348-3490.\n\nList of Attachments:\n\n\tSOW\n\n\tBOM",
+  "attachments": [
+    {
+      "name": "BOM.xlsx",
+      "posted": "2026-07-13T18:33:23.708+00:00",
+      "bytes": 20519,
+      "sha256": "05a1de5e480c9d3a238d6dcbea1831bc9f6d9a26ea93b46350ffa7e6f6306b20"
+    },
+    {
+      "name": "Combined Synopsis Cisco Network Hardware and Software.pdf",
+      "posted": "2026-07-13T18:33:23.708+00:00",
+      "bytes": 233858,
+      "sha256": "66794562c3a404cd8cd93e83ac1ed09b9f2c9228d98ed9d6cd955b4357877cd5"
+    },
+    {
+      "name": "SOW Cisco Network Hardware and Software.pdf",
+      "posted": "2026-07-13T18:33:23.708+00:00",
+      "bytes": 326728,
+      "sha256": "2e0e6ad877a6606c824315e8c32614f5f1d993ccd84196f400025ed7a0009740"
+    }
+  ]
+}

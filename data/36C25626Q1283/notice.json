@@ -1,0 +1,65 @@
+{
+  "_about": "The public SAM.gov notice record for this solicitation, as shown on its notice page. Fetched 2026-11-15.",
+  "notice_id": "7a59260f92884c3fa4a0db6120853376",
+  "url": "https://sam.gov/opp/7a59260f92884c3fa4a0db6120853376/view",
+  "solicitation_number": "36C25626Q1283",
+  "title": "6515--BCMA Barcode Scanners  Cancellation Amendment  See attached/Within for details.",
+  "notice_type": "Combined Synopsis/Solicitation",
+  "posted": "2026-08-27T21:44:54+00:00",
+  "response_deadline": "2026-08-27T17:00:00-05:00",
+  "response_deadline_time_zone": "America/Chicago",
+  "set_aside": null,
+  "naics": [
+    "334111"
+  ],
+  "product_service_code": "6515",
+  "place_of_performance": {},
+  "contacts": [
+    {
+      "type": "primary",
+      "fullName": "Steven A. Berkeley",
+      "title": "Contracting Officer",
+      "email": "Steven.berkeley@va.gov",
+      "phone": "Steven.berkeley@va.gov"
+    }
+  ],
+  "description": "See within/attached for amendment details.",
+  "attachments": [
+    {
+      "name": "Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+      "posted": "2026-08-27T21:44:54.944+00:00",
+      "bytes": 186431,
+      "sha256": "c54ee8be3e115d70b5a88bcf5329156531dac125855094bf3d51f0fc09cbb598"
+    },
+    {
+      "name": "36C25626Q1283 0001_1.docx",
+      "posted": "2026-08-27T21:44:54.944+00:00",
+      "bytes": 15410,
+      "sha256": "ae4596de7837e4ef5462fc3dc426c87466fc5eef6ddcbbb49b651e07dc58112a"
+    },
+    {
+      "name": "Brand Name Justification.pdf",
+      "posted": "2026-08-26T13:07:01.452+00:00",
+      "bytes": 264836,
+      "sha256": "da23f0a83bb567f488d898ae9d7e693211fbac30f2648a3453de65862cf12e11"
+    },
+    {
+      "name": "Attachment D.1  BAA.pdf",
+      "posted": "2026-08-26T13:07:01.452+00:00",
+      "bytes": 101334,
+      "sha256": "84ef86af59ec545984d01c23efe5cbe57b328406909bac75e4b595e779ffdd4b"
+    },
+    {
+      "name": "Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+      "posted": "2026-08-26T13:07:01.452+00:00",
+      "bytes": 474713,
+      "sha256": "bad09288506c2fa40d86ceda43d592dfe987100ad04f646edb1a963fd990a565"
+    },
+    {
+      "name": "36C25626Q1283_1.docx",
+      "posted": "2026-08-26T13:07:01.452+00:00",
+      "bytes": 14350,
+      "sha256": "144298257ce03a66766d99511b70972fdcd7f589eb1ae1ddf783b6833f9855f7"
+    }
+  ]
+}

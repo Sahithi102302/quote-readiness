@@ -1,0 +1,34 @@
+{
+  "_about": "The fields of the intake sheet (Task 2b, part 1). Every field carries a value and at least one source. Use null for a value the package does not give, and say so; never guess. Field names are fixed; how you store sources beyond the minimum shown is up to you.",
+  "source_format": {
+    "file": "path under the solicitation folder, e.g. attachments/Pricing Worksheet.xlsx or notice.json",
+    "location": "page number, sheet and cell range, section heading, or JSON field",
+    "quote": "the exact text the value was taken from"
+  },
+  "fields": {
+    "solicitation_number": "The number the buyer uses for this solicitation. If documents and the notice differ, give the controlling one and report the difference as a conflict.",
+    "title": "Short title of what is being bought.",
+    "notice_type": "For example: combined synopsis/solicitation, solicitation, sources sought.",
+    "agency": "Buying department or agency.",
+    "office": "Contracting office.",
+    "contacts": "List of {name, role, email, phone}.",
+    "issue_date": "Date the solicitation was issued (ISO date).",
+    "response_deadline": "Current deadline for quotes: ISO date-time with UTC offset, plus the time zone as written in the source.",
+    "questions_deadline": "Deadline for questions to the contracting officer, same format, or null.",
+    "set_aside": "Who may bid, as written (for example: total small business, women-owned small business, none).",
+    "naics_code": "Six-digit code currently in force.",
+    "size_standard": "Small-business size standard as written, or null.",
+    "product_service_code": "PSC as written, or null.",
+    "place_of_delivery": "Delivery or performance address.",
+    "delivery_or_period_of_performance": "Required delivery date or lead time for products; start and end dates for services.",
+    "contract_type": "For example: firm fixed price.",
+    "evaluation_basis": "How the winner is chosen, as written (for example: lowest price technically acceptable).",
+    "brand_requirement": "One of: brand_name_only, brand_name_or_equal, no_brand_named, unclear. Plus the brand and model if named.",
+    "submission_method": "How and where the quote must be sent.",
+    "required_submission_documents": "List of what the seller must send back.",
+    "other_requirements": "List of anything else a seller must not miss (authorized-reseller letters, registrations, warranty, security, site visit, country-of-origin rules).",
+    "line_items": "List of {line_number, description, manufacturer, part_number, quantity, unit}. Use the current quantities after any amendment.",
+    "amendments": "List of {identifier, date, what_changed} in date order, or an empty list.",
+    "suitable_for_it_reseller": "One of: yes, partly, no. With one sentence of reasoning and its sources."
+  }
+}

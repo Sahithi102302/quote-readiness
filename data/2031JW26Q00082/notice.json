@@ -1,0 +1,69 @@
+{
+  "_about": "The public SAM.gov notice record for this solicitation, as shown on its notice page. Fetched 2026-11-13.",
+  "notice_id": "33d131a3f6b54a05b790a94b3c2e316d",
+  "url": "https://sam.gov/opp/33d131a3f6b54a05b790a94b3c2e316d/view",
+  "solicitation_number": "2031JW26Q00082",
+  "title": "Palo Alto Unit 42 Public Sector Expertise on Demand Subscription",
+  "notice_type": "Combined Synopsis/Solicitation",
+  "posted": "2026-09-03T15:33:00+00:00",
+  "response_deadline": "2026-09-14T14:00:00-04:00",
+  "response_deadline_time_zone": "America/New_York",
+  "set_aside": "NONE",
+  "naics": [
+    "541519"
+  ],
+  "product_service_code": "DA10",
+  "place_of_performance": {
+    "zip": "20219",
+    "city": "Washington",
+    "state": "District of Columbia",
+    "country": "UNITED STATES"
+  },
+  "contacts": [
+    {
+      "type": "primary",
+      "fullName": "Marlon Holland",
+      "email": "marlon.holland@occ.treas.gov",
+      "phone": "2028977033"
+    }
+  ],
+  "description": "This project involves providing investigative support and analysis to enhance indicators of compromise and assess attribution, leveraging commercial, open-source, and proprietary data sets. The project aims to identify the threat actors involved in a cyber compromise through the analysis of emerging threats and vulnerabilities, and to identify intelligence to help OCC anticipate and mitigate risks associated with the threat actors. The project also aims to provide in-depth research on techniques that integrate threat intelligence with our tools to provide proactive defense of OCC systems.This project involves providing investigative support and analysis to enhance indicators of compromise and assess attribution, leveraging commercial, open-source, and proprietary data sets. The project aims to identify the threat actors involved in a cyber compromise through the analysis of emerging threats and vulnerabilities, and to identify intelligence to help OCC anticipate and mitigate risks associated with the threat actors. The project also aims to provide in-depth research on techniques that integrate threat intelligence with our tools to provide proactive defense of OCC systems.",
+  "attachments": [
+    {
+      "name": "2031JW26Q00082_0001.pdf",
+      "posted": "2026-09-03T15:31:05.169+00:00",
+      "bytes": 83675,
+      "sha256": "f4f2be996e9db76ce63f06e75f7750ad657bfa0c30890dd8daf5c9f39b10f96f"
+    },
+    {
+      "name": "2031JW26Q00082 Att. 1  Price Sheet_ Amendment 0001.xlsx",
+      "posted": "2026-09-03T15:31:05.169+00:00",
+      "bytes": 10426,
+      "sha256": "bcabaf6406c64dabe588560ed9121a44d84c5cb757c8aeb62a98e07a71466dd5"
+    },
+    {
+      "name": "2031JW26Q00082_RFQ_08.06.26.pdf",
+      "posted": "2026-08-06T13:00:20.292+00:00",
+      "bytes": 991976,
+      "sha256": "3b94101cd85f64863795c8b1ea4bd7046db1f6e28b00c4f8812e9b93cacff738"
+    },
+    {
+      "name": "2031JW26Q00082 Att. 2 Initial Staffing Plan.docx",
+      "posted": "2026-08-06T13:00:20.292+00:00",
+      "bytes": 25400,
+      "sha256": "cbfeae8053156e5be60526075ae1acfc813157af808656d5668648fdc2c8eed5"
+    },
+    {
+      "name": "2031JW26Q00082 Att. 3 Monthly Workforce Report.docx",
+      "posted": "2026-08-06T13:00:20.292+00:00",
+      "bytes": 26217,
+      "sha256": "84b39f878140da6976043f426f186e01957db6e232e8ecc534266074a0b54e2b"
+    },
+    {
+      "name": "Redacted_TSF-1013 Sole Source Justification_Brand Name_Final_Redacted.pdf",
+      "posted": "2026-08-06T13:00:20.292+00:00",
+      "bytes": 367164,
+      "sha256": "02a5932edfc5f41539e83769e1f959355b9e0c9acb8e2c2b21f13d00a92ed45f"
+    }
+  ]
+}

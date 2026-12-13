@@ -1,0 +1,60 @@
+{
+  "_about": "The public SAM.gov notice record for this solicitation, as shown on its notice page. Fetched 2026-11-13.",
+  "notice_id": "fb7bb447f67e4d54999dd1610514cfa6",
+  "url": "https://sam.gov/opp/fb7bb447f67e4d54999dd1610514cfa6/view",
+  "solicitation_number": "36C24526Q0502",
+  "title": "DA10--Robotic Surgical neurology equipment, install, deinstall,  and software solutionRFQ",
+  "notice_type": "Combined Synopsis/Solicitation",
+  "posted": "2026-06-18T16:15:48+00:00",
+  "response_deadline": "2026-06-24T12:00:00-04:00",
+  "response_deadline_time_zone": "America/New_York",
+  "set_aside": "SDVOSBC",
+  "naics": [
+    "541519"
+  ],
+  "product_service_code": "DA10",
+  "place_of_performance": {
+    "zip": "21201",
+    "city": "Baltimore",
+    "state": "Maryland",
+    "country": "UNITED STATES",
+    "streetAddress": "Department of Veterans Affairs Baltimore VAMC",
+    "streetAddress2": "TBD 10 N Greene St"
+  },
+  "contacts": [
+    {
+      "type": "primary",
+      "fullName": "stephanie.henderson3@va.gov",
+      "title": "stephanie.henderson3@va.gov",
+      "email": "stephanie.henderson3@va.gov",
+      "phone": "stephanie.henderson3@va.gov"
+    }
+  ],
+  "description": "This solicitation is for the purchase of a Robotic Surgical neurology equipment, install, and software solution at the Baltimore VA Medical Center (512).\nThis solicitation is a 100% service disabled veteran owned small business set aside.\nNAICS is 541519 and PSC is DA10\n51% subcontracting rule applies. Remember to review certificate and sign.\nAll quoters shall submit a completed SF1449 to the email address in the Combined Synopsis Solicitation. The Government will formulate its offer from the information submitted.\nQuoters are allowed to submit more than one quote to the solicitation. \nThis solicitation closes on Wednesday, June 24 2026, at 12:00pm EST.  Late submissions will not be accepted.\n\nPlease fill out sections:\nSection A\nBlocks: 11,12, and 17a: Company name, address, Code (cage code), Facility code (DUN s #), Phone, and UEI.\nSection B\nB.1 CONTRACT ADMINISTRATION DATA (Name of company, POC, Email, Phone number)\nB.2 PRICE/COST SCHEDULE- ITEM INFORMATION\nB.3 DELIVERY SCHEDULE- estimated installation (i.e., Date, days, or ARO)\nExcel Spread sheet that is provided. The submission of the excel sheet- RFQ Line-item worksheet-2 is mandatory for this RFQ. \nThis solicitation has incorporated clause 52.247-34 F.O.B. Destination. Only quotes that are submitted FOB Destination will be considered; accordingly, any quote submitted FOB Origin or FOB Destination Prepaid and Ship will be considered noncompliant, and the vendor will be disqualified.\nThe Government reserves the right to one-on-one discussions with quoters to clarify any information given.\nThe Government reserves all rights to award all or none.\nThis RFQ is for a single award.\nThe Government reserves the right to exchanges/ discussions with Best-Suited Contractor\nOnce the Government determines the contractor that is best-suited (i.e., the apparent successful contractor), the Government reserves the right to communicate with only that contractor to address and remaining issues, if necessary, and finalize a task order with that contractor. These issues may include technical and price.\n*******************************IMPORTANT*******************************************\nIf the quoter is a distributor and not the manufacturer, a letter of distribution/ authorization from manufacturer is required for all quoters; accordingly, a failure to supply distribution/ authorization letter the quoter will be considered noncompliant and the vendor will be disqualified. \n*******************************IMPORTANT*******************************************\n52.225-1 BUY AMERICAN SUPPLIES and 52.225-2 BUY AMERICAN CERTIFICATE are included in the solicitation the BUY AMERICAN CERTIFICATE must be filled and submitted with your quote.\nThe Buy American Certificate shall be filled out! Failure to do so will result in the quoter being found non-compliant and eliminated from the competition. (Certificate is in Section E)\nThis solicitation will use a 20% evaluation factor added to large business and/ or a 30% evaluation factor added to small business if there is a domestic offer that is not the low offer. The restrictions of the Buy American statute apply to the low offer. See FAR 25.106 Determining reasonableness of cost.\nThe evaluation will be comparative analysis, technically/ implementation acceptable to come up with the best value for the Government- see RFQ details.\nFuel surcharges will not be accepted on quotes or on invoices at the time of billing. Fuel surcharges will make the quote non-compliant with the RFQ.",
+  "attachments": [
+    {
+      "name": "ROBOTIC NEUROLOGY EQUIPMENT SOFTWARE LINE ITEMS.xlsx",
+      "posted": "2026-06-18T16:15:48.982+00:00",
+      "bytes": 22856,
+      "sha256": "a57e4f835f5f7a3d71a5ba8306f279bb18b61753df20cd56367f6e775e328246"
+    },
+    {
+      "name": "2015-4265.pdf",
+      "posted": "2026-06-18T16:15:48.982+00:00",
+      "bytes": 4920510,
+      "sha256": "f0786b2b42c0217016e33b393f107ed423b81de5057b336bb10a3e539598ab69"
+    },
+    {
+      "name": "36C24526Q0502.pdf",
+      "posted": "2026-06-18T16:15:48.982+00:00",
+      "bytes": 786699,
+      "sha256": "55b2983affb6bad5c5043d61eda46b0dae0be3450d745c9db39961c50eb0fed6"
+    },
+    {
+      "name": "36C24526Q0502_1.docx",
+      "posted": "2026-06-18T16:15:48.982+00:00",
+      "bytes": 17672,
+      "sha256": "d71eed908d01ffb886fe357b565511ca7b47f26ab81d05c2558a5c4f2bbeb058"
+    }
+  ]
+}

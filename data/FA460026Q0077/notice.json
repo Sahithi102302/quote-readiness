@@ -1,0 +1,51 @@
+{
+  "_about": "The public SAM.gov notice record for this solicitation, as shown on its notice page. Fetched 2026-11-13.",
+  "notice_id": "0ab17b3974b6475e9071778c0b8b35a4",
+  "url": "https://sam.gov/opp/0ab17b3974b6475e9071778c0b8b35a4/view",
+  "solicitation_number": "FA460026Q0077",
+  "title": "Spectrum Analyzer",
+  "notice_type": "Combined Synopsis/Solicitation",
+  "posted": "2026-08-12T15:49:32+00:00",
+  "response_deadline": "2026-08-18T11:00:00-05:00",
+  "response_deadline_time_zone": "America/Chicago",
+  "set_aside": "SBA",
+  "naics": [
+    "334511"
+  ],
+  "product_service_code": "6625",
+  "place_of_performance": {
+    "zip": "68113",
+    "city": "Offutt AFB",
+    "state": "Nebraska",
+    "country": "UNITED STATES"
+  },
+  "contacts": [
+    {
+      "type": "primary",
+      "fullName": "Joi Harvey",
+      "email": "joi.harvey.2@us.af.mil",
+      "phone": "4022322371"
+    },
+    {
+      "type": "secondary",
+      "fullName": "Tyler Imhoff",
+      "email": "tyler.imhoff.1@us.af.mil",
+      "phone": "4022946005"
+    }
+  ],
+  "description": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026): The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule class waiver for this NAICS.\n\n---\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with the format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart 12.202(b)(1), as supplemented with additional information included in the notice. This announcement constitutes the only solicitation; quotes are being requested, and a separate solicitation will not be issued.\n\nThe 55th Contracting Squadron has an ongoing requirement to purchase a spectrum analyzer that meets or exceeds the salient characteristics outlined in the Statement of Need.\n\nTotal Small Business Set-Aside under NAICS 334515 - Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals\n\nQUESTIONS: All questions concerning this solicitation shall be sent in writing to the Contracting Office by 6 August 2026, 11:00 AM. Answers to all questions will be posted via amendment to www.sam.gov as soon as readily available.\n\nQUOTES: All offers must be submitted to the Contracting Office by 12 August 2026, 11:00 AM CDT.",
+  "attachments": [
+    {
+      "name": "Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+      "posted": "2026-08-12T15:49:32.019+00:00",
+      "bytes": 4603645,
+      "sha256": "0c30e180e8602ec9a5b1ccc8d16c1389c5bb071c213970d0996ea5f0f4ba74d4"
+    },
+    {
+      "name": "Attachment 01 - Statement of Need - 26 June 2026.pdf",
+      "posted": "2026-07-31T21:23:56.856+00:00",
+      "bytes": 54259,
+      "sha256": "8d4a7a2e9ebe0b3b8fda5bedb2f9b1befe49f9ced11bcd563f563b165d226cb7"
+    }
+  ]
+}

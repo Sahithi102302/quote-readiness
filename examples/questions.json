@@ -1,0 +1,218 @@
+{
+  "_about": "Ten sample questions with the answers and sources we would accept. They show the kind of thing we ask; they are not the test. Paths are relative to this package. A location is a page, a sheet and cell, a section, or a field of notice.json. 'unanswerable' means the correct answer is that the documents do not say.",
+  "types": [
+    "single_fact",
+    "table_lookup",
+    "cross_document",
+    "amendment_aware",
+    "unanswerable",
+    "cross_solicitation"
+  ],
+  "questions": [
+    {
+      "id": "E1",
+      "question": "For the Coast Guard forensic laptops RFQ, what are the minimum RAM, storage capacity and GPU memory an 'or equal' laptop has to have?",
+      "answer": "96 GB total RAM, 4 TB storage, 24 GB GPU memory.",
+      "sources": [
+        {
+          "file": "data/70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "section 6.0 Salient Characteristics, table row 'RAM'",
+          "quote": "96 GB total minimum"
+        },
+        {
+          "file": "data/70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "section 6.0 Salient Characteristics, table row 'Storage Capacity'",
+          "quote": "4 TB minimum"
+        },
+        {
+          "file": "data/70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "section 6.0 Salient Characteristics, table row 'GPU Memory'",
+          "quote": "24 GB minimum"
+        }
+      ],
+      "type": "table_lookup"
+    },
+    {
+      "id": "E2",
+      "question": "What time on September 11, 2026 are quotes due for the Coast Guard forensic laptops RFQ 70Z02326Q72110005?",
+      "answer": "1:00 PM Eastern (2026-09-11T13:00:00-04:00, America/New_York). The time comes only from the SAM.gov notice record; the solicitation documents give the date with no time.",
+      "sources": [
+        {
+          "file": "data/70Z02326Q72130001/notice.json",
+          "location": "field response_deadline",
+          "quote": "\"response_deadline\": \"2026-09-11T13:00:00-04:00\""
+        },
+        {
+          "file": "data/70Z02326Q72130001/notice.json",
+          "location": "field response_deadline_time_zone",
+          "quote": "\"response_deadline_time_zone\": \"America/New_York\""
+        },
+        {
+          "file": "data/70Z02326Q72130001/attachments/final Combined Synopsis Solicitation.pdf",
+          "location": "p4, section 'Quote Submission'",
+          "quote": "no later than September 11, 2026"
+        }
+      ],
+      "type": "cross_document"
+    },
+    {
+      "id": "E3",
+      "question": "What is the small business size standard for the Offutt spectrum analyzer set-aside, FA460026Q0077?",
+      "answer": "The package does not say. It names NAICS 334511 and a total small business set-aside, but no size standard (employee count or dollar figure) appears in either PDF or in notice.json.",
+      "sources": [
+        {
+          "file": "data/FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+          "location": "PDF p.1, paragraph 3 (NAICS named, no size standard follows)",
+          "quote": "This acquisition is set aside for a small business concern under NAICS 334511, Diagnostic, Measuring and Testing Equipment."
+        }
+      ],
+      "type": "unanswerable"
+    },
+    {
+      "id": "E4",
+      "question": "When are quotes due on the Offutt spectrum analyzer RFQ, FA460026Q0077?",
+      "answer": "18 August 2026, 11:00 AM CDT. Amendment 0002 extended it from 12 August 2026.",
+      "sources": [
+        {
+          "file": "data/FA460026Q0077/notice.json",
+          "location": "description, first paragraph",
+          "quote": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT"
+        },
+        {
+          "file": "data/FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+          "location": "PDF p.1, OFFER DUE DATE AND TIME",
+          "quote": "All offers must be submitted to the Contracting Office by 18 August 2026, 11:00 AM CDT."
+        }
+      ],
+      "type": "amendment_aware"
+    },
+    {
+      "id": "E5",
+      "question": "On the VA teleradiology cost worksheet, how many CT exam reads a year does the VA estimate, and what is the total across all exam types?",
+      "answer": "15,173 CT exams a year; 53,603 reads in total across the ten exam types.",
+      "sources": [
+        {
+          "file": "data/36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+          "location": "sheet 'Total all sites', row 7 (B7:D7)",
+          "quote": "CT Exams | 15173 | EA"
+        },
+        {
+          "file": "data/36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+          "location": "sheet 'Total all sites', C16 (formula; stored result 53603)",
+          "quote": "=SUM(C6:C15) | 53603"
+        }
+      ],
+      "type": "table_lookup"
+    },
+    {
+      "id": "E6",
+      "question": "For the OCC Palo Alto Unit 42 RFQ, 2031JW26Q00082, where do we send our quote, and can we mail a hard copy?",
+      "answer": "By e-mail to the contracting officer, Marlon Holland, at marlon.holland@occ.treas.gov. Hard copies will not be accepted.",
+      "sources": [
+        {
+          "file": "data/2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+          "location": "PDF p.109, Part V section 2.0",
+          "quote": "Quotes must be submitted to Marlon Holland at marlon.holland@occ.treas.gov"
+        },
+        {
+          "file": "data/2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+          "location": "PDF p.109, Part V section 2.0",
+          "quote": "Hard copies will not be accepted."
+        }
+      ],
+      "type": "single_fact"
+    },
+    {
+      "id": "E7",
+      "question": "On the BOM for the IHS Cisco buy (7571TE26Q00072), what part is line 1.10 and how many are needed?",
+      "answer": "IOSXE-CTRL-MODE, 'IOS XE SD-WAN boot up mode for Unified image', quantity 4.",
+      "sources": [
+        {
+          "file": "data/7571TE26Q00072/attachments/BOM.xlsx",
+          "location": "sheet BoM, cell A13",
+          "quote": "1.10"
+        },
+        {
+          "file": "data/7571TE26Q00072/attachments/BOM.xlsx",
+          "location": "sheet BoM, cell B13",
+          "quote": "IOSXE-CTRL-MODE"
+        },
+        {
+          "file": "data/7571TE26Q00072/attachments/BOM.xlsx",
+          "location": "sheet BoM, cell C13",
+          "quote": "IOS XE SD-WAN boot up mode for Unified image"
+        },
+        {
+          "file": "data/7571TE26Q00072/attachments/BOM.xlsx",
+          "location": "sheet BoM, cell E13",
+          "quote": "4"
+        }
+      ],
+      "type": "table_lookup"
+    },
+    {
+      "id": "E8",
+      "question": "On the SIPI Dell desktops (140A2326Q0259), what hardware support has to be included with each machine, and for how long?",
+      "answer": "Two Dell service SKUs: Onsite/In-Home Service After Remote Diagnosis, 3 Years (717-8534), and Dell Limited Hardware Warranty Plus Service (717-8576).",
+      "sources": [
+        {
+          "file": "data/140A2326Q0259/attachments/Attachment_1_Characteristics__SIPI_Desktops.docx",
+          "location": "table 1, row 37",
+          "quote": "Standard Hardware Support Service | Onsite/In-Home Service After Remote Diagnosis, 3 Years | 717-8534"
+        },
+        {
+          "file": "data/140A2326Q0259/attachments/Attachment_1_Characteristics__SIPI_Desktops.docx",
+          "location": "table 1, row 38",
+          "quote": "Standard Hardware Support Service | Dell Limited Hardware Warranty Plus Service | 717-8576"
+        }
+      ],
+      "type": "table_lookup"
+    },
+    {
+      "id": "E9",
+      "question": "How many cranial patient reference arrays does the VA Baltimore neurosurgery navigation RFQ (36C24526Q0502) ask us to price, and which line item is it?",
+      "answer": "4 each, line item 0025 ('PATIENT REFERENCE ARRAY CRANIAL.'). The ENT reference arrays are a separate line, 0038, also quantity 4.",
+      "sources": [
+        {
+          "file": "data/36C24526Q0502/attachments/36C24526Q0502.pdf",
+          "location": "PDF p.25, last row of the page: item number, quantity and unit of line 0025",
+          "quote": "0025 4.00 EA"
+        },
+        {
+          "file": "data/36C24526Q0502/attachments/36C24526Q0502.pdf",
+          "location": "PDF p.26, first lines: the description of line 0025",
+          "quote": "PATIENT REFERENCE ARRAY CRANIAL."
+        },
+        {
+          "file": "data/36C24526Q0502/attachments/ROBOTIC NEUROLOGY EQUIPMENT SOFTWARE LINE ITEMS.xlsx",
+          "location": "sheet Sheet1, cell B30 (quantity 4 in G30)",
+          "quote": "PATIENT REFERENCE ARRAY CRANIAL."
+        }
+      ],
+      "type": "table_lookup"
+    },
+    {
+      "id": "E10",
+      "question": "Which of the eight notices were issued by the Department of Veterans Affairs, and what is each one for?",
+      "answer": "Three. 36C26226Q1184: teleradiology interpretation services (radiologists' readings of medical images). 36C25626Q1283: 185 BCMA barcode scanners for the VA medical center in Houston. 36C24526Q0502: a robotic neurosurgery navigation system, with software, installation and training, for the VA medical center in Baltimore.",
+      "sources": [
+        {
+          "file": "data/36C26226Q1184/attachments/36C26226Q1184.docx",
+          "location": "table under heading GENERAL INFORMATION, row CONTRACTING OFFICE ADDRESS",
+          "quote": "Department of Veterans Affairs Network Contracting Office 22 4811 Airport Plaza Drive Suite 600 Long Beach CA 90815"
+        },
+        {
+          "file": "data/36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+          "location": "page 1, Contracting Office Address",
+          "quote": "Department of Veterans Affairs Network Contracting Office 16 Galleria Financial Center 5075 Westheimer Rd., Ste 750 Houston, TX 77056"
+        },
+        {
+          "file": "data/36C24526Q0502/attachments/36C24526Q0502.pdf",
+          "location": "PDF p.1, SF 1449 block 9 (ISSUED BY)",
+          "quote": "Department of Veterans Affairs VAMC Baltimore Contract Office 10 N Greene St Baltimore MD 21201"
+        }
+      ],
+      "type": "cross_solicitation"
+    }
+  ]
+}
