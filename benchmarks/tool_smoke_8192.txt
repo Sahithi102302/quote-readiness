@@ -1,0 +1,21 @@
+Step 1: lookup_inventory
+Tool result: {'product': 'Business laptop', 'quantity': 37, 'unit': 'EA'}
+
+Question: What quantity is requested for TEST-001?
+Selected tools: ['lookup_inventory']
+Final answer: The quantity requested for TEST-001 is 37 units (EA).
+Elapsed seconds: 24.83
+Result: PASS
+Step 1: lookup_delivery
+Tool result: {'delivery_date': '2027-01-15', 'destination': 'Test warehouse'}
+
+Question: What is the delivery date for TEST-001? Use YYYY-MM-DD format.
+Selected tools: ['lookup_delivery']
+Final answer: The delivery date for TEST-001 is 2027-01-15.
+Elapsed seconds: 17.05
+Result: PASS
+
+Smoke test: 2/2 passed
+
+NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL
+qwen3.5:4b    d8b0f5e9760c    3.4 GB    100% CPU     8192       llamacpp    3 minutes from now

@@ -1,113 +1,121 @@
 # Engineering Decisions
 
-## D001 - Initial local model selection
+## D001 - Local Model Selection
+
+Selected Qwen3.5 4B served locally through Ollama.
 
 Hardware:
-- Windows 11 Home, 64-bit
-- AMD Ryzen 7 8840HS
-- 8 physical cores and 16 logical processors
+- AMD Ryzen 7 8840HS, 8 cores, 16 threads
 - 15.3 GB RAM
 - Integrated Radeon 780M graphics
+- Windows 11, Python 3.11.9
 
-Inference server:
-- Ollama 0.40.22
-
-Initial model:
-- Qwen3.5 4B
-- Download size: 3.3 GB
+Initial benchmark:
+- Generation throughput: 13.42 tokens/s
+- Total inference latency: 13.53 seconds
 - Loaded model size: 3.4 GB
-- Context window: 8192 tokens
+- Available RAM after inference: 0.97 GB
 - Processor allocation: 100% CPU
 
-Initial inference benchmark:
-- Input tokens: 33
-- Generated tokens: 109
-- Total latency: 13.53 seconds
-- Model loading time: 4.94 seconds
-- Generation time: 8.13 seconds
-- Generation throughput: 13.42 tokens/second
-- Available system RAM after inference: 0.97 GB
+Rationale:
+The model provides workable local inference within
+the available hardware constraints.
 
-Observed limitations:
-- The model generated misleading generalizations
-  about RFQs and Sources Sought notices.
-- Available system memory was low.
-- Peak memory consumption has not yet been measured.
+The initial response contained misleading procurement
+definitions, reinforcing the need for evidence-grounded
+reasoning and deterministic verification.
 
-Decision:
-Retain the 4B model as the initial candidate.
-Prioritize deterministic parsing, lexical retrieval,
-bounded tool calls and evidence verification.
-Defer larger models and embedding models.
+## D002 - Configurable Model Interface
 
-Further validation:
-- Tool-calling reliability
-- Evidence-grounded extraction accuracy
-- Peak memory consumption
-- End-to-end report latency
+Use an OpenAI-compatible API client with a locally
+hosted Ollama endpoint.
 
-## Dataset integrity and regression testing
+Server address, API key, model identifier, inference
+parameters and execution limits are configurable
+through environment variables.
 
-Decision:
-Verify the original procurement dataset using the
-supplied SHA-256 checksum manifest before ingestion.
+This avoids hardcoding model-specific dependencies.
+Compatibility with a second model remains untested.
+
+## D003 - Model-Directed Tool Execution
+
+Allow the model to select tools based on the question
+and observed results rather than predefined routing.
+
+Python validates tool arguments and executes only
+registered functions within bounded execution steps.
+
+Synthetic smoke tests:
+- 4096-token context: 2/2 passed
+- 8192-token context: 2/2 passed
+- Final mean latency: 20.94 seconds
+
+Multi-step reasoning and real-document accuracy
+remain to be evaluated.
+
+## D004 - Context Window and Resource Management
+
+The initial API smoke test used a 4096-token context
+despite the intended 8192-token configuration.
+
+Restarted Ollama with:
+- OLLAMA_CONTEXT_LENGTH=8192
+- OLLAMA_NUM_PARALLEL=1
+- OLLAMA_MAX_LOADED_MODELS=1
+
+Verified the effective context using ollama ps.
+Both tool-calling tests passed after correction.
+
+Bulk document parsing will run separately from
+model inference to reduce memory pressure.
+
+Peak memory consumption remains unmeasured.
+
+## D005 - Dataset Integrity
+
+Verify original attachments against the supplied
+SHA-256 manifest before ingestion.
+
+The initial implementation incorrectly classified
+eight notice.json files as unexpected because the
+manifest covers attachments only.
+
+Corrected the implementation to discover solicitation
+directories dynamically and validate notices separately.
+
+Final results:
+- Checksum-verified attachments: 33/33
+- Structurally validated notices: 8/8
+- Missing or modified attachments: 0
+- Unexpected files: 0
+- Integrity regression tests: 11/11 passed
+- Dataset validation time: 0.057 seconds
+
+Notice hashes are recorded for traceability but
+cannot establish original authenticity without
+supplied reference hashes.
+
+Original assessment files remain unchanged.
+
+## D006 - Lightweight Processing Architecture
+
+Prioritize:
+- Deterministic multi-format document parsing
+- Local OCR for scanned documents
+- Source-aware evidence records
+- SQLite-based lexical retrieval
+- Bounded model-directed investigation
+- Deterministic citation verification
+- Explicit handling of missing and conflicting evidence
+
+Defer separate embedding models, dense retrieval,
+larger language models and complex orchestration
+frameworks unless evaluation demonstrates a need.
 
 Rationale:
-Procurement decisions must rely on intact and
-traceable source documents.
+Reduce memory consumption, inference latency and
+implementation complexity within the 14-hour
+assessment budget.
 
-Implementation:
-- Streaming SHA-256 hashing.
-- Missing and modified file detection.
-- Unexpected file detection.
-- Invalid checksum detection.
-- Dataset path boundary validation.
-- Machine-readable integrity reports.
-- Six synthetic regression tests.
-
-Resource considerations:
-Hashing reads files in 1 MB chunks.
-No language model is required for integrity checks.
-
-Validation results:
-Pending local execution.
-
-## Dataset manifest coverage correction
-
-### Initial observation
-
-The original integrity checker successfully verified
-all 33 manifest-listed attachments but incorrectly
-classified eight original notice.json files as
-unexpected.
-
-All six initial regression tests passed, revealing
-a gap in test coverage for the real dataset layout.
-
-### Root cause
-
-The supplied SHA-256 manifest covers attachments
-rather than all procurement evidence files.
-
-### Resolution
-
-- Discover solicitation directories dynamically.
-- Verify attachments against supplied checksums.
-- Validate expected notice files separately.
-- Record observed SHA-256 hashes for notice files.
-- Reject missing, malformed or unexpected notices.
-- Preserve all original assessment files.
-- Add five notice-specific regression tests.
-
-### Limitation
-
-Notice files have no supplied reference checksum.
-Structural validation and observed hashes do not
-independently prove their original authenticity.
-
-### Validation
-
-Initial attachment verification: 33/33 passed.
-Initial regression tests: 6/6 passed.
-Updated verification and regression tests:
-Pending execution.
+Document parsing, retrieval and full agent execution
+remain to be implemented.
