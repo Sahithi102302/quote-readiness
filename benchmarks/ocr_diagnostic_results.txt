@@ -1,0 +1,40 @@
+OCR DIAGNOSTIC BENCHMARK
+
+Solicitation: FA460026Q0077
+Physical PDF page: 6
+Engine: Tesseract 5.4.0
+
+250 DPI, PSM 3
+Runtime: 0.69 seconds
+Characters: 267
+Line number and quantity missing.
+
+300 DPI, PSM 6
+Runtime: 0.58 seconds
+Characters: 217
+Recovered: 0001, 1 Lot
+
+300 DPI, PSM 11
+Runtime: 0.67 seconds
+Characters: 228
+Line number recovered; quantity missing.
+
+350 DPI, PSM 11
+Runtime: 0.73 seconds
+Characters: 228
+Line number recovered; quantity missing.
+
+FINAL INGESTION RESULTS
+
+Documents: 41/41
+Solicitations: 8/8
+Evidence blocks: 1432
+OCR evidence blocks: 57
+Supplementary OCR blocks: 6
+Duplicate evidence identifiers: 0
+Runtime: 70.222 seconds
+Sampled Python RSS: 101.98 MB
+Regression tests: 33/33
+Regression test runtime: 2.23 seconds
+
+OCR results remain subject to source verification.

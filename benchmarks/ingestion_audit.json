@@ -1,0 +1,862 @@
+{
+  "documents_discovered": 41,
+  "document_status_counts": {
+    "success": 41
+  },
+  "document_format_counts": {
+    "json": 8,
+    "docx": 9,
+    "pdf": 18,
+    "xlsx": 6
+  },
+  "total_evidence_blocks": 1432,
+  "extraction_method_counts": {
+    "json_field": 302,
+    "table": 188,
+    "paragraph": 164,
+    "native_text": 384,
+    "spreadsheet": 337,
+    "ocr": 57
+  },
+  "solicitation_evidence_counts": {
+    "140A2326Q0259": 141,
+    "2031JW26Q00082": 177,
+    "36C24526Q0502": 336,
+    "36C25626Q1283": 169,
+    "36C26226Q1184": 220,
+    "70Z02326Q72130001": 179,
+    "7571TE26Q00072": 132,
+    "FA460026Q0077": 78
+  },
+  "elapsed_seconds": 70.222,
+  "sampled_python_rss_mb": 101.98,
+  "memory_measurement_limitation": "Python RSS sampled after each document. Not a true peak measurement and excludes Tesseract subprocess memory.",
+  "documents": [
+    {
+      "solicitation_id": "140A2326Q0259",
+      "source_file": "140A2326Q0259/notice.json",
+      "source_type": "json",
+      "status": "success",
+      "evidence_blocks": 34,
+      "elapsed_seconds": 0.003221,
+      "metadata": {
+        "top_level_keys": [
+          "_about",
+          "notice_id",
+          "url",
+          "solicitation_number",
+          "title",
+          "notice_type",
+          "posted",
+          "response_deadline",
+          "response_deadline_time_zone",
+          "set_aside",
+          "naics",
+          "product_service_code",
+          "place_of_performance",
+          "contacts",
+          "description",
+          "attachments"
+        ],
+        "field_count": 34
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "140A2326Q0259",
+      "source_file": "140A2326Q0259/attachments/Attachment_1_Characteristics__SIPI_Desktops.docx",
+      "source_type": "docx",
+      "status": "success",
+      "evidence_blocks": 41,
+      "elapsed_seconds": 0.040654,
+      "metadata": {
+        "body_paragraphs": 1,
+        "body_tables": 1,
+        "sections": 1,
+        "inline_shapes": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "140A2326Q0259",
+      "source_file": "140A2326Q0259/attachments/Attachment_2_DIAR_1452_280-2_Supplement.docx",
+      "source_type": "docx",
+      "status": "success",
+      "evidence_blocks": 21,
+      "elapsed_seconds": 0.03014,
+      "metadata": {
+        "body_paragraphs": 39,
+        "body_tables": 0,
+        "sections": 1,
+        "inline_shapes": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "140A2326Q0259",
+      "source_file": "140A2326Q0259/attachments/Attachment_3_IEE_Representation_Form.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 1,
+      "elapsed_seconds": 0.04844,
+      "metadata": {
+        "total_pages": 1,
+        "native_text_pages": 1,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "140A2326Q0259",
+      "source_file": "140A2326Q0259/attachments/Sol_140A2326Q0259.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 44,
+      "elapsed_seconds": 1.19724,
+      "metadata": {
+        "total_pages": 35,
+        "native_text_pages": 35,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "2031JW26Q00082",
+      "source_file": "2031JW26Q00082/notice.json",
+      "source_type": "json",
+      "status": "success",
+      "evidence_blocks": 45,
+      "elapsed_seconds": 0.002024,
+      "metadata": {
+        "top_level_keys": [
+          "_about",
+          "notice_id",
+          "url",
+          "solicitation_number",
+          "title",
+          "notice_type",
+          "posted",
+          "response_deadline",
+          "response_deadline_time_zone",
+          "set_aside",
+          "naics",
+          "product_service_code",
+          "place_of_performance",
+          "contacts",
+          "description",
+          "attachments"
+        ],
+        "field_count": 45
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "2031JW26Q00082",
+      "source_file": "2031JW26Q00082/attachments/2031JW26Q00082 Att. 1  Price Sheet_ Amendment 0001.xlsx",
+      "source_type": "xlsx",
+      "status": "success",
+      "evidence_blocks": 5,
+      "elapsed_seconds": 0.018865,
+      "metadata": {
+        "sheets": [
+          {
+            "sheet_name": "150 hours",
+            "sheet_state": "visible",
+            "nonempty_rows": 5,
+            "formula_count": 1,
+            "missing_formula_caches": 0
+          }
+        ]
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "2031JW26Q00082",
+      "source_file": "2031JW26Q00082/attachments/2031JW26Q00082 Att. 2 Initial Staffing Plan.docx",
+      "source_type": "docx",
+      "status": "success",
+      "evidence_blocks": 6,
+      "elapsed_seconds": 0.019539,
+      "metadata": {
+        "body_paragraphs": 6,
+        "body_tables": 1,
+        "sections": 1,
+        "inline_shapes": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "2031JW26Q00082",
+      "source_file": "2031JW26Q00082/attachments/2031JW26Q00082 Att. 3 Monthly Workforce Report.docx",
+      "source_type": "docx",
+      "status": "success",
+      "evidence_blocks": 4,
+      "elapsed_seconds": 0.02095,
+      "metadata": {
+        "body_paragraphs": 3,
+        "body_tables": 2,
+        "sections": 1,
+        "inline_shapes": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "2031JW26Q00082",
+      "source_file": "2031JW26Q00082/attachments/2031JW26Q00082_0001.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 2,
+      "elapsed_seconds": 0.046489,
+      "metadata": {
+        "total_pages": 1,
+        "native_text_pages": 1,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "2031JW26Q00082",
+      "source_file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 111,
+      "elapsed_seconds": 2.521479,
+      "metadata": {
+        "total_pages": 110,
+        "native_text_pages": 110,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "2031JW26Q00082",
+      "source_file": "2031JW26Q00082/attachments/Redacted_TSF-1013 Sole Source Justification_Brand Name_Final_Redacted.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 4,
+      "elapsed_seconds": 0.128607,
+      "metadata": {
+        "total_pages": 4,
+        "native_text_pages": 4,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C24526Q0502",
+      "source_file": "36C24526Q0502/notice.json",
+      "source_type": "json",
+      "status": "success",
+      "evidence_blocks": 41,
+      "elapsed_seconds": 0.001968,
+      "metadata": {
+        "top_level_keys": [
+          "_about",
+          "notice_id",
+          "url",
+          "solicitation_number",
+          "title",
+          "notice_type",
+          "posted",
+          "response_deadline",
+          "response_deadline_time_zone",
+          "set_aside",
+          "naics",
+          "product_service_code",
+          "place_of_performance",
+          "contacts",
+          "description",
+          "attachments"
+        ],
+        "field_count": 40
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C24526Q0502",
+      "source_file": "36C24526Q0502/attachments/2015-4265.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 14,
+      "elapsed_seconds": 18.597182,
+      "metadata": {
+        "total_pages": 11,
+        "native_text_pages": 0,
+        "ocr_processed_pages": 11,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C24526Q0502",
+      "source_file": "36C24526Q0502/attachments/36C24526Q0502.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 105,
+      "elapsed_seconds": 2.016339,
+      "metadata": {
+        "total_pages": 102,
+        "native_text_pages": 102,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C24526Q0502",
+      "source_file": "36C24526Q0502/attachments/36C24526Q0502_1.docx",
+      "source_type": "docx",
+      "status": "success",
+      "evidence_blocks": 64,
+      "elapsed_seconds": 0.057561,
+      "metadata": {
+        "body_paragraphs": 43,
+        "body_tables": 4,
+        "sections": 1,
+        "inline_shapes": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C24526Q0502",
+      "source_file": "36C24526Q0502/attachments/ROBOTIC NEUROLOGY EQUIPMENT SOFTWARE LINE ITEMS.xlsx",
+      "source_type": "xlsx",
+      "status": "success",
+      "evidence_blocks": 112,
+      "elapsed_seconds": 0.034541,
+      "metadata": {
+        "sheets": [
+          {
+            "sheet_name": "Sheet1",
+            "sheet_state": "visible",
+            "nonempty_rows": 112,
+            "formula_count": 0,
+            "missing_formula_caches": 0
+          }
+        ]
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C25626Q1283",
+      "source_file": "36C25626Q1283/notice.json",
+      "source_type": "json",
+      "status": "success",
+      "evidence_blocks": 43,
+      "elapsed_seconds": 0.002043,
+      "metadata": {
+        "top_level_keys": [
+          "_about",
+          "notice_id",
+          "url",
+          "solicitation_number",
+          "title",
+          "notice_type",
+          "posted",
+          "response_deadline",
+          "response_deadline_time_zone",
+          "set_aside",
+          "naics",
+          "product_service_code",
+          "place_of_performance",
+          "contacts",
+          "description",
+          "attachments"
+        ],
+        "field_count": 43
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C25626Q1283",
+      "source_file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+      "source_type": "docx",
+      "status": "success",
+      "evidence_blocks": 31,
+      "elapsed_seconds": 0.029377,
+      "metadata": {
+        "body_paragraphs": 10,
+        "body_tables": 4,
+        "sections": 1,
+        "inline_shapes": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C25626Q1283",
+      "source_file": "36C25626Q1283/attachments/36C25626Q1283_1.docx",
+      "source_type": "docx",
+      "status": "success",
+      "evidence_blocks": 32,
+      "elapsed_seconds": 0.028418,
+      "metadata": {
+        "body_paragraphs": 13,
+        "body_tables": 4,
+        "sections": 1,
+        "inline_shapes": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C25626Q1283",
+      "source_file": "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 4,
+      "elapsed_seconds": 3.059668,
+      "metadata": {
+        "total_pages": 1,
+        "native_text_pages": 1,
+        "ocr_processed_pages": 1,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C25626Q1283",
+      "source_file": "36C25626Q1283/attachments/Attachment D.1  BAA.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 8,
+      "elapsed_seconds": 0.475523,
+      "metadata": {
+        "total_pages": 7,
+        "native_text_pages": 7,
+        "ocr_processed_pages": 1,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C25626Q1283",
+      "source_file": "36C25626Q1283/attachments/Brand Name Justification.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 3,
+      "elapsed_seconds": 5.592022,
+      "metadata": {
+        "total_pages": 2,
+        "native_text_pages": 1,
+        "ocr_processed_pages": 1,
+        "supplementary_ocr_pages": 1,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C25626Q1283",
+      "source_file": "36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 48,
+      "elapsed_seconds": 0.4679,
+      "metadata": {
+        "total_pages": 38,
+        "native_text_pages": 38,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C26226Q1184",
+      "source_file": "36C26226Q1184/notice.json",
+      "source_type": "json",
+      "status": "success",
+      "evidence_blocks": 35,
+      "elapsed_seconds": 0.001878,
+      "metadata": {
+        "top_level_keys": [
+          "_about",
+          "notice_id",
+          "url",
+          "solicitation_number",
+          "title",
+          "notice_type",
+          "posted",
+          "response_deadline",
+          "response_deadline_time_zone",
+          "set_aside",
+          "naics",
+          "product_service_code",
+          "place_of_performance",
+          "contacts",
+          "description",
+          "attachments"
+        ],
+        "field_count": 35
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C26226Q1184",
+      "source_file": "36C26226Q1184/attachments/36C26226Q1184.docx",
+      "source_type": "docx",
+      "status": "success",
+      "evidence_blocks": 34,
+      "elapsed_seconds": 0.020055,
+      "metadata": {
+        "body_paragraphs": 19,
+        "body_tables": 4,
+        "sections": 2,
+        "inline_shapes": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C26226Q1184",
+      "source_file": "36C26226Q1184/attachments/Announcment Info Teleradiology Interpretation Services.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 1,
+      "elapsed_seconds": 0.025701,
+      "metadata": {
+        "total_pages": 1,
+        "native_text_pages": 1,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C26226Q1184",
+      "source_file": "36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+      "source_type": "xlsx",
+      "status": "success",
+      "evidence_blocks": 120,
+      "elapsed_seconds": 0.064662,
+      "metadata": {
+        "sheets": [
+          {
+            "sheet_name": "Total all sites",
+            "sheet_state": "visible",
+            "nonempty_rows": 14,
+            "formula_count": 43,
+            "missing_formula_caches": 0
+          },
+          {
+            "sheet_name": "List",
+            "sheet_state": "hidden",
+            "nonempty_rows": 106,
+            "formula_count": 0,
+            "missing_formula_caches": 0
+          }
+        ]
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "36C26226Q1184",
+      "source_file": "36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 30,
+      "elapsed_seconds": 0.30574,
+      "metadata": {
+        "total_pages": 27,
+        "native_text_pages": 27,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "70Z02326Q72130001",
+      "source_file": "70Z02326Q72130001/notice.json",
+      "source_type": "json",
+      "status": "success",
+      "evidence_blocks": 39,
+      "elapsed_seconds": 0.001064,
+      "metadata": {
+        "top_level_keys": [
+          "_about",
+          "notice_id",
+          "url",
+          "solicitation_number",
+          "title",
+          "notice_type",
+          "posted",
+          "response_deadline",
+          "response_deadline_time_zone",
+          "set_aside",
+          "naics",
+          "product_service_code",
+          "place_of_performance",
+          "contacts",
+          "description",
+          "attachments"
+        ],
+        "field_count": 38
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "70Z02326Q72130001",
+      "source_file": "70Z02326Q72130001/attachments/final Combined Synopsis Solicitation.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 7,
+      "elapsed_seconds": 0.062416,
+      "metadata": {
+        "total_pages": 7,
+        "native_text_pages": 7,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "70Z02326Q72130001",
+      "source_file": "70Z02326Q72130001/attachments/Pricing Worksheet.xlsx",
+      "source_type": "xlsx",
+      "status": "success",
+      "evidence_blocks": 7,
+      "elapsed_seconds": 0.006623,
+      "metadata": {
+        "sheets": [
+          {
+            "sheet_name": "Sheet1",
+            "sheet_state": "visible",
+            "nonempty_rows": 7,
+            "formula_count": 4,
+            "missing_formula_caches": 0
+          }
+        ]
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "70Z02326Q72130001",
+      "source_file": "70Z02326Q72130001/attachments/Questions for RFQ 70Z02326Q72110005.xlsx",
+      "source_type": "xlsx",
+      "status": "success",
+      "evidence_blocks": 7,
+      "elapsed_seconds": 0.009158,
+      "metadata": {
+        "sheets": [
+          {
+            "sheet_name": "Sheet1",
+            "sheet_state": "visible",
+            "nonempty_rows": 7,
+            "formula_count": 0,
+            "missing_formula_caches": 0
+          }
+        ]
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "70Z02326Q72130001",
+      "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+      "source_type": "docx",
+      "status": "success",
+      "evidence_blocks": 119,
+      "elapsed_seconds": 0.032738,
+      "metadata": {
+        "body_paragraphs": 59,
+        "body_tables": 2,
+        "sections": 1,
+        "inline_shapes": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "7571TE26Q00072",
+      "source_file": "7571TE26Q00072/notice.json",
+      "source_type": "json",
+      "status": "success",
+      "evidence_blocks": 32,
+      "elapsed_seconds": 0.0014,
+      "metadata": {
+        "top_level_keys": [
+          "_about",
+          "notice_id",
+          "url",
+          "solicitation_number",
+          "title",
+          "notice_type",
+          "posted",
+          "response_deadline",
+          "response_deadline_time_zone",
+          "set_aside",
+          "naics",
+          "product_service_code",
+          "place_of_performance",
+          "contacts",
+          "description",
+          "attachments"
+        ],
+        "field_count": 32
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "7571TE26Q00072",
+      "source_file": "7571TE26Q00072/attachments/BOM.xlsx",
+      "source_type": "xlsx",
+      "status": "success",
+      "evidence_blocks": 86,
+      "elapsed_seconds": 0.026357,
+      "metadata": {
+        "sheets": [
+          {
+            "sheet_name": "BoM",
+            "sheet_state": "visible",
+            "nonempty_rows": 86,
+            "formula_count": 0,
+            "missing_formula_caches": 0
+          }
+        ]
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "7571TE26Q00072",
+      "source_file": "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 10,
+      "elapsed_seconds": 0.096247,
+      "metadata": {
+        "total_pages": 7,
+        "native_text_pages": 7,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "7571TE26Q00072",
+      "source_file": "7571TE26Q00072/attachments/SOW Cisco Network Hardware and Software.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 4,
+      "elapsed_seconds": 0.033224,
+      "metadata": {
+        "total_pages": 4,
+        "native_text_pages": 4,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "FA460026Q0077",
+      "source_file": "FA460026Q0077/notice.json",
+      "source_type": "json",
+      "status": "success",
+      "evidence_blocks": 33,
+      "elapsed_seconds": 0.001619,
+      "metadata": {
+        "top_level_keys": [
+          "_about",
+          "notice_id",
+          "url",
+          "solicitation_number",
+          "title",
+          "notice_type",
+          "posted",
+          "response_deadline",
+          "response_deadline_time_zone",
+          "set_aside",
+          "naics",
+          "product_service_code",
+          "place_of_performance",
+          "contacts",
+          "description",
+          "attachments"
+        ],
+        "field_count": 33
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "FA460026Q0077",
+      "source_file": "FA460026Q0077/attachments/Attachment 01 - Statement of Need - 26 June 2026.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 2,
+      "elapsed_seconds": 0.013691,
+      "metadata": {
+        "total_pages": 2,
+        "native_text_pages": 2,
+        "ocr_processed_pages": 0,
+        "supplementary_ocr_pages": 0,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    },
+    {
+      "solicitation_id": "FA460026Q0077",
+      "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+      "source_type": "pdf",
+      "status": "success",
+      "evidence_blocks": 43,
+      "elapsed_seconds": 34.920757,
+      "metadata": {
+        "total_pages": 29,
+        "native_text_pages": 5,
+        "ocr_processed_pages": 25,
+        "supplementary_ocr_pages": 4,
+        "supplementary_ocr_failures": 0,
+        "failed_pages": 0,
+        "empty_or_unreadable_pages": 0
+      },
+      "issues": []
+    }
+  ]
+}

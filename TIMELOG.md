@@ -4,15 +4,28 @@ Assessment time budget: 14 hours (840 minutes).
 
 | Date | Task | Actual Time (minutes) |
 |------|------|-----------------------|
-| 2026-12-13 | Assessment review and architecture planning | |
-| 2026-12-13 | Environment setup, Ollama and Tesseract installation | |
-| 2026-12-13 | Local model benchmarking and tool-calling validation | |
-| 2026-12-13 | Configuration and LLM client implementation | |
-| 2026-12-13 | Dataset integrity validation and regression testing | |
-| 2026-12-13 | GitHub setup and documentation | |
+| 2026-12-13 | Assessment review and architecture planning | TBD |
+| 2026-12-13 | Environment setup, Ollama and Tesseract installation | TBD |
+| 2026-12-13 | Local model benchmarking and tool-calling validation | TBD |
+| 2026-12-13 | Configuration and LLM client implementation | TBD |
+| 2026-12-13 | Dataset integrity validation and regression testing | TBD |
+| 2026-12-13 | GitHub setup and documentation | TBD |
+| 2026-12-13 | Multi-format document ingestion and evidence generation | TBD |
+| 2026-12-13 | Parser regression testing and ingestion benchmarking | TBD |
+| 2026-12-13 | Source evidence validation and extraction quality analysis | TBD |
+| 2026-12-13 | OCR diagnostics and configuration benchmarking | TBD |
+| 2026-12-13 | Adaptive OCR implementation and regression testing | TBD |
+| 2026-12-13 | Final ingestion validation, documentation and Git checkpoint | TBD |
 
 ## Time Summary
 
 - Total time budget: 840 minutes
 - Total time spent: TBD
 - Remaining time: TBD
+
+## Notes
+
+- Time includes planning, implementation, AI-assisted development, debugging, testing, benchmarking and documentation.
+- Personal breaks and unrelated activities are excluded.
+- Retrospective time estimates are identified as approximate.
+- Optional enhancements are deferred when necessary to remain within the assessment time budget.
