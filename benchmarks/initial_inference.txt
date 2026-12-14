@@ -1,0 +1,19 @@
+(.venv) PS C:\Users\Sahithi\AI_Projects\quote-readiness> python -m benchmarks.tool_smoke
+Step 1: lookup_inventory
+Tool result: {'product': 'Business laptop', 'quantity': 37, 'unit': 'EA'}
+
+Question: What quantity is requested for TEST-001?
+Selected tools: ['lookup_inventory']
+Final answer: The quantity requested for TEST-001 is 37 units (EA).
+Elapsed seconds: 24.60
+Result: PASS
+Step 1: lookup_delivery
+Tool result: {'delivery_date': '2027-01-15', 'destination': 'Test warehouse'}
+
+Question: What is the delivery date for TEST-001? Use YYYY-MM-DD format.
+Selected tools: ['lookup_delivery']
+Final answer: The delivery date for TEST-001 is 2027-01-15.
+Elapsed seconds: 14.30
+Result: PASS
+
+Smoke test: 2/2 passed

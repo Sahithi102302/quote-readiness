@@ -1,0 +1,26 @@
+{
+  "expected_files": 33,
+  "verified_files": 33,
+  "missing_files": [],
+  "modified_files": [],
+  "unexpected_files": [],
+  "invalid_entries": [],
+  "read_errors": [],
+  "expected_notices": 8,
+  "validated_notices": 8,
+  "missing_notices": [],
+  "invalid_notices": [],
+  "notice_hashes": {
+    "140A2326Q0259/notice.json": "457fdfa9389016bbb7be325f385115335e151b3485874db215e36907c933462e",
+    "2031JW26Q00082/notice.json": "70b951ebc48046a12cf69bef682c0e14645bd1b08c5c0d9a41ca53ad46a87e74",
+    "36C24526Q0502/notice.json": "db32b18e350fc9ddf98e5f8e84a67c7020bf9795b164d8158bb47fb9bc83862c",
+    "36C25626Q1283/notice.json": "cd720570581632fe2fb90bcf44a16bde7719e230e29ea139d5d375fc02cf4709",
+    "36C26226Q1184/notice.json": "d5f504b557c3f31dc4ecb20d9b33fa656f0890862ff114d783b2158feadcad65",
+    "70Z02326Q72130001/notice.json": "658702a700dcea93ad149ac7bade954dddb619374bab7c143318d25fb1621db4",
+    "7571TE26Q00072/notice.json": "ccae082cf45ae83bd0295d85cbe21218351bad043587be616c7aa9037c73d517",
+    "FA460026Q0077/notice.json": "6da9584a0ced1b7c910fe9ae3914171bc4a57936f2207835b14e62d48552d704"
+  },
+  "passed": true,
+  "elapsed_seconds": 0.057,
+  "notice_integrity_limitation": "Notice files are not covered by the supplied checksum manifest. Their JSON structure was validated and observed SHA-256 hashes recorded. These hashes do not independently establish original-file authenticity."
+}
