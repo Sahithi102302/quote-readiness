@@ -34,3 +34,10 @@ Assessment time budget: 14 hours (840 minutes).
 | 2026-12-14 | Retrieval regression testing and index construction | TBD |
 | 2026-12-14 | Manual retrieval validation and benchmark evaluation | TBD |
 | 2026-12-14 | Phase 3 documentation and Git checkpoint | TBD |
+
+| 2026-12-14/15 | Agent tools, investigation loop and citation verification | TBD |
+| 2026-12-14/15 | Agent regression tests and initial live benchmark | TBD |
+| 2026-12-14/15 | Context-budget diagnosis and recovery implementation | TBD |
+| 2026-12-14/15 | Live recovery investigations and benchmark validation | TBD |
+| 2026-12-15 | Pagination and truncation hardening | TBD |
+| 2026-12-15 | Final regression validation, documentation and Git checkpoint | TBD |

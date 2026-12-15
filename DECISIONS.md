@@ -187,3 +187,16 @@ Limitations:
 Development benchmarks use known evidence and do not establish held-out retrieval, question-answering or citation accuracy. Lexical vocabulary mismatch, overlapping OCR evidence and heuristic ranking remain potential limitations.
 
 Retrieval result limits alone do not guarantee compliance with the model context window. Agent-level context budgeting remains necessary.
+
+### D010 — Bounded Model-Directed Investigation and Context Recovery
+
+- Implemented a custom investigation agent using locally served Qwen3.5 4B with six validated, read-only tools. The model selects tools, arguments, investigation paths, and termination based on observations.
+- Enforced solicitation scope, tool allowlisting, argument validation, repetition limits, step limits, and context-budget guards.
+- Added citation verification against indexed source text and evidence actually delivered to the model.
+- Initial live benchmark passed 1/3 cases; cancellation and amended-deadline investigations terminated due to context-budget exhaustion.
+- Introduced context compaction, bounded evidence excerpts, and persistent observation tracking. The recovery benchmark passed 3/3 cases, averaging 191.422 seconds per investigation.
+- Added explicit block/text truncation metadata and pagination based on delivered block counts rather than requested limits.
+- Hardened cancellation investigation succeeded in 201.265 seconds with four model-selected tool calls and two accepted citations.
+- Final regression suite: 73/73 passed, including nine agent-specific tests.
+
+**Trade-offs and limitations:** CPU inference remains the primary latency bottleneck. Context estimation is heuristic, compaction can discard useful context, and long evidence blocks may require additional retrieval. Citation validation establishes quotation grounding, not semantic entailment. Pagination metadata was validated, but live continuation using the returned offset was not observed. Mock security tests establish execution-layer restrictions, not comprehensive prompt-injection resistance. Benchmark results represent three known smoke-test cases rather than general accuracy.

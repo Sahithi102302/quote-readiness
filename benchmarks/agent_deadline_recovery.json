@@ -1,0 +1,85 @@
+{
+  "status": "answered",
+  "answer": "The amended quote submission deadline is 18 August 2026 at 11:00 AM CDT (2026-08-18T11:00:00-05:00). This was extended from the original deadline of 12 August 2026, 11:00 AM via Amendment 0002 dated 8/12/2026.",
+  "citations": [
+    {
+      "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+      "quote": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.",
+      "source_file": "FA460026Q0077/notice.json",
+      "location": "/description",
+      "extraction_method": "json_field",
+      "requires_review": false
+    },
+    {
+      "evidence_id": "ev_189c5efb4a218b811a2643d6f7c05bc1",
+      "quote": "2026-08-18T11:00:00-05:00",
+      "source_file": "FA460026Q0077/notice.json",
+      "location": "/response_deadline",
+      "extraction_method": "json_field",
+      "requires_review": false
+    }
+  ],
+  "reason": "model_finished",
+  "trace": [
+    {
+      "step": 1,
+      "tool": "search_evidence",
+      "arguments": "{\"query\":\"quote submission deadline amended\",\"solicitation\":\"FA460026Q0077\",\"limit\":5}",
+      "observation": {
+        "items": [
+          {
+            "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+            "source_file": "FA460026Q0077/notice.json",
+            "location": "/description",
+            "text": "Amendment 0002 (8/12/2026):\u00a0The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026):\u00a0The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule class waiver for this NAICS.\n\n---\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with the format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart 12.202(b)(1), as supplemented with additional information included in the notice. This announcement constitutes the only solicitation; quotes are being requested, and a separate solicitation will not be issued.\n\nThe 55th Contracting Squadron has an ongoing requirement to purchase a spectrum analyzer that meets or exceeds the salient characteristics outlined in the Statement of Need.\n\nTotal Small Business Set-Aside under NAICS 334515 - Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals\n\nQUESTIONS: All questions concerning this solicitation shall be sent in writing to the Contracting Office by 6 August 2026, 11:00 AM. Answers to all questions will be posted via amendment to www.sam.gov as soon as readily available.\n\nQUOTES: All offers must be submitted to the Contracting Office by 12 August 2026, 11:00 AM CDT.",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "evidence_id": "ev_20f7a44598eaead36d5b5d7b90effde4",
+            "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+            "location": "Page 1",
+            "text": "                                                                        1\n\n\n            COMBINED PRESOLICITATION/SOLICITATION\n\n                            FA460026Q00770002\n\n                            55 CS Spectrum Analyzer\n\n                                    Offutt AFB, NE\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with\nthe format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart\n12.202(b)(1), as supplemented with additional information included in the notice. This\nannouncement constitutes the only solicitation; quotes are being requested, and a separate\nsolicitation will not be issued.\n\nSolicitation number FA4600-26-Q-00770001 is issued as a Request for Quotation (RFQ) for a\nspectrum analyzer that meet or exceeds the salient characteristics outlined in the Statement of\nNeed.\n\nThis acquisition is set aside for a small business concern under NAICS 334511, Diagnostic,\nMeasuring and Testing Equipment. This solicitation incorporates provisions and clauses by\nreference. The full text of provisions and clauses may be accessed electronically at\nwww.acquisition.gov. All prospective offerors must be registered in the System for Award\nManagement (SAM) at www.sam.gov. Lack of a SAM registration will make an offeror\nineligible for award.\n\nQUESTIONS DUE DATE AND TIME\n\nAll questions concerning this solicitation shall be sent in writing to the Contracting Office by 6\nAugust 2026, 11:00 AM. Answers to all questions will be posted via amendment to\nwww.sam.gov as soon as readily available.\n\nOFFER DUE DATE AND TIME\n\nAll offers must be submitted to the Contracting Office by 18 August 2026, 11:00 AM CDT.\n\nCONTRACTING OFFICE CONTACT INFORMATION\n\nAll information regarding this solicitation shall be sent by email to:\n\nCont",
+            "extraction_method": "native_text",
+            "requires_review": false,
+            "text_truncated": true
+          },
+          {
+            "evidence_id": "ev_caa77587ad251cb070b53fb6a270a1ab",
+            "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+            "location": "Page 2",
+            "text": "                                                                        2\n\n\n52.212-1 Instructions to Offerors\u2014Commercial Products and Commercial Services.\n\nInstructions to Offerors\u2014Commercial Products and Commercial Services\n\n(a) Submission of offers. Submit signed and dated offers to the Contracting Office specified\nabove, at or before 18 August 2026, 11:00 AM CDT. As a minimum, offers shall include\u2014\n        (1) The solicitation number;\n        (2) The name, address, telephone number of the Offeror;\n        (3) The Offeror\u2019s Unique Entity Identifier (UEI) and, if applicable, Electronic Funds\nTransfer (EFT) indicator;\n        (4) Information necessary to evaluate the factors contained in the provision at 52.212-2 or\nas described in the solicitation;\n        (5) Responses to provisions that require Offeror completion of information,\nrepresentations, and certifications (other than those collected via the System for Award\nManagement (SAM)); and\n        (6) A statement specifying the extent of agreement with all terms, conditions, and\nprovisions included in the solicitation and any solicitation amendments.\n        (7) The offeror is required to submit one electronic copy of the completed pricing in\naccordance with the CLIN structure of this solicitation. The offeror must fill out the solicitation\ncompletely.\n        (8) The offeror is required to submit, no more than 5 pages, a plan describing how they\nwill meet the requirements outlined in the Statement of Need (SON). The plan shall describe\nhow the offeror will conform to the requirements outlined within the SON. The plan shall also\ninclude all specifications of parts and equipment necessary for completion of the project.\nTechnical information must address the salient characteristics outlined in the SON to facilitate\neval",
+            "extraction_method": "native_text",
+            "requires_review": false,
+            "text_truncated": true
+          },
+          {
+            "evidence_id": "ev_189c5efb4a218b811a2643d6f7c05bc1",
+            "source_file": "FA460026Q0077/notice.json",
+            "location": "/response_deadline",
+            "text": "2026-08-18T11:00:00-05:00",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "evidence_id": "ev_ed3811b13eab7accf2b93c7548e1ab66",
+            "source_file": "FA460026Q0077/notice.json",
+            "location": "/response_deadline_time_zone",
+            "text": "America/Chicago",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "step": 2,
+      "tool": "finish",
+      "arguments": "{\"answer\":\"The amended quote submission deadline is 18 August 2026 at 11:00 AM CDT (2026-08-18T11:00:00-05:00). This was extended from the original deadline of 12 August 2026, 11:00 AM via Amendment 0002 dated 8/12/2026.\",\"status\":\"answered\",\"citations\":[{\"evidence_id\":\"ev_827f650355c90ff3e4892e706c75904d\",\"quote\":\"Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\"},{\"evidence_id\":\"ev_189c5efb4a218b811a2643d6f7c05bc1\",\"quote\":\"2026-08-18T11:00:00-05:00\"}]}",
+      "accepted": true
+    }
+  ],
+  "elapsed_seconds": 158.156,
+  "model": "qwen3.5:4b"
+}
