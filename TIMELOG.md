@@ -29,3 +29,8 @@ Assessment time budget: 14 hours (840 minutes).
 - Personal breaks and unrelated activities are excluded.
 - Retrospective time estimates are identified as approximate.
 - Optional enhancements are deferred when necessary to remain within the assessment time budget.
+
+| 2026-12-14 | SQLite FTS5 evidence indexing and retrieval implementation | TBD |
+| 2026-12-14 | Retrieval regression testing and index construction | TBD |
+| 2026-12-14 | Manual retrieval validation and benchmark evaluation | TBD |
+| 2026-12-14 | Phase 3 documentation and Git checkpoint | TBD |

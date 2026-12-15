@@ -1,0 +1,351 @@
+{
+  "cases": [
+    {
+      "case": "Coast Guard RAM",
+      "query": "RAM memory 96 GB",
+      "solicitation": "70Z02326Q72130001",
+      "rank": 1,
+      "elapsed_ms": 1.454,
+      "hits": [
+        {
+          "evidence_id": "ev_c59c33efe43d8f2d6dc10a83ecd39114",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Table 1, Row 9"
+        },
+        {
+          "evidence_id": "ev_bfe64460fcdfd003c47f97c782da001a",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Table 1, Row 11"
+        },
+        {
+          "evidence_id": "ev_4280b9991b3d996f233a3b7866298a59",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Table 1, Row 8"
+        },
+        {
+          "evidence_id": "ev_9390336fb1f7fb6be49a5a5075ac5eb3",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Table 1, Row 10"
+        },
+        {
+          "evidence_id": "ev_27dadad18198f5d4ec35d44aad689eea",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Table 1, Row 12"
+        }
+      ]
+    },
+    {
+      "case": "Coast Guard storage",
+      "query": "storage 4 TB",
+      "solicitation": "70Z02326Q72130001",
+      "rank": 1,
+      "elapsed_ms": 3.059,
+      "hits": [
+        {
+          "evidence_id": "ev_7808bea4687d904b1e32ee33587e2124",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Table 1, Row 13"
+        },
+        {
+          "evidence_id": "ev_db449b5c904e936b85e44deaef2ca72a",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Paragraph 47"
+        },
+        {
+          "evidence_id": "ev_9ba06ea6bee1e74f928a53205a321a15",
+          "source_file": "70Z02326Q72130001/attachments/final Combined Synopsis Solicitation.pdf",
+          "location": "Page 3"
+        },
+        {
+          "evidence_id": "ev_24b4defe1a2bd9759b3cbfe5e34fac92",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Paragraph 46"
+        },
+        {
+          "evidence_id": "ev_2ce7147acead1013526305fe65194515",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Table 1, Row 14"
+        },
+        {
+          "evidence_id": "ev_dbb7e866d8977ea354e453fb98f604d7",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Table 1, Row 58"
+        },
+        {
+          "evidence_id": "ev_34b28043fe2d3d4aabf0f486fb1f24ee",
+          "source_file": "70Z02326Q72130001/notice.json",
+          "location": "/description, segment 1"
+        },
+        {
+          "evidence_id": "ev_b3d8a51d15f41132f0db857671217179",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Paragraph 24"
+        },
+        {
+          "evidence_id": "ev_a56165ef585621b17632b97e6f0ef324",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Paragraph 25"
+        },
+        {
+          "evidence_id": "ev_1756665e7d4f5a403dec2139f4e3ddcd",
+          "source_file": "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+          "location": "Table 1, Row 30"
+        }
+      ]
+    },
+    {
+      "case": "Cisco exact part",
+      "query": "IOSXE-CTRL-MODE",
+      "solicitation": "7571TE26Q00072",
+      "rank": 3,
+      "elapsed_ms": 2.675,
+      "hits": [
+        {
+          "evidence_id": "ev_021ebaf4bc018913d9d3418c4187fcbb",
+          "source_file": "7571TE26Q00072/attachments/BOM.xlsx",
+          "location": "'BoM'!A43:E43"
+        },
+        {
+          "evidence_id": "ev_9ae8cc58858c1ed54062841d54a2c980",
+          "source_file": "7571TE26Q00072/attachments/BOM.xlsx",
+          "location": "'BoM'!A32:E32"
+        },
+        {
+          "evidence_id": "ev_e0ab5bbd45d53b3675d47f673ab65387",
+          "source_file": "7571TE26Q00072/attachments/BOM.xlsx",
+          "location": "'BoM'!A13:E13"
+        },
+        {
+          "evidence_id": "ev_4a35899b967a99d998ff3fdd4050a01d",
+          "source_file": "7571TE26Q00072/attachments/BOM.xlsx",
+          "location": "'BoM'!A56:E56"
+        },
+        {
+          "evidence_id": "ev_7dcb2cf765b76a19cbc4813e14d5cd5f",
+          "source_file": "7571TE26Q00072/attachments/BOM.xlsx",
+          "location": "'BoM'!A26:E26"
+        },
+        {
+          "evidence_id": "ev_8aaa038f948cc4c355a390c88e718d99",
+          "source_file": "7571TE26Q00072/attachments/BOM.xlsx",
+          "location": "'BoM'!A38:E38"
+        }
+      ]
+    },
+    {
+      "case": "Teleradiology CT",
+      "query": "CT Exams",
+      "solicitation": "36C26226Q1184",
+      "rank": 1,
+      "elapsed_ms": 1.631,
+      "hits": [
+        {
+          "evidence_id": "ev_6bf5691bca86a4bb94a55b5f693a146a",
+          "source_file": "36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+          "location": "'Total all sites'!A7:J7"
+        },
+        {
+          "evidence_id": "ev_85e76535d925b30ed578b108f66d4716",
+          "source_file": "36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+          "location": "Page 16"
+        },
+        {
+          "evidence_id": "ev_726899d11cccc3ccd25663a87fb05429",
+          "source_file": "36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+          "location": "Page 14"
+        },
+        {
+          "evidence_id": "ev_9fe2f676c20eab5650299702163ea4d6",
+          "source_file": "36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+          "location": "'Total all sites'!A9:J9"
+        },
+        {
+          "evidence_id": "ev_3f87780bb47cab19459ceb4515e5ed48",
+          "source_file": "36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+          "location": "'Total all sites'!A8:J8"
+        },
+        {
+          "evidence_id": "ev_fcc167fe3f44146e2c4b6e02b6ffb68d",
+          "source_file": "36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+          "location": "'List'!A23:A23"
+        },
+        {
+          "evidence_id": "ev_247a33ffac82afd3b48a50d8afd9cc42",
+          "source_file": "36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+          "location": "Page 19"
+        },
+        {
+          "evidence_id": "ev_8eb74f79d28746da662cffc93fcf0237",
+          "source_file": "36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+          "location": "Page 17"
+        },
+        {
+          "evidence_id": "ev_7452bc26af2c4d963127fdecbafcfaf0",
+          "source_file": "36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+          "location": "'Total all sites'!A12:J12"
+        },
+        {
+          "evidence_id": "ev_2670c9fef107316a3e6edda721445be7",
+          "source_file": "36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+          "location": "Page 12"
+        }
+      ]
+    },
+    {
+      "case": "Teleradiology total",
+      "query": "53603",
+      "solicitation": "36C26226Q1184",
+      "rank": 1,
+      "elapsed_ms": 0.579,
+      "hits": [
+        {
+          "evidence_id": "ev_f39ce9db84f34aa0a92ac1f00256d7cb",
+          "source_file": "36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+          "location": "'Total all sites'!C16:I16"
+        }
+      ]
+    },
+    {
+      "case": "Cancellation",
+      "query": "cancel solicitation entirety",
+      "solicitation": "36C25626Q1283",
+      "rank": 1,
+      "elapsed_ms": 3.242,
+      "hits": [
+        {
+          "evidence_id": "ev_782d855017246272d99a0dc75a52903b",
+          "source_file": "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+          "location": "Page 1, segment 2"
+        },
+        {
+          "evidence_id": "ev_74665d3cab7370fda75b4ddc665588f8",
+          "source_file": "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+          "location": "Page 1, segment 1"
+        },
+        {
+          "evidence_id": "ev_f1403869b872e122152972b56e8f3047",
+          "source_file": "36C25626Q1283/notice.json",
+          "location": "/title"
+        },
+        {
+          "evidence_id": "ev_8f8157141f80c4f9bc0b50331457dc39",
+          "source_file": "36C25626Q1283/notice.json",
+          "location": "/attachments/0/name"
+        },
+        {
+          "evidence_id": "ev_cd529af295fe69aee87c8f0957b75375",
+          "source_file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+          "location": "Paragraph 10"
+        },
+        {
+          "evidence_id": "ev_a7f05d8105ddfa437ff39f1b66b74b51",
+          "source_file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+          "location": "Table 1, Row 1"
+        },
+        {
+          "evidence_id": "ev_e48cfac2ff98253d2e1aded65d3651d4",
+          "source_file": "36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+          "location": "Page 18"
+        },
+        {
+          "evidence_id": "ev_ca365392661b91ed847c34aeb18b2383",
+          "source_file": "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+          "location": "Page 1, segment 1"
+        },
+        {
+          "evidence_id": "ev_5136775f416462cbcbb9a4080f7b6b91",
+          "source_file": "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+          "location": "Page 1, segment 2"
+        },
+        {
+          "evidence_id": "ev_da76160f09b2c97d85d26b3550185fd8",
+          "source_file": "36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+          "location": "Page 1"
+        }
+      ]
+    },
+    {
+      "case": "Offutt scanned item",
+      "query": "Spectrum Analyzer 0001 1 Lot",
+      "solicitation": "FA460026Q0077",
+      "rank": 1,
+      "elapsed_ms": 9.857,
+      "hits": [
+        {
+          "evidence_id": "ev_1129c32b23dfa58c788b016c36eecde4",
+          "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+          "location": "Page 6, supplementary table OCR"
+        },
+        {
+          "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+          "source_file": "FA460026Q0077/notice.json",
+          "location": "/description"
+        },
+        {
+          "evidence_id": "ev_73493f6a68d83db4fa233019a7b977d0",
+          "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+          "location": "Page 9"
+        },
+        {
+          "evidence_id": "ev_1bbb09161a553cd404bbccb8029f4c20",
+          "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+          "location": "Page 8"
+        },
+        {
+          "evidence_id": "ev_521e8fdcbad95a9d45707ecb2e1078b4",
+          "source_file": "FA460026Q0077/notice.json",
+          "location": "/title"
+        },
+        {
+          "evidence_id": "ev_565e439a953c5ccc0ea8993478622c87",
+          "source_file": "FA460026Q0077/attachments/Attachment 01 - Statement of Need - 26 June 2026.pdf",
+          "location": "Page 1"
+        },
+        {
+          "evidence_id": "ev_2a15c69a7a1f33ee7eb11e6a5fe9c09c",
+          "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+          "location": "Page 7"
+        },
+        {
+          "evidence_id": "ev_b74f9be57548b3d07640244ad6fc4973",
+          "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+          "location": "Page 6"
+        },
+        {
+          "evidence_id": "ev_4e2ce0ff164b43ef87f9ec50b1c6f78b",
+          "source_file": "FA460026Q0077/attachments/Attachment 01 - Statement of Need - 26 June 2026.pdf",
+          "location": "Page 2"
+        },
+        {
+          "evidence_id": "ev_20f7a44598eaead36d5b5d7b90effde4",
+          "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+          "location": "Page 1"
+        }
+      ]
+    },
+    {
+      "case": "Dell warranty",
+      "query": "717-8576",
+      "solicitation": "140A2326Q0259",
+      "rank": 1,
+      "elapsed_ms": 2.076,
+      "hits": [
+        {
+          "evidence_id": "ev_0e36d2498ea148a1edc3c763149e5e2c",
+          "source_file": "140A2326Q0259/attachments/Attachment_1_Characteristics__SIPI_Desktops.docx",
+          "location": "Table 1, Row 38"
+        },
+        {
+          "evidence_id": "ev_100010da5ce673a598c745a771cf83db",
+          "source_file": "140A2326Q0259/attachments/Attachment_1_Characteristics__SIPI_Desktops.docx",
+          "location": "Table 1, Row 37"
+        }
+      ]
+    }
+  ],
+  "hit_at_5": 1.0,
+  "hit_at_10": 1.0,
+  "mrr_at_10": 0.9166666666666667,
+  "mean_latency_ms": 3.071625,
+  "limitation": "Development checks with known evidence; not held-out QA or citation accuracy."
+}

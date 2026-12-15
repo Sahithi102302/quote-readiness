@@ -157,3 +157,33 @@ Improve scanned-table extraction without applying expensive additional OCR to ev
 
 Limitations:
 Table detection is heuristic. OCR may introduce recognition errors or overlapping content. Recovered values require source verification. Runtime measurements represent individual benchmark runs rather than averaged performance.
+
+## D009 - Evidence Indexing and Retrieval
+
+Use SQLite FTS5 with BM25 ranking and exact identifier matching for lightweight local evidence retrieval.
+
+Index evidence text, source filenames, source locations and selected metadata. Support solicitation filtering, document filtering, evidence lookup, document discovery and worksheet discovery.
+
+Preserve original evidence records and stable identifiers. Validate input records and reject duplicate evidence identifiers during index construction.
+
+Results:
+- Evidence blocks indexed: 1,432/1,432
+- SQLite version: 3.45.1
+- Database size: 6,828,032 bytes
+- Index construction time: 0.121 seconds
+- Cumulative regression tests: 52/52 passed
+- Development retrieval checks: 8/8 passed
+- Hit@5: 100%
+- Hit@10: 100%
+- MRR@10: 0.9167
+- Mean retrieval latency: 3.071625 milliseconds
+
+Manual validation confirmed technical specification retrieval, exact part-number matching, cancellation amendment retrieval, supplementary OCR retrieval and document discovery.
+
+Rationale:
+Lexical retrieval provides effective identifier-aware search without additional model memory or external services. Defer embeddings and semantic retrieval unless further evaluation demonstrates a need.
+
+Limitations:
+Development benchmarks use known evidence and do not establish held-out retrieval, question-answering or citation accuracy. Lexical vocabulary mismatch, overlapping OCR evidence and heuristic ranking remain potential limitations.
+
+Retrieval result limits alone do not guarantee compliance with the model context window. Agent-level context budgeting remains necessary.
