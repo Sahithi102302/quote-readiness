@@ -35,3 +35,5 @@ temp/
 .idea/
 .DS_Store
 Thumbs.db
+
+*.bak
