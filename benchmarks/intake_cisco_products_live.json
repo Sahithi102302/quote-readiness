@@ -1,0 +1,1121 @@
+{
+  "solicitation_id": "7571TE26Q00072",
+  "status": "partial",
+  "as_of": "2026-08-10",
+  "model": "qwen3.5:4b",
+  "fields": {
+    "solicitation_number": {
+      "value": "7571TE26Q00072",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/solicitation_number",
+          "quote": "7571TE26Q00072",
+          "evidence_id": "ev_4d916b3e1d25f73960b60acb8081d51b",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "title": {
+      "value": "IHS- Cisco Network Hardware and Software",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/title",
+          "quote": "IHS- Cisco Network Hardware and Software",
+          "evidence_id": "ev_72a84b10561f41f5f6e65ee1d2b09c77",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "notice_type": {
+      "value": "Combined Synopsis/Solicitation",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/notice_type",
+          "quote": "Combined Synopsis/Solicitation",
+          "evidence_id": "ev_3faee2732bdfcb17c58290b475fb91c2",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "agency": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "office": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "contacts": {
+      "value": [
+        {
+          "name": "Carlton Taylor",
+          "role": "primary",
+          "email": "carlton.taylor@hhs.gov",
+          "phone": "3013483490"
+        }
+      ],
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/fullName",
+          "quote": "Carlton Taylor",
+          "evidence_id": "ev_c3bdadcda3aaeea5423ae80f91009ea2",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/type",
+          "quote": "primary",
+          "evidence_id": "ev_7b4d6f9240f0345ec53f30ab56c1af40",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/email",
+          "quote": "carlton.taylor@hhs.gov",
+          "evidence_id": "ev_419767ad3fa886a73b7fcf1f33582f63",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/phone",
+          "quote": "3013483490",
+          "evidence_id": "ev_7836f0f684cb05c92c066aacfb174abd",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice contact candidates; submission instructions review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "issue_date": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "response_deadline": {
+      "value": {
+        "datetime": "2026-07-22T12:00:00-04:00",
+        "timezone": "America/New_York"
+      },
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/response_deadline",
+          "quote": "2026-07-22T12:00:00-04:00",
+          "evidence_id": "ev_c1cdd7e409504616ee972bd26a6ebd04",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/response_deadline_time_zone",
+          "quote": "America/New_York",
+          "evidence_id": "ev_02cfe1ea47ce13d350e38589f322460e",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice deadline candidate; amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "questions_deadline": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "set_aside": {
+      "value": "BICiv",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/set_aside",
+          "quote": "BICiv",
+          "evidence_id": "ev_0f25a2dcbacf6e3511aa3fa072522a49",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "naics_code": {
+      "value": "541519",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/naics/0",
+          "quote": "541519",
+          "evidence_id": "ev_97172b53f3dca841a46563a0183e9037",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice NAICS candidate; amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "size_standard": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "product_service_code": {
+      "value": "7G21",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/product_service_code",
+          "quote": "7G21",
+          "evidence_id": "ev_df540b69c5a5f405b759b7d5b5ccf970",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "place_of_delivery": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "delivery_or_period_of_performance": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "contract_type": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "evaluation_basis": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "brand_requirement": {
+      "value": null,
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "location": "Page 4, segment 1",
+          "quote": "(a) The Contractor agrees to give preference in employment opportunities under this contract to Indians who can perform required work",
+          "evidence_id": "ev_3837c576e44365b67299263d33160ccd",
+          "extraction_method": "native_text",
+          "requires_review": false
+        }
+      ],
+      "reason": "No specific brand requirement found in evidence. Employment preference for Indians is a contractor requirement, not a brand requirement.",
+      "inspected_sources": [
+        "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+        "attachments/SOW Cisco Network Hardware and Software.pdf",
+        "notice.json"
+      ]
+    },
+    "submission_method": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "required_submission_documents": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "other_requirements": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "line_items": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "No line items evidence found in prior evidence. Evidence ev_dbe28d8b80209f28612f25b5ee0108f6 and ev_d4f154e831159937576d66698d804df3 describe the solicitation type but do not contain product line items. Further investigation needed.",
+      "inspected_sources": [
+        "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+        "notice.json"
+      ]
+    },
+    "amendments": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "suitable_for_it_reseller": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management or technical capabilities requirements but does not specify reseller suitability criteria. Further investigation needed.",
+      "inspected_sources": [
+        "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+        "notice.json"
+      ]
+    }
+  },
+  "summary": {
+    "total_fields": 24,
+    "non_null_fields": 8,
+    "status_counts": {
+      "confirmed": 0,
+      "resolved_by_amendment": 0,
+      "conflicting": 0,
+      "not_found": 0,
+      "unverified": 24
+    },
+    "all_fields_investigated": false
+  },
+  "fields_without_sources": [
+    "agency",
+    "office",
+    "issue_date",
+    "questions_deadline",
+    "size_standard",
+    "place_of_delivery",
+    "delivery_or_period_of_performance",
+    "contract_type",
+    "evaluation_basis",
+    "submission_method",
+    "required_submission_documents",
+    "other_requirements",
+    "line_items",
+    "amendments",
+    "suitable_for_it_reseller"
+  ],
+  "groups": [
+    {
+      "group": "products",
+      "assigned_fields": [
+        "brand_requirement",
+        "line_items",
+        "suitable_for_it_reseller"
+      ],
+      "status": "partial",
+      "reason": "time_budget",
+      "status_counts": {
+        "unverified": 3
+      },
+      "recorded_fields": [
+        "brand_requirement",
+        "line_items",
+        "suitable_for_it_reseller"
+      ],
+      "recorded_field_count": 3,
+      "recording_checkpoints": 3,
+      "bulk_extractions": [],
+      "trace": [
+        {
+          "step": 1,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"brand requirement\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [
+              {
+                "evidence_id": "ev_d4f154e831159937576d66698d804df3",
+                "source_file": "7571TE26Q00072/notice.json",
+                "location": "/description",
+                "text": "This is a combined synopsis/solicitation for commercial products prepared in accordance with the FAR Subpart 12.6, as supplemented with additional information included in this notice. This announcement constitutes the only solicitation; quotes are being requested and a written solicitation will not be issued. The Government intends to make a single firm-fixed price award.\n\nThe Indian Health Service (IHS) has a requirement for brand-name Cisco equipment and associated components. This requirement is brand-name only.\n\nThe solicitation is a Buy Indian Set-aside under North American Industry Classification System (NAICS) code 541519 Other Computer Related Services-Information Technology Value Added Resellers with an associated small business size standard of 150 employees.\n\nThe Contractor shall deliver, package, and ship the Products in the quantities and in accordance with the specifications set forth in the “Statement of Work” and “Bill of Materials”. For more details see attachments A and B.\n\nSee Attachment A – SOW\n\nSee Attachment B – BOM\n\nThe delivery is 60 days ARO\n\nThe provision at 52.212-1, Instructions to Offerors – Commercial Products and Commercial Services (SEP 2023), applies to this acquisition. Offerors shall submit quotes electronically to:\n\nEmail: carlton.taylor@hhs.gov\n\nSubject Line: 7571TE26Q00072  – CISCO Network Hardware and software\n\nQuestions Due: 7/17/2026, 12:00 pm EST\n\nThe provision at 52.212-2, Evaluation – Commercial Products and Commercial Services (NOV 2021), applies to this acquisition. The following factors shall be used to evaluate offers/quotes:\n\n1.  Lowest Price Technically Acceptable (LPTA)\n\nOffers are due: 7/22/2026 12:00 pm EST\n\nFor additional information or questions about the solicitation, contact Carlton Taylor, Contract Specialist at ",
+                "extraction_method": "json_field",
+                "requires_review": false,
+                "text_truncated": true
+              },
+              {
+                "evidence_id": "ev_dbe28d8b80209f28612f25b5ee0108f6",
+                "source_file": "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+                "location": "Page 1",
+                "text": "This is a combined synopsis/solicitation for commercial products prepared in accordance with the FAR\nSubpart 12.6, as supplemented with additional information included in this notice. This announcement\nconstitutes the only solicitation; quotes are being requested and a written solicitation will not be issued.\nThe Government intends to make a single firm-fixed price award.\n\nThe Indian Health Service (IHS) has a requirement for brand-name Cisco equipment and associated\ncomponents. This requirement is brand-name only.\n\nThe solicitation is a Buy Indian Set-aside under North American Industry Classification System\n(NAICS) code 541519 Other Computer Related Services-Information Technology Value Added\nResellers with an associated small business size standard of 150 employees.\n\nThe Contractor shall deliver, package, and ship the Products in the quantities and in accordance with the\nspecifications set forth in the “Statement of Work” and “Bill of Materials”. For more details see attachments\nA and B.\n\nSee Attachment A – SOW\nSee Attachment B – BOM\nThe delivery is 60 days ARO\n\nThe provision at 52.212-1, Instructions to Offerors – Commercial Products and Commercial\nServices (SEP 2023), applies to this acquisition. Offerors shall submit quotes electronically to:\n\nEmail: carlton.taylor@hhs.gov\nSubject Line: 7571TE26Q00072 – CISCO Network Hardware and software\nQuestions Due: 7/17/2026, 12pm EST\n\nThe provision at 52.212-2, Evaluation – Commercial Products and Commercial Services (NOV\n2021), applies to this acquisition. The following factors shall be used to evaluate offers/quotes:\n\n    1.  Lowest Price Technically Acceptable (LPTA)\n\nAward will be made to the responsible Offeror submitting the lowest-priced technically acceptable quotation.\n\nOfferors/quoters must include with its offer/q",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              },
+              {
+                "evidence_id": "ev_580553ab69fd4218065d8a3327b079f3",
+                "source_file": "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+                "location": "Page 6",
+                "text": "must possess requisite management or technical capabilities directly related to the primary industry in which the\nenterprise conducts business. The enterprise must meet these requirements throughout the following time periods:\n\n(i) At the time an offer is made in response to a written solicitation;\n\n(ii) At the time of the contract award; and\n\n(iii) During the full term of the contract.\n\n(2) Subcontract means any contract, as defined in FAR subpa",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              }
+            ],
+            "truncated": true,
+            "blocks_omitted": false,
+            "text_truncated": true,
+            "delivered_count": 3
+          }
+        },
+        {
+          "step": 1,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"line items\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": false,
+            "delivered_count": 0
+          }
+        },
+        {
+          "step": 1,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"reseller suitable IT\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": false,
+            "delivered_count": 0
+          }
+        },
+        {
+          "step": 2,
+          "tool": "record_field",
+          "arguments": "{\"name\":\"brand_requirement\",\"value\":null,\"status\":\"unverified\",\"reason\":\"No brand requirement evidence found in prior evidence. Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management/technical capabilities but does not specify a brand requirement.\"}",
+          "observation": {
+            "recorded": true,
+            "field": "brand_requirement",
+            "status": "unverified",
+            "non_null": false
+          }
+        },
+        {
+          "step": 2,
+          "tool": "record_field",
+          "arguments": "{\"name\":\"suitable_for_it_reseller\",\"value\":null,\"status\":\"unverified\",\"reason\":\"Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management or technical capabilities requirements but does not specify reseller suitability criteria. Further investigation needed.\"}",
+          "observation": {
+            "recorded": true,
+            "field": "suitable_for_it_reseller",
+            "status": "unverified",
+            "non_null": false
+          }
+        },
+        {
+          "step": 2,
+          "tool": "record_field",
+          "arguments": "{\"name\":\"line_items\",\"value\":null,\"status\":\"unverified\",\"reason\":\"No line items evidence found in prior evidence. Evidence ev_dbe28d8b80209f28612f25b5ee0108f6 and ev_d4f154e831159937576d66698d804df3 describe the solicitation type but do not contain product line items. Further investigation needed.\"}",
+          "observation": {
+            "recorded": true,
+            "field": "line_items",
+            "status": "unverified",
+            "non_null": false
+          }
+        },
+        {
+          "step": 3,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"brand requirement\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [
+              {
+                "evidence_id": "ev_d4f154e831159937576d66698d804df3",
+                "source_file": "7571TE26Q00072/notice.json",
+                "location": "/description",
+                "text": "This is a combined synopsis/solicitation for commercial products prepared in accordance with the FAR Subpart 12.6, as supplemented with additional information included in this notice. This announcement constitutes the only solicitation; quotes are being requested and a written solicitation will not be issued. The Government intends to make a single firm-fixed price award.\n\nThe Indian Health Service (IHS) has a requirement for brand-name Cisco equipment and associated components. This requirement is brand-name only.\n\nThe solicitation is a Buy Indian Set-aside under North American Industry Classification System (NAICS) code 541519 Other Computer Related Services-Information Technology Value Added Resellers with an associated small business size standard of 150 employees.\n\nThe Contractor shall deliver, package, and ship the Products in the quantities and in accordance with the specifications set forth in the “Statement of Work” and “Bill of Materials”. For more details see attachments A and B.\n\nSee Attachment A – SOW\n\nSee Attachment B – BOM\n\nThe delivery is 60 days ARO\n\nThe provision at 52.212-1, Instructions to Offerors – Commercial Products and Commercial Services (SEP 2023), applies to this acquisition. Offerors shall submit quotes electronically to:\n\nEmail: carlton.taylor@hhs.gov\n\nSubject Line: 7571TE26Q00072  – CISCO Network Hardware and software\n\nQuestions Due: 7/17/2026, 12:00 pm EST\n\nThe provision at 52.212-2, Evaluation – Commercial Products and Commercial Services (NOV 2021), applies to this acquisition. The following factors shall be used to evaluate offers/quotes:\n\n1.  Lowest Price Technically Acceptable (LPTA)\n\nOffers are due: 7/22/2026 12:00 pm EST\n\nFor additional information or questions about the solicitation, contact Carlton Taylor, Contract Specialist at ",
+                "extraction_method": "json_field",
+                "requires_review": false,
+                "text_truncated": true
+              },
+              {
+                "evidence_id": "ev_dbe28d8b80209f28612f25b5ee0108f6",
+                "source_file": "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+                "location": "Page 1",
+                "text": "This is a combined synopsis/solicitation for commercial products prepared in accordance with the FAR\nSubpart 12.6, as supplemented with additional information included in this notice. This announcement\nconstitutes the only solicitation; quotes are being requested and a written solicitation will not be issued.\nThe Government intends to make a single firm-fixed price award.\n\nThe Indian Health Service (IHS) has a requirement for brand-name Cisco equ",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              }
+            ],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": true,
+            "delivered_count": 2
+          }
+        },
+        {
+          "step": 3,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"reseller suitability\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": false,
+            "delivered_count": 0
+          }
+        },
+        {
+          "step": 3,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"line item product\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": false,
+            "delivered_count": 0
+          }
+        },
+        {
+          "step": 4,
+          "tool": "record_field",
+          "arguments": "{\"name\":\"brand_requirement\",\"value\":null,\"status\":\"unverified\",\"reason\":\"No brand requirement evidence found in prior evidence. Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management/technical capabilities but does not specify a brand requirement.\"}",
+          "observation": {
+            "recorded": true,
+            "field": "brand_requirement",
+            "status": "unverified",
+            "non_null": false
+          }
+        },
+        {
+          "step": 4,
+          "tool": "record_field",
+          "arguments": "{\"name\":\"suitable_for_it_reseller\",\"value\":null,\"status\":\"unverified\",\"reason\":\"Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management or technical capabilities requirements but does not specify reseller suitability criteria. Further investigation needed.\"}",
+          "observation": {
+            "recorded": true,
+            "field": "suitable_for_it_reseller",
+            "status": "unverified",
+            "non_null": false
+          }
+        },
+        {
+          "step": 4,
+          "tool": "record_field",
+          "arguments": "{\"name\":\"line_items\",\"value\":null,\"status\":\"unverified\",\"reason\":\"No line items evidence found in prior evidence. Evidence ev_dbe28d8b80209f28612f25b5ee0108f6 and ev_d4f154e831159937576d66698d804df3 describe the solicitation type but do not contain product line items. Further investigation needed.\"}",
+          "observation": {
+            "recorded": true,
+            "field": "line_items",
+            "status": "unverified",
+            "non_null": false
+          }
+        },
+        {
+          "step": 5,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"brand requirement\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "error": "Repeated identical call limit"
+          }
+        },
+        {
+          "step": 5,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"reseller suitability\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [
+              {
+                "evidence_id": "ev_d4f154e831159937576d66698d804df3",
+                "source_file": "7571TE26Q00072/notice.json",
+                "location": "/description",
+                "text": "This is a combined synopsis/solicitation for commercial products prepared in accordance with the FAR Subpart 12.6, as supplemented with additional information included in this notice. This announcement constitutes the only solicitation; quotes are being requested and a written solicitation will not be issued. The Government intends to make a single firm-fixed price award.\n\nThe Indian Health Service (IHS) has a requirement for brand-name Cisco equipment and associated components. This requirement is brand-name only.\n\nThe solicitation is a Buy Indian Set-aside under North American Industry Classification System (NAICS) code 541519 Other Computer Related Services-Information Technology Value Added Resellers with an associated small business size standard of 150 employees.\n\nThe Contractor shall deliver, package, and ship the Products in the quantities and in accordance with the specifications set forth in the “Statement of Work” and “Bill of Materials”. For more details see attachments A and B.\n\nSee Attachment A – SOW\n\nSee Attachment B – BOM\n\nThe delivery is 60 days ARO\n\nThe provision at 52.212-1, Instructions to Offerors – Commercial Products and Commercial Services (SEP 2023), applies to this acquisition. Offerors shall submit quotes electronically to:\n\nEmail: carlton.taylor@hhs.gov\n\nSubject Line: 7571TE26Q00072  – CISCO Network Hardware and software\n\nQuestions Due: 7/17/2026, 12:00 pm EST\n\nThe provision at 52.212-2, Evaluation – Commercial Products and Commercial Services (NOV 2021), applies to this acquisition. The following factors shall be used to evaluate offers/quotes:\n\n1.  Lowest Price Technically Acceptable (LPTA)\n\nOffers are due: 7/22/2026 12:00 pm EST\n\nFor additional information or questions about the solicitation, contact Carlton Taylor, Contract Specialist at ",
+                "extraction_method": "json_field",
+                "requires_review": false,
+                "text_truncated": true
+              },
+              {
+                "evidence_id": "ev_d1ef37e2c33c001a4be43a9a8da8ace1",
+                "source_file": "7571TE26Q00072/attachments/SOW Cisco Network Hardware and Software.pdf",
+                "location": "Page 1",
+                "text": "                           Statement of Work\n                      SCOPE: Network Equipment\n1. Introduction\n\nThe Indian Health Service (IHS) is responsible for providing federal health services to American\nIndians and Alaska Natives. In support of the agency mission, IHS uses secure Information\nTechnology (IT) to improve health care quality, enhance access to care, reduce medical errors\nand modernize administrative functions consistent with the D",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              }
+            ],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": true,
+            "delivered_count": 2
+          }
+        },
+        {
+          "step": 5,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"line item product\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": false,
+            "delivered_count": 0
+          }
+        },
+        {
+          "step": 6,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"brand requirement preferred vendor\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [
+              {
+                "evidence_id": "ev_3837c576e44365b67299263d33160ccd",
+                "source_file": "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+                "location": "Page 4, segment 1",
+                "text": "     (a) The Contractor agrees to give preference in employment opportunities under this contract to Indians who\ncan perform required work, regardless of age (subject to existing laws and regulations), sex, religion, or tribal\naffiliation. To the extent feasible and consistent with the efficient performance of this contract, the Contractor\nfurther agrees to give preference in employment and training opportunities under this contract to Indians who are not\nfully qualified to perform regardless of age (subject to existing laws and regulations), sex, religion, or tribal\naffiliation. The Contractor also agrees to give preference to Indian organizations and Indian-owned economic\nenterprises in the awarding of any subcontracts to the extent feasible and consistent with the efficient performance\nof this contract. The Contractor shall maintain the necessary statistical records to demonstrate compliance with this\nparagraph.\n\n     (b) In connection with the Indian employment preference requirements of this clause, the Contractor shall\nprovide reasonable opportunities for training, incident to such employment. Such training shall include on-the-job,\nclassroom, or apprenticeship training designed to increase the vocational effectiveness of an Indian employee.\n\n     (c) If no Indian organizations or Indian-owned economic enterprises are available under reasonable terms and\nconditions, including price, for awarding of subcontracts in connection with the work performed under this contract,\nthe Contractor agrees to comply with the provisions of this contract involving utilization of small businesses;\nHUBZone small businesses; service-disabled, veteran-owned small businesses; 8(a) small businesses; veteran-\nowned small businesses; women-owned small businesses; or small disadvantaged bus",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              },
+              {
+                "evidence_id": "ev_ee6db54696d6d039ebb453a05252b11f",
+                "source_file": "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+                "location": "Page 3, segment 2",
+                "text": "t, 25 U.S.C. 47, offers are solicited only from Indian Economic Enterprises (HHSAR\n326.606) that are also small business concerns. Any acquisition resulting from this solicitation will be from such a\nconcern. As required by HHSAR § 352.226-7(b), offeror",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              }
+            ],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": true,
+            "delivered_count": 2
+          }
+        },
+        {
+          "step": 6,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"reseller suitability IT\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": false,
+            "delivered_count": 0
+          }
+        },
+        {
+          "step": 6,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"line item product specification\",\"solicitation\":\"7571TE26Q00072\",\"limit\":3}",
+          "observation": {
+            "items": [],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": false,
+            "delivered_count": 0
+          }
+        },
+        {
+          "step": 7,
+          "tool": "record_field",
+          "arguments": "{\"name\":\"suitable_for_it_reseller\",\"value\":\"Indian Economic Enterprises (HHSAR) that are also small business concerns; must possess requisite management or technical capabilities directly related to the primary industry in which the enterprise conducts business\",\"status\":\"confirmed\",\"citations\":[{\"evidence_id\":\"ev_ee6db54696d6d039ebb453a05252b11f\",\"quote\":\"offers are solicited only from Indian Economic Enterprises (HHSAR) that are also small business concerns. Any acquisition resulting from this solicitation will be from such a concern.\"},{\"evidence_id\":\"ev_580553ab69fd4218065d8a3327b079f3\",\"quote\":\"must possess requisite management or technical capabilities directly related to the primary industry in which the enterprise conducts business\"}]}",
+          "observation": {
+            "error": "suitable_for_it_reseller requires a JSON dict, not a plain string."
+          }
+        },
+        {
+          "step": 7,
+          "tool": "record_field",
+          "arguments": "{\"name\":\"brand_requirement\",\"value\":null,\"status\":\"unverified\",\"reason\":\"No specific brand requirement found in evidence. Employment preference for Indians is a contractor requirement, not a brand requirement.\",\"citations\":[{\"evidence_id\":\"ev_3837c576e44365b67299263d33160ccd\",\"quote\":\"(a) The Contractor agrees to give preference in employment opportunities under this contract to Indians who can perform required work\"}]}",
+          "observation": {
+            "recorded": true,
+            "field": "brand_requirement",
+            "status": "unverified",
+            "non_null": false
+          }
+        }
+      ],
+      "elapsed_seconds": 400.594
+    }
+  ],
+  "revision_history": [
+    {
+      "field": "solicitation_number",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "7571TE26Q00072",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/solicitation_number",
+            "quote": "7571TE26Q00072",
+            "evidence_id": "ev_4d916b3e1d25f73960b60acb8081d51b",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "title",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "IHS- Cisco Network Hardware and Software",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/title",
+            "quote": "IHS- Cisco Network Hardware and Software",
+            "evidence_id": "ev_72a84b10561f41f5f6e65ee1d2b09c77",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "notice_type",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "Combined Synopsis/Solicitation",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/notice_type",
+            "quote": "Combined Synopsis/Solicitation",
+            "evidence_id": "ev_3faee2732bdfcb17c58290b475fb91c2",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "set_aside",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "BICiv",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/set_aside",
+            "quote": "BICiv",
+            "evidence_id": "ev_0f25a2dcbacf6e3511aa3fa072522a49",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "product_service_code",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "7G21",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/product_service_code",
+            "quote": "7G21",
+            "evidence_id": "ev_df540b69c5a5f405b759b7d5b5ccf970",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "naics_code",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "541519",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/naics/0",
+            "quote": "541519",
+            "evidence_id": "ev_97172b53f3dca841a46563a0183e9037",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice NAICS candidate; amendment review pending.",
+        "inspected_sources": [
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "response_deadline",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": {
+          "datetime": "2026-07-22T12:00:00-04:00",
+          "timezone": "America/New_York"
+        },
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/response_deadline",
+            "quote": "2026-07-22T12:00:00-04:00",
+            "evidence_id": "ev_c1cdd7e409504616ee972bd26a6ebd04",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/response_deadline_time_zone",
+            "quote": "America/New_York",
+            "evidence_id": "ev_02cfe1ea47ce13d350e38589f322460e",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice deadline candidate; amendment review pending.",
+        "inspected_sources": [
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "contacts",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": [
+          {
+            "name": "Carlton Taylor",
+            "role": "primary",
+            "email": "carlton.taylor@hhs.gov",
+            "phone": "3013483490"
+          }
+        ],
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/contacts/0/fullName",
+            "quote": "Carlton Taylor",
+            "evidence_id": "ev_c3bdadcda3aaeea5423ae80f91009ea2",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/contacts/0/type",
+            "quote": "primary",
+            "evidence_id": "ev_7b4d6f9240f0345ec53f30ab56c1af40",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/contacts/0/email",
+            "quote": "carlton.taylor@hhs.gov",
+            "evidence_id": "ev_419767ad3fa886a73b7fcf1f33582f63",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "7571TE26Q00072/notice.json",
+            "location": "/contacts/0/phone",
+            "quote": "3013483490",
+            "evidence_id": "ev_7836f0f684cb05c92c066aacfb174abd",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice contact candidates; submission instructions review pending.",
+        "inspected_sources": [
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "brand_requirement",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "No brand requirement evidence found in prior evidence. Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management/technical capabilities but does not specify a brand requirement.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "suitable_for_it_reseller",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management or technical capabilities requirements but does not specify reseller suitability criteria. Further investigation needed.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "line_items",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "No line items evidence found in prior evidence. Evidence ev_dbe28d8b80209f28612f25b5ee0108f6 and ev_d4f154e831159937576d66698d804df3 describe the solicitation type but do not contain product line items. Further investigation needed.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "brand_requirement",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "No brand requirement evidence found in prior evidence. Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management/technical capabilities but does not specify a brand requirement.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      },
+      "recorded": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "No brand requirement evidence found in prior evidence. Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management/technical capabilities but does not specify a brand requirement.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "suitable_for_it_reseller",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management or technical capabilities requirements but does not specify reseller suitability criteria. Further investigation needed.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      },
+      "recorded": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management or technical capabilities requirements but does not specify reseller suitability criteria. Further investigation needed.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "line_items",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "No line items evidence found in prior evidence. Evidence ev_dbe28d8b80209f28612f25b5ee0108f6 and ev_d4f154e831159937576d66698d804df3 describe the solicitation type but do not contain product line items. Further investigation needed.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      },
+      "recorded": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "No line items evidence found in prior evidence. Evidence ev_dbe28d8b80209f28612f25b5ee0108f6 and ev_d4f154e831159937576d66698d804df3 describe the solicitation type but do not contain product line items. Further investigation needed.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "brand_requirement",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "No brand requirement evidence found in prior evidence. Evidence ev_580553ab69fd4218065d8a3327b079f3 mentions management/technical capabilities but does not specify a brand requirement.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      },
+      "recorded": {
+        "value": null,
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+            "location": "Page 4, segment 1",
+            "quote": "(a) The Contractor agrees to give preference in employment opportunities under this contract to Indians who can perform required work",
+            "evidence_id": "ev_3837c576e44365b67299263d33160ccd",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        ],
+        "reason": "No specific brand requirement found in evidence. Employment preference for Indians is a contractor requirement, not a brand requirement.",
+        "inspected_sources": [
+          "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/attachments/SOW Cisco Network Hardware and Software.pdf",
+          "7571TE26Q00072/notice.json"
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": 400.641
+}

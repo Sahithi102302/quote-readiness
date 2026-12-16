@@ -1,0 +1,682 @@
+{
+  "solicitation_id": "FA460026Q0077",
+  "status": "partial",
+  "as_of": null,
+  "model": "qwen3.5:4b",
+  "fields": {
+    "solicitation_number": {
+      "value": "FA460026Q0077",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/solicitation_number",
+          "quote": "FA460026Q0077",
+          "evidence_id": "ev_7349f37e8414a7643ef39d412819a1f2",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "title": {
+      "value": "Spectrum Analyzer",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/title",
+          "quote": "Spectrum Analyzer",
+          "evidence_id": "ev_521e8fdcbad95a9d45707ecb2e1078b4",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "notice_type": {
+      "value": "Combined Synopsis/Solicitation",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/notice_type",
+          "quote": "Combined Synopsis/Solicitation",
+          "evidence_id": "ev_5360635fcae0040f3c1cbbae8532b4fc",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "agency": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "office": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "contacts": {
+      "value": [
+        {
+          "name": "Joi Harvey",
+          "role": "primary",
+          "email": "joi.harvey.2@us.af.mil",
+          "phone": "4022322371"
+        },
+        {
+          "name": "Tyler Imhoff",
+          "role": "secondary",
+          "email": "tyler.imhoff.1@us.af.mil",
+          "phone": "4022946005"
+        }
+      ],
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/fullName",
+          "quote": "Joi Harvey",
+          "evidence_id": "ev_8b33daeb5e169a9effe96cafbf4188b0",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/type",
+          "quote": "primary",
+          "evidence_id": "ev_438f7d27d70ff19654f9eaff0a59b5e1",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/email",
+          "quote": "joi.harvey.2@us.af.mil",
+          "evidence_id": "ev_7742850f28b58f6f611bf260cb754df7",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/phone",
+          "quote": "4022322371",
+          "evidence_id": "ev_32434e793459064e06150f8b807bf3ac",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/1/fullName",
+          "quote": "Tyler Imhoff",
+          "evidence_id": "ev_d5f097c44e951bf9a52b6787070192b0",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/1/type",
+          "quote": "secondary",
+          "evidence_id": "ev_8d31ed89911d5652a30269d859e7692f",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/1/email",
+          "quote": "tyler.imhoff.1@us.af.mil",
+          "evidence_id": "ev_74fb4bc80941700f99b73e487758246b",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/1/phone",
+          "quote": "4022946005",
+          "evidence_id": "ev_d9625fc9a4c2cebf1269ea74e5f9b2cb",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice contact candidates; submission instructions review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "issue_date": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "response_deadline": {
+      "value": {
+        "datetime": "2026-08-18T11:00:00-05:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/response_deadline",
+          "quote": "2026-08-18T11:00:00-05:00",
+          "evidence_id": "ev_189c5efb4a218b811a2643d6f7c05bc1",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/response_deadline_time_zone",
+          "quote": "America/Chicago",
+          "evidence_id": "ev_ed3811b13eab7accf2b93c7548e1ab66",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice deadline candidate; amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "questions_deadline": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "set_aside": {
+      "value": "SBA",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/set_aside",
+          "quote": "SBA",
+          "evidence_id": "ev_c004a9be3f785143695579a74c46c583",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "naics_code": {
+      "value": "334511",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/naics/0",
+          "quote": "334511",
+          "evidence_id": "ev_245f821a0ae27b0ad469bcc60648b60d",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice NAICS candidate; amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "size_standard": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "product_service_code": {
+      "value": "6625",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/product_service_code",
+          "quote": "6625",
+          "evidence_id": "ev_56e0ec808e2c299fdb1bec77d5de0e58",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "place_of_delivery": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "delivery_or_period_of_performance": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "contract_type": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "evaluation_basis": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "brand_requirement": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "submission_method": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "required_submission_documents": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "other_requirements": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "line_items": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "amendments": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "suitable_for_it_reseller": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    }
+  },
+  "summary": {
+    "total_fields": 24,
+    "non_null_fields": 8,
+    "status_counts": {
+      "confirmed": 0,
+      "resolved_by_amendment": 0,
+      "conflicting": 0,
+      "not_found": 0,
+      "unverified": 24
+    },
+    "all_fields_investigated": false
+  },
+  "fields_without_sources": [
+    "agency",
+    "office",
+    "issue_date",
+    "questions_deadline",
+    "size_standard",
+    "place_of_delivery",
+    "delivery_or_period_of_performance",
+    "contract_type",
+    "evaluation_basis",
+    "brand_requirement",
+    "submission_method",
+    "required_submission_documents",
+    "other_requirements",
+    "line_items",
+    "amendments",
+    "suitable_for_it_reseller"
+  ],
+  "groups": [],
+  "revision_history": [
+    {
+      "field": "solicitation_number",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "FA460026Q0077",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/solicitation_number",
+            "quote": "FA460026Q0077",
+            "evidence_id": "ev_7349f37e8414a7643ef39d412819a1f2",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "title",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "Spectrum Analyzer",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/title",
+            "quote": "Spectrum Analyzer",
+            "evidence_id": "ev_521e8fdcbad95a9d45707ecb2e1078b4",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "notice_type",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "Combined Synopsis/Solicitation",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/notice_type",
+            "quote": "Combined Synopsis/Solicitation",
+            "evidence_id": "ev_5360635fcae0040f3c1cbbae8532b4fc",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "set_aside",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "SBA",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/set_aside",
+            "quote": "SBA",
+            "evidence_id": "ev_c004a9be3f785143695579a74c46c583",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "product_service_code",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "6625",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/product_service_code",
+            "quote": "6625",
+            "evidence_id": "ev_56e0ec808e2c299fdb1bec77d5de0e58",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "naics_code",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "334511",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/naics/0",
+            "quote": "334511",
+            "evidence_id": "ev_245f821a0ae27b0ad469bcc60648b60d",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice NAICS candidate; amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "response_deadline",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": {
+          "datetime": "2026-08-18T11:00:00-05:00",
+          "timezone": "America/Chicago"
+        },
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/response_deadline",
+            "quote": "2026-08-18T11:00:00-05:00",
+            "evidence_id": "ev_189c5efb4a218b811a2643d6f7c05bc1",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/response_deadline_time_zone",
+            "quote": "America/Chicago",
+            "evidence_id": "ev_ed3811b13eab7accf2b93c7548e1ab66",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice deadline candidate; amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "contacts",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": [
+          {
+            "name": "Joi Harvey",
+            "role": "primary",
+            "email": "joi.harvey.2@us.af.mil",
+            "phone": "4022322371"
+          },
+          {
+            "name": "Tyler Imhoff",
+            "role": "secondary",
+            "email": "tyler.imhoff.1@us.af.mil",
+            "phone": "4022946005"
+          }
+        ],
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/0/fullName",
+            "quote": "Joi Harvey",
+            "evidence_id": "ev_8b33daeb5e169a9effe96cafbf4188b0",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/0/type",
+            "quote": "primary",
+            "evidence_id": "ev_438f7d27d70ff19654f9eaff0a59b5e1",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/0/email",
+            "quote": "joi.harvey.2@us.af.mil",
+            "evidence_id": "ev_7742850f28b58f6f611bf260cb754df7",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/0/phone",
+            "quote": "4022322371",
+            "evidence_id": "ev_32434e793459064e06150f8b807bf3ac",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/1/fullName",
+            "quote": "Tyler Imhoff",
+            "evidence_id": "ev_d5f097c44e951bf9a52b6787070192b0",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/1/type",
+            "quote": "secondary",
+            "evidence_id": "ev_8d31ed89911d5652a30269d859e7692f",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/1/email",
+            "quote": "tyler.imhoff.1@us.af.mil",
+            "evidence_id": "ev_74fb4bc80941700f99b73e487758246b",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/1/phone",
+            "quote": "4022946005",
+            "evidence_id": "ev_d9625fc9a4c2cebf1269ea74e5f9b2cb",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice contact candidates; submission instructions review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": 0.016
+}

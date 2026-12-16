@@ -200,3 +200,28 @@ Retrieval result limits alone do not guarantee compliance with the model context
 - Final regression suite: 73/73 passed, including nine agent-specific tests.
 
 **Trade-offs and limitations:** CPU inference remains the primary latency bottleneck. Context estimation is heuristic, compaction can discard useful context, and long evidence blocks may require additional retrieval. Citation validation establishes quotation grounding, not semantic entailment. Pagination metadata was validated, but live continuation using the returned offset was not observed. Mock security tests establish execution-layer restrictions, not comprehensive prompt-injection resistance. Benchmark results represent three known smoke-test cases rather than general accuracy.
+
+### D011 — Structured intake and grouped investigation
+
+Implemented a validated 24-field intake schema with evidence-backed
+recording, explicit uncertainty states, notice metadata candidates,
+and grouped model-directed investigation. Grouping reduces the need
+for independent model calls for every field.
+
+### D012 — Deterministic spreadsheet extraction
+
+The model selects the worksheet, row boundaries, and column mappings;
+Python extracts original indexed cell values and preserves citations.
+Cisco extraction produced 84 items across rows 2–93. Coast Guard
+extraction produced three items and preserved formula anomalies.
+Extracted collections remain unverified pending completeness and
+amendment review.
+
+### D013 — Structured investigation limitations
+
+All 174 regression tests passed. Live Cisco product investigation
+failed to invoke bulk extraction in both baseline (400.641s) and
+recovery (348.141s) experiments. Recovery improved worksheet discovery
+but not tool progression. Repeated-call protection worked correctly.
+Incomplete results are retained without inventing missing values.
+Further model optimization was deferred to prioritize deliverables.

@@ -1,0 +1,1039 @@
+{
+  "solicitation_id": "FA460026Q0077",
+  "status": "partial",
+  "as_of": null,
+  "model": "qwen3.5:4b",
+  "fields": {
+    "solicitation_number": {
+      "value": "FA460026Q0077",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/solicitation_number",
+          "quote": "FA460026Q0077",
+          "evidence_id": "ev_7349f37e8414a7643ef39d412819a1f2",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "title": {
+      "value": "Spectrum Analyzer",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/title",
+          "quote": "Spectrum Analyzer",
+          "evidence_id": "ev_521e8fdcbad95a9d45707ecb2e1078b4",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "notice_type": {
+      "value": "Combined Synopsis/Solicitation",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/notice_type",
+          "quote": "Combined Synopsis/Solicitation",
+          "evidence_id": "ev_5360635fcae0040f3c1cbbae8532b4fc",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "agency": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "office": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "contacts": {
+      "value": [
+        {
+          "name": "Joi Harvey",
+          "role": "primary",
+          "email": "joi.harvey.2@us.af.mil",
+          "phone": "4022322371"
+        },
+        {
+          "name": "Tyler Imhoff",
+          "role": "secondary",
+          "email": "tyler.imhoff.1@us.af.mil",
+          "phone": "4022946005"
+        }
+      ],
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/fullName",
+          "quote": "Joi Harvey",
+          "evidence_id": "ev_8b33daeb5e169a9effe96cafbf4188b0",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/type",
+          "quote": "primary",
+          "evidence_id": "ev_438f7d27d70ff19654f9eaff0a59b5e1",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/email",
+          "quote": "joi.harvey.2@us.af.mil",
+          "evidence_id": "ev_7742850f28b58f6f611bf260cb754df7",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/phone",
+          "quote": "4022322371",
+          "evidence_id": "ev_32434e793459064e06150f8b807bf3ac",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/1/fullName",
+          "quote": "Tyler Imhoff",
+          "evidence_id": "ev_d5f097c44e951bf9a52b6787070192b0",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/1/type",
+          "quote": "secondary",
+          "evidence_id": "ev_8d31ed89911d5652a30269d859e7692f",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/1/email",
+          "quote": "tyler.imhoff.1@us.af.mil",
+          "evidence_id": "ev_74fb4bc80941700f99b73e487758246b",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/1/phone",
+          "quote": "4022946005",
+          "evidence_id": "ev_d9625fc9a4c2cebf1269ea74e5f9b2cb",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice contact candidates; submission instructions review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "issue_date": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "response_deadline": {
+      "value": {
+        "datetime": "2026-08-18T11:00:00-05:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/response_deadline",
+          "quote": "2026-08-18T11:00:00-05:00",
+          "evidence_id": "ev_189c5efb4a218b811a2643d6f7c05bc1",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/response_deadline_time_zone",
+          "quote": "America/Chicago",
+          "evidence_id": "ev_ed3811b13eab7accf2b93c7548e1ab66",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice deadline candidate; amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "questions_deadline": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "set_aside": {
+      "value": "SBA",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/set_aside",
+          "quote": "SBA",
+          "evidence_id": "ev_c004a9be3f785143695579a74c46c583",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "naics_code": {
+      "value": "334511",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/naics/0",
+          "quote": "334511",
+          "evidence_id": "ev_245f821a0ae27b0ad469bcc60648b60d",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice NAICS candidate; amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "size_standard": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "product_service_code": {
+      "value": "6625",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/product_service_code",
+          "quote": "6625",
+          "evidence_id": "ev_56e0ec808e2c299fdb1bec77d5de0e58",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "place_of_delivery": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "delivery_or_period_of_performance": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "contract_type": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "evaluation_basis": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "brand_requirement": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "submission_method": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "required_submission_documents": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "other_requirements": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "line_items": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "amendments": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "suitable_for_it_reseller": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    }
+  },
+  "summary": {
+    "total_fields": 24,
+    "non_null_fields": 8,
+    "status_counts": {
+      "confirmed": 0,
+      "resolved_by_amendment": 0,
+      "conflicting": 0,
+      "not_found": 0,
+      "unverified": 24
+    },
+    "all_fields_investigated": false
+  },
+  "fields_without_sources": [
+    "agency",
+    "office",
+    "issue_date",
+    "questions_deadline",
+    "size_standard",
+    "place_of_delivery",
+    "delivery_or_period_of_performance",
+    "contract_type",
+    "evaluation_basis",
+    "brand_requirement",
+    "submission_method",
+    "required_submission_documents",
+    "other_requirements",
+    "line_items",
+    "amendments",
+    "suitable_for_it_reseller"
+  ],
+  "groups": [
+    {
+      "group": "dates",
+      "assigned_fields": [
+        "issue_date",
+        "response_deadline",
+        "questions_deadline",
+        "amendments"
+      ],
+      "status": "partial",
+      "reason": "step_limit",
+      "status_counts": {
+        "unverified": 4
+      },
+      "trace": [
+        {
+          "step": 1,
+          "tool": "list_documents",
+          "arguments": "{\"solicitation\":\"FA460026Q0077\"}",
+          "observation": {
+            "items": [
+              {
+                "solicitation_id": "FA460026Q0077",
+                "source_file": "FA460026Q0077/attachments/Attachment 01 - Statement of Need - 26 June 2026.pdf",
+                "blocks": 2
+              },
+              {
+                "solicitation_id": "FA460026Q0077",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "blocks": 43
+              },
+              {
+                "solicitation_id": "FA460026Q0077",
+                "source_file": "FA460026Q0077/notice.json",
+                "blocks": 33
+              }
+            ],
+            "truncated": false,
+            "blocks_omitted": false,
+            "text_truncated": false,
+            "delivered_count": 3
+          }
+        },
+        {
+          "step": 2,
+          "tool": "read_document",
+          "arguments": "{\"source\":\"FA460026Q0077/notice.json\",\"limit\":5,\"offset\":0}",
+          "observation": {
+            "items": [
+              {
+                "evidence_id": "ev_b9d080588dd625af27c60d8ef33f6a65",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/_about",
+                "text": "The public SAM.gov notice record for this solicitation, as shown on its notice page. Fetched 2026-11-13.",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_770a41cad2291d62015d59478933f2d5",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/notice_id",
+                "text": "0ab17b3974b6475e9071778c0b8b35a4",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_50687a2c79eb4502df8d22aecdec74e3",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/url",
+                "text": "https://sam.gov/opp/0ab17b3974b6475e9071778c0b8b35a4/view",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_7349f37e8414a7643ef39d412819a1f2",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/solicitation_number",
+                "text": "FA460026Q0077",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_521e8fdcbad95a9d45707ecb2e1078b4",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/title",
+                "text": "Spectrum Analyzer",
+                "extraction_method": "json_field",
+                "requires_review": false
+              }
+            ],
+            "truncated": false,
+            "blocks_omitted": false,
+            "text_truncated": false,
+            "delivered_count": 5,
+            "requested_offset": 0,
+            "requested_limit": 5,
+            "next_offset": 5,
+            "end_of_document": false
+          }
+        },
+        {
+          "step": 3,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"issue date response deadline questions deadline amendment\",\"solicitation\":\"FA460026Q0077\",\"limit\":5}",
+          "observation": {
+            "items": [
+              {
+                "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/description",
+                "text": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026): The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule class waiver for this NAICS.\n\n---\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with the format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart 12.202(b)(1), as supplemented with additional information included in the notice. This announcement constitutes the only solicitation; quotes are being requested, and a separate solicitation will not be issued.\n\nThe 55th Contracting Squadron has an ongoing requirement to purchase a spectrum analyzer that meets or exceeds the salient characteristics outlined in the Statement of Need.\n\nTotal Small Business Set-Aside under NAICS 334515 - Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals\n\nQUESTIONS: All questions concerning this solicitation shall be sent in writing to the Contracting Office by 6 August 2026, 11:00 AM. Answers to all questions will be posted via amendment to www.sam.gov as soon as readily available.\n\nQUOTES: All offers must be submitted to the Contracting Office by 12 August 2026, 11:00 AM CDT.",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_20f7a44598eaead36d5b5d7b90effde4",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "location": "Page 1",
+                "text": "                                                                        1\n\n\n            COMBINED PRESOLICITATION/SOLICITATION\n\n                            FA460026Q00770002\n\n                            55 CS Spectrum Analyzer\n\n                                    Offutt AFB, NE\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with\nthe format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart\n12.202(b)(1), as supplemented with additional information included in the notice. This\nannouncement constitutes the only solicitation; quotes are being requested, and a separate\nsolicitation will not be issued.\n\nSolicitation number FA4600-26-Q-00770001 is issued as a Request for Quotation (RFQ) for a\nspectrum analyzer that meet or exceeds the salient characteristics outlined in the Statement of\nNeed.\n\nThis acquisition is set aside for a small business concern under NAICS 334511, Diagnostic,\nMeasuring and Testing Equipment. This solicitation incorporates provisions and clauses by\nreference. The full text of provisions and clauses may be accessed electronically at\nwww.acquisition.gov. All prospective offerors must be registered in the System for Award\nManagement (SAM) at www.sam.gov. Lack of a SAM registration will make an offeror\nineligible for award.\n\nQUESTIONS DUE DATE AND TIME\n\nAll questions concerning this solicitation shall be sent in writing to the Contracting Office by 6\nAugust 2026, 11:00 AM. Answers to all questions will be posted via amendment to\nwww.sam.gov as soon as readily available.\n\nOFFER DUE DATE AND TIME\n\nAll offers must be submitted to the Contracting Office by 18 August 2026, 11:00 AM CDT.\n\nCONTRACTING OFFICE CONTACT INFORMATION\n\nAll information regarding this solicitation shall be sent by email to:\n\nCont",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              },
+              {
+                "evidence_id": "ev_719ec86e48b8ac2efacd75e2f75d0cd4",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "location": "Page 3",
+                "text": "                                                                        3\n\n\n        (3) If an emergency or unanticipated event interrupts normal Government processes so\nthat offers cannot be received at the Government office designated for receipt of offers by the\nexact time specified in the solicitation, and urgent Government requirements preclude\namendment of the solicitation or other notice of an extension of the closing date, the time\nspecified for receipt of offers will be deemed to be extended to the same time of day specified in\nthe solicitation on the first work day on which normal Government processes resume.\n        (4) Offerors may withdraw their offers by written notice to the Government received at\nany time before award.\n\n(d) Contract award. The Government intends to evaluate offers and award a contract without\ndiscussions with Offerors. Therefore, the Offeror’s initial offer should contain the Offeror’s best\nterms. However, the Government reserves the right to conduct discussions, if necessary. The\nGovernment may reject any or all offers if such action is in the public interest, accept other than\nthe lowest offer, and waive informalities and minor irregularities in offers received.\n\n(e) Debriefings. If a postaward debriefing is given to requesting Offerors, the Government will\ndisclose the following information, if applicable:\n        (1) The agency’s evaluation of the significant weak or deficient factors in the debriefed\n       Offeror’s offer.\n        (2) The overall evaluated cost or price and technical rating of the successful Offeror and\n       the debriefed Offeror and past performance information on the debriefed Offeror.\n        (3) The overall ranking of all Offerors when any ranking was developed by the agency\n       during source selection.\n   ",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              }
+            ],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": true,
+            "delivered_count": 3
+          }
+        },
+        {
+          "step": 4,
+          "tool": "list_documents",
+          "arguments": "{\"solicitation\":\"FA460026Q0077\"}",
+          "observation": {
+            "items": [
+              {
+                "solicitation_id": "FA460026Q0077",
+                "source_file": "FA460026Q0077/attachments/Attachment 01 - Statement of Need - 26 June 2026.pdf",
+                "blocks": 2
+              },
+              {
+                "solicitation_id": "FA460026Q0077",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "blocks": 43
+              },
+              {
+                "solicitation_id": "FA460026Q0077",
+                "source_file": "FA460026Q0077/notice.json",
+                "blocks": 33
+              }
+            ],
+            "truncated": false,
+            "blocks_omitted": false,
+            "text_truncated": false,
+            "delivered_count": 3
+          }
+        },
+        {
+          "step": 5,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"issue date solicitation deadline\",\"solicitation\":\"FA460026Q0077\",\"limit\":5}",
+          "observation": {
+            "items": [
+              {
+                "evidence_id": "ev_20f7a44598eaead36d5b5d7b90effde4",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "location": "Page 1",
+                "text": "                                                                        1\n\n\n            COMBINED PRESOLICITATION/SOLICITATION\n\n                            FA460026Q00770002\n\n                            55 CS Spectrum Analyzer\n\n                                    Offutt AFB, NE\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with\nthe format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart\n12.202(b)(1), as supplemented with additional information included in the notice. This\nannouncement constitutes the only solicitation; quotes are being requested, and a separate\nsolicitation will not be issued.\n\nSolicitation number FA4600-26-Q-00770001 is issued as a Request for Quotation (RFQ) for a\nspectrum analyzer that meet or exceeds the salient characteristics outlined in the Statement of\nNeed.\n\nThis acquisition is set aside for a small business concern under NAICS 334511, Diagnostic,\nMeasuring and Testing Equipment. This solicitation incorporates provisions and clauses by\nreference. The full text of provisions and clauses may be accessed electronically at\nwww.acquisition.gov. All prospective offerors must be registered in the System for Award\nManagement (SAM) at www.sam.gov. Lack of a SAM registration will make an offeror\nineligible for award.\n\nQUESTIONS DUE DATE AND TIME\n\nAll questions concerning this solicitation shall be sent in writing to the Contracting Office by 6\nAugust 2026, 11:00 AM. Answers to all questions will be posted via amendment to\nwww.sam.gov as soon as readily available.\n\nOFFER DUE DATE AND TIME\n\nAll offers must be submitted to the Contracting Office by 18 August 2026, 11:00 AM CDT.\n\nCONTRACTING OFFICE CONTACT INFORMATION\n\nAll information regarding this solicitation shall be sent by email to:\n\nCont",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              },
+              {
+                "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/description",
+                "text": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026): The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule class waiver for this NAICS.\n\n---\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with the format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart 12.202(b)(1), as supplemented with additional information included in the notice. This announcement constitutes the only solicitation; quotes are being requested, and a separate solicitation will not be issued.\n\nThe 55th Contracting Squadron has an ongoing requirement to purchase a spectrum analyzer that meets or exceeds the salient characteristics outlined in the Statement of Need.\n\nTotal Small Business Set-Aside under NAICS 334515 - Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals\n\nQUESTIONS: All questions concerning this solicitation shall be sent in writing to the Contracting Office by 6 August 2026, 11:00 AM. Answers to all questions will be posted via amendment to www.sam.gov as soon as readily available.\n\nQUOTES: All offers must be submitted to the Contracting Office by 12 August 2026, 11:00 AM CDT.",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_d0f5df46568a1ff0872d974e1fed4643",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "location": "Page 13",
+                "text": "FA460026Q00770002\nPage 10 of 26\n\nSpecial Contract Requirements\n\nContract Clauses\n\nAir Force Supplemental Clauses Incorporated by Full Text\n\nOMBUDSMAN\n\n1. An ombudsman has been appointed to hear and facilitate the resolution of concerns from offerors, potential offerors,\nand others for this acquisition. When requested, the ombudsman will maintain strict confidentiality as to the source of the\nconcern. The existence of the ombudsman does not affect the authority of the program manager, contracting officer, or\nsource selection official. Further, the ombudsman does not participate in the evaluation of proposals, the source selection\nprocess, or the adjudication of protests or formal contract disputes. The ombudsman may refer the interested party to\nanother official wno can resolve the concern.\n\n2. Before consulting with an ombudsman, interested parties must first address their concerns, issu",
+                "extraction_method": "ocr",
+                "requires_review": true,
+                "text_truncated": true
+              }
+            ],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": true,
+            "delivered_count": 3
+          }
+        },
+        {
+          "step": 6,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"issue date published FA460026Q0077\",\"solicitation\":\"FA460026Q0077\",\"limit\":5}",
+          "observation": {
+            "items": [
+              {
+                "evidence_id": "ev_7349f37e8414a7643ef39d412819a1f2",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/solicitation_number",
+                "text": "FA460026Q0077",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_20f7a44598eaead36d5b5d7b90effde4",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "location": "Page 1",
+                "text": "                                                                        1\n\n\n            COMBINED PRESOLICITATION/SOLICITATION\n\n                            FA460026Q00770002\n\n                            55 CS Spectrum Analyzer\n\n                                    Offutt AFB, NE\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with\nthe format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart\n12.202(b)(1), as supplemented with additional information included in the notice. This\nannouncement constitutes the only solicitation; quotes are being requested, and a separate\nsolicitation will not be issued.\n\nSolicitation number FA4600-26-Q-00770001 is issued as a Request for Quotation (RFQ) for a\nspectrum analyzer that meet or exceeds the salient characteristics outlined in the Statement of\nNeed.\n\nThis acquisition is set aside for a small business concern under NAICS 334511, Diagnostic,\nMeasuring and Testing Equipment. This solicitation incorporates provisions and clauses by\nreference. The full text of provisions and clauses may be accessed electronically at\nwww.acquisition.gov. All prospective offerors must be registered in the System for Award\nManagement (SAM) at www.sam.gov. Lack of a SAM registration will make an offeror\nineligible for award.\n\nQUESTIONS DUE DATE AND TIME\n\nAll questions concerning this solicitation shall be sent in writing to the Contracting Office by 6\nAugust 2026, 11:00 AM. Answers to all questions will be posted via amendment to\nwww.sam.gov as soon as readily available.\n\nOFFER DUE DATE AND TIME\n\nAll offers must be submitted to the Contracting Office by 18 August 2026, 11:00 AM CDT.\n\nCONTRACTING OFFICE CONTACT INFORMATION\n\nAll information regarding this solicitation shall be sent by email to:\n\nCont",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              },
+              {
+                "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/description",
+                "text": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026): The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule cla",
+                "extraction_method": "json_field",
+                "requires_review": false,
+                "text_truncated": true
+              }
+            ],
+            "truncated": true,
+            "blocks_omitted": true,
+            "text_truncated": true,
+            "delivered_count": 3
+          }
+        },
+        {
+          "step": 7,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"issue date published FA460026Q0077 2026-08-01\",\"solicitation\":\"FA460026Q0077\",\"limit\":5}",
+          "observation": {
+            "items": [
+              {
+                "evidence_id": "ev_7349f37e8414a7643ef39d412819a1f2",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/solicitation_number",
+                "text": "FA460026Q0077",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_290f5b49e8659c446986f12de35619b7",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/attachments/1/name",
+                "text": "Attachment 01 - Statement of Need - 26 June 2026.pdf",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_4e40dbcdcdbbce5bdad9fd3cb90fa506",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "location": "Page 24",
+                "text": "FA460026Q00770002\nPage 21 of 26\n\nList of Attachments\n\nAttachment 01 - Statement of Need - 26 July 2026\n",
+                "extraction_method": "ocr",
+                "requires_review": true
+              },
+              {
+                "evidence_id": "ev_20f7a44598eaead36d5b5d7b90effde4",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "location": "Page 1",
+                "text": "                                                                        1\n\n\n            COMBINED PRESOLICITATION/SOLICITATION\n\n                            FA460026Q00770002\n\n                            55 CS Spectrum Analyzer\n\n                                    Offutt AFB, NE\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with\nthe format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart\n12.202(b)(1), as supplemented with additional information included in the notice. This\nannouncement constitutes the only solicitation; quotes are being requested, and a separate\nsolicitation will not be issued.\n\nSolicitation number FA4600-26-Q-00770001 is issued as a Request for Quotation (RFQ) for a\nspectrum analyzer that meet or exceeds the salient characteristics outlined in the Statement of\nNeed.\n\nThis acquisition is set aside for a small business concern under NAICS 334511, Diagnostic,\nMeasuring and Testing Equipment. This solicitation incorporates provisions and clauses by\nreference. The full text of provisions and clauses may be accessed electronically at\nwww.acquisition.gov. All prospective offerors must be registered in the System for Award\nManagement (SAM) at www.sam.gov. Lack of a SAM registration will make an offeror\nineligible for award.\n\nQUESTIONS DUE DATE AND TIME\n\nAll questions concerning this solicitation shall be sent in writing to the Contracting Office by 6\nAugust 2026, 11:00 AM. Answers to all questions will be posted via amendment to\nwww.sam.gov as soon as readily available.\n\nOFFER DUE DATE AND TIME\n\nAll offers must be submitted to the Contracting Office by 18 August 2026, 11:00 AM CDT.\n\nCONTRACTING OFFICE CONTACT INFORMATION\n\nAll information regarding this solicitation shall be sent by email to:\n\nCont",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              },
+              {
+                "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/description",
+                "text": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026): The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule class waiver for this NAICS.\n\n---\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with the format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart 12.202(b)(1), as supplemented with additional information included in the notice. This announcement constitutes the only solicitation; quotes are being requested, and a separate solicitation will not be issued.\n\nThe 55th Contracting Squadron has an ongoing requirement to purchase a spectrum analyzer that meets or exceeds the salient characteristics outlined in the Statement of Need.\n\nTotal Small Business Set-Aside under NAICS 334515 - Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals\n\nQUESTIONS: All questions concerning this solicitation shall be sent in writing to the Contracting Office by 6 August 2026, 11:00 AM. Answers to all questions will be posted via amendment to www.sam.gov as soon as readily available.\n\nQUOTES: All offers must be submitted to the Contracting Office by 12 August 2026, 11:00 AM CDT.",
+                "extraction_method": "json_field",
+                "requires_review": false
+              }
+            ],
+            "truncated": true,
+            "blocks_omitted": false,
+            "text_truncated": true,
+            "delivered_count": 5
+          }
+        },
+        {
+          "step": 8,
+          "tool": "search_evidence",
+          "arguments": "{\"query\":\"issue date published FA460026Q0077 2026-08-01\",\"solicitation\":\"FA460026Q0077\",\"limit\":5}",
+          "observation": {
+            "items": [
+              {
+                "evidence_id": "ev_7349f37e8414a7643ef39d412819a1f2",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/solicitation_number",
+                "text": "FA460026Q0077",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_290f5b49e8659c446986f12de35619b7",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/attachments/1/name",
+                "text": "Attachment 01 - Statement of Need - 26 June 2026.pdf",
+                "extraction_method": "json_field",
+                "requires_review": false
+              },
+              {
+                "evidence_id": "ev_4e40dbcdcdbbce5bdad9fd3cb90fa506",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "location": "Page 24",
+                "text": "FA460026Q00770002\nPage 21 of 26\n\nList of Attachments\n\nAttachment 01 - Statement of Need - 26 July 2026\n",
+                "extraction_method": "ocr",
+                "requires_review": true
+              },
+              {
+                "evidence_id": "ev_20f7a44598eaead36d5b5d7b90effde4",
+                "source_file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+                "location": "Page 1",
+                "text": "                                                                        1\n\n\n            COMBINED PRESOLICITATION/SOLICITATION\n\n                            FA460026Q00770002\n\n                            55 CS Spectrum Analyzer\n\n                                    Offutt AFB, NE\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with\nthe format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart\n12.202(b)(1), as supplemented with additional information included in the notice. This\nannouncement constitutes the only solicitation; quotes are being requested, and a separate\nsolicitation will not be issued.\n\nSolicitation number FA4600-26-Q-00770001 is issued as a Request for Quotation (RFQ) for a\nspectrum analyzer that meet or exceeds the salient characteristics outlined in the Statement of\nNeed.\n\nThis acquisition is set aside for a small business concern under NAICS 334511, Diagnostic,\nMeasuring and Testing Equipment. This solicitation incorporates provisions and clauses by\nreference. The full text of provisions and clauses may be accessed electronically at\nwww.acquisition.gov. All prospective offerors must be registered in the System for Award\nManagement (SAM) at www.sam.gov. Lack of a SAM registration will make an offeror\nineligible for award.\n\nQUESTIONS DUE DATE AND TIME\n\nAll questions concerning this solicitation shall be sent in writing to the Contracting Office by 6\nAugust 2026, 11:00 AM. Answers to all questions will be posted via amendment to\nwww.sam.gov as soon as readily available.\n\nOFFER DUE DATE AND TIME\n\nAll offers must be submitted to the Contracting Office by 18 August 2026, 11:00 AM CDT.\n\nCONTRACTING OFFICE CONTACT INFORMATION\n\nAll information regarding this solicitation shall be sent by email to:\n\nCont",
+                "extraction_method": "native_text",
+                "requires_review": false,
+                "text_truncated": true
+              },
+              {
+                "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+                "source_file": "FA460026Q0077/notice.json",
+                "location": "/description",
+                "text": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026): The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule cla",
+                "extraction_method": "json_field",
+                "requires_review": false,
+                "text_truncated": true
+              }
+            ],
+            "truncated": true,
+            "blocks_omitted": false,
+            "text_truncated": true,
+            "delivered_count": 5
+          }
+        }
+      ],
+      "elapsed_seconds": 339.484
+    }
+  ],
+  "revision_history": [
+    {
+      "field": "solicitation_number",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "FA460026Q0077",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/solicitation_number",
+            "quote": "FA460026Q0077",
+            "evidence_id": "ev_7349f37e8414a7643ef39d412819a1f2",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "title",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "Spectrum Analyzer",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/title",
+            "quote": "Spectrum Analyzer",
+            "evidence_id": "ev_521e8fdcbad95a9d45707ecb2e1078b4",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "notice_type",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "Combined Synopsis/Solicitation",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/notice_type",
+            "quote": "Combined Synopsis/Solicitation",
+            "evidence_id": "ev_5360635fcae0040f3c1cbbae8532b4fc",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "set_aside",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "SBA",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/set_aside",
+            "quote": "SBA",
+            "evidence_id": "ev_c004a9be3f785143695579a74c46c583",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "product_service_code",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "6625",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/product_service_code",
+            "quote": "6625",
+            "evidence_id": "ev_56e0ec808e2c299fdb1bec77d5de0e58",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "naics_code",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "334511",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/naics/0",
+            "quote": "334511",
+            "evidence_id": "ev_245f821a0ae27b0ad469bcc60648b60d",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice NAICS candidate; amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "response_deadline",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": {
+          "datetime": "2026-08-18T11:00:00-05:00",
+          "timezone": "America/Chicago"
+        },
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/response_deadline",
+            "quote": "2026-08-18T11:00:00-05:00",
+            "evidence_id": "ev_189c5efb4a218b811a2643d6f7c05bc1",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/response_deadline_time_zone",
+            "quote": "America/Chicago",
+            "evidence_id": "ev_ed3811b13eab7accf2b93c7548e1ab66",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice deadline candidate; amendment review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "contacts",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": [
+          {
+            "name": "Joi Harvey",
+            "role": "primary",
+            "email": "joi.harvey.2@us.af.mil",
+            "phone": "4022322371"
+          },
+          {
+            "name": "Tyler Imhoff",
+            "role": "secondary",
+            "email": "tyler.imhoff.1@us.af.mil",
+            "phone": "4022946005"
+          }
+        ],
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/0/fullName",
+            "quote": "Joi Harvey",
+            "evidence_id": "ev_8b33daeb5e169a9effe96cafbf4188b0",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/0/type",
+            "quote": "primary",
+            "evidence_id": "ev_438f7d27d70ff19654f9eaff0a59b5e1",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/0/email",
+            "quote": "joi.harvey.2@us.af.mil",
+            "evidence_id": "ev_7742850f28b58f6f611bf260cb754df7",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/0/phone",
+            "quote": "4022322371",
+            "evidence_id": "ev_32434e793459064e06150f8b807bf3ac",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/1/fullName",
+            "quote": "Tyler Imhoff",
+            "evidence_id": "ev_d5f097c44e951bf9a52b6787070192b0",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/1/type",
+            "quote": "secondary",
+            "evidence_id": "ev_8d31ed89911d5652a30269d859e7692f",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/1/email",
+            "quote": "tyler.imhoff.1@us.af.mil",
+            "evidence_id": "ev_74fb4bc80941700f99b73e487758246b",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "FA460026Q0077/notice.json",
+            "location": "/contacts/1/phone",
+            "quote": "4022946005",
+            "evidence_id": "ev_d9625fc9a4c2cebf1269ea74e5f9b2cb",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice contact candidates; submission instructions review pending.",
+        "inspected_sources": [
+          "FA460026Q0077/notice.json"
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": 339.515
+}

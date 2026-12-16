@@ -1,0 +1,341 @@
+{
+  "solicitation_id": "70Z02326Q72130001",
+  "fields": {
+    "solicitation_number": {
+      "value": "70Z02326Q72130001",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/solicitation_number",
+          "quote": "70Z02326Q72130001",
+          "evidence_id": "ev_4eeaef11b9aafc63819b5cb0a5b1c345",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "70Z02326Q72130001/notice.json"
+      ]
+    },
+    "title": {
+      "value": "Forensic Laptops",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/title",
+          "quote": "Forensic Laptops",
+          "evidence_id": "ev_d1c4ea7318e0aecbbcaddae7b6008a10",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "70Z02326Q72130001/notice.json"
+      ]
+    },
+    "notice_type": {
+      "value": "Solicitation",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/notice_type",
+          "quote": "Solicitation",
+          "evidence_id": "ev_98fbd13793024f6c845e53d26cc28dec",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "70Z02326Q72130001/notice.json"
+      ]
+    },
+    "agency": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "office": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "contacts": {
+      "value": [
+        {
+          "name": "KIYA YOUNG",
+          "role": "primary",
+          "email": "KIYA.A.YOUNG@USCG.MIL",
+          "phone": "5716073444"
+        },
+        {
+          "name": "Wendy Paulo",
+          "role": "secondary",
+          "email": "wendy.l.paulo@uscg.mil",
+          "phone": "5716089799"
+        }
+      ],
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/contacts/0/fullName",
+          "quote": "KIYA YOUNG",
+          "evidence_id": "ev_49e8f625ceeb79279694e76c5c4e6bff",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/contacts/0/type",
+          "quote": "primary",
+          "evidence_id": "ev_cce722be3505847b8f113289f4c802ff",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/contacts/0/email",
+          "quote": "KIYA.A.YOUNG@USCG.MIL",
+          "evidence_id": "ev_68c8296b4b0610d1bf3cf582fa91f354",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/contacts/0/phone",
+          "quote": "5716073444",
+          "evidence_id": "ev_64a88762eddc954d2d1133266c6ad434",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/contacts/1/fullName",
+          "quote": "Wendy Paulo",
+          "evidence_id": "ev_cc410a778a2ed34ed25c2319105a0726",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/contacts/1/type",
+          "quote": "secondary",
+          "evidence_id": "ev_b5615507120cb9aeee7b9025bb5b31c5",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/contacts/1/email",
+          "quote": "wendy.l.paulo@uscg.mil",
+          "evidence_id": "ev_eefc26855e8b9f264278fcd7b721394e",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/contacts/1/phone",
+          "quote": "5716089799",
+          "evidence_id": "ev_c125ea712bf378741f320f0dd2503f10",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice contact candidates; submission instructions review pending.",
+      "inspected_sources": [
+        "70Z02326Q72130001/notice.json"
+      ]
+    },
+    "issue_date": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "response_deadline": {
+      "value": {
+        "datetime": "2026-09-11T13:00:00-04:00",
+        "timezone": "America/New_York"
+      },
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/response_deadline",
+          "quote": "2026-09-11T13:00:00-04:00",
+          "evidence_id": "ev_cd37f846a732d5c1c1107b600d71f38c",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/response_deadline_time_zone",
+          "quote": "America/New_York",
+          "evidence_id": "ev_b18329ac90976662b6b0ea9ec9f36902",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice deadline candidate; amendment review pending.",
+      "inspected_sources": [
+        "70Z02326Q72130001/notice.json"
+      ]
+    },
+    "questions_deadline": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "set_aside": {
+      "value": "SBA",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/set_aside",
+          "quote": "SBA",
+          "evidence_id": "ev_ca4aef924d3ed4a8dfffbb62f2e345ba",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "70Z02326Q72130001/notice.json"
+      ]
+    },
+    "naics_code": {
+      "value": "449210",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/naics/0",
+          "quote": "449210",
+          "evidence_id": "ev_45baacdca4d1fae79c09dbe058a29038",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice NAICS candidate; amendment review pending.",
+      "inspected_sources": [
+        "70Z02326Q72130001/notice.json"
+      ]
+    },
+    "size_standard": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "product_service_code": {
+      "value": "7E20",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/notice.json",
+          "location": "/product_service_code",
+          "quote": "7E20",
+          "evidence_id": "ev_093836cbd6d8c1b83995636847165312",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "70Z02326Q72130001/notice.json"
+      ]
+    },
+    "place_of_delivery": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "delivery_or_period_of_performance": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "contract_type": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "evaluation_basis": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "brand_requirement": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "submission_method": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "required_submission_documents": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "other_requirements": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "line_items": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "amendments": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "suitable_for_it_reseller": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    }
+  }
+}

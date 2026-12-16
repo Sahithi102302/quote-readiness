@@ -1,0 +1,219 @@
+{
+  "source": "70Z02326Q72130001/attachments/Pricing Worksheet.xlsx",
+  "sheet_name": "Sheet1",
+  "sheet_state": "visible",
+  "start_row": 4,
+  "end_row": 6,
+  "columns": {
+    "description": "A",
+    "quantity": "C"
+  },
+  "items": [
+    {
+      "line_number": "ROW-4",
+      "description": "Puget Systems Clevo X560WNT1-G forensic laptop or equivalent",
+      "manufacturer": null,
+      "part_number": null,
+      "quantity": 36,
+      "unit": null,
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/attachments/Pricing Worksheet.xlsx",
+          "location": "'Sheet1'!A4:D4",
+          "quote": "A4: Puget Systems Clevo X560WNT1-G forensic laptop or equivalent | C4: 36 | D4: 0 [formula: =B4*C4]",
+          "evidence_id": "ev_1dc57a30ae7f9bee640e5be888774dee",
+          "extraction_method": "spreadsheet",
+          "requires_review": false
+        }
+      ]
+    },
+    {
+      "line_number": "ROW-5",
+      "description": "Warranty and support coverage, if separately priced",
+      "manufacturer": null,
+      "part_number": null,
+      "quantity": 36,
+      "unit": null,
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/attachments/Pricing Worksheet.xlsx",
+          "location": "'Sheet1'!A5:D5",
+          "quote": "A5: Warranty and support coverage, if separately priced | C5: 36 | D5: 0 [formula: =B4*C4]",
+          "evidence_id": "ev_740bd8633d8a4cf214fc93b674d26f69",
+          "extraction_method": "spreadsheet",
+          "requires_review": false
+        }
+      ]
+    },
+    {
+      "line_number": "ROW-6",
+      "description": "Shipping, FOB Destination",
+      "manufacturer": null,
+      "part_number": null,
+      "quantity": 1,
+      "unit": null,
+      "sources": [
+        {
+          "file": "70Z02326Q72130001/attachments/Pricing Worksheet.xlsx",
+          "location": "'Sheet1'!A6:D6",
+          "quote": "A6: Shipping, FOB Destination | C6: 1 | D6: 0 [formula: =B4*C4]",
+          "evidence_id": "ev_c704abcc967ea3fa3f17c065ac2b3774",
+          "extraction_method": "spreadsheet",
+          "requires_review": false
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "file": "70Z02326Q72130001/attachments/Pricing Worksheet.xlsx",
+      "location": "'Sheet1'!A4:D4",
+      "quote": "A4: Puget Systems Clevo X560WNT1-G forensic laptop or equivalent | C4: 36 | D4: 0 [formula: =B4*C4]",
+      "evidence_id": "ev_1dc57a30ae7f9bee640e5be888774dee",
+      "extraction_method": "spreadsheet",
+      "requires_review": false
+    },
+    {
+      "file": "70Z02326Q72130001/attachments/Pricing Worksheet.xlsx",
+      "location": "'Sheet1'!A5:D5",
+      "quote": "A5: Warranty and support coverage, if separately priced | C5: 36 | D5: 0 [formula: =B4*C4]",
+      "evidence_id": "ev_740bd8633d8a4cf214fc93b674d26f69",
+      "extraction_method": "spreadsheet",
+      "requires_review": false
+    },
+    {
+      "file": "70Z02326Q72130001/attachments/Pricing Worksheet.xlsx",
+      "location": "'Sheet1'!A6:D6",
+      "quote": "A6: Shipping, FOB Destination | C6: 1 | D6: 0 [formula: =B4*C4]",
+      "evidence_id": "ev_c704abcc967ea3fa3f17c065ac2b3774",
+      "extraction_method": "spreadsheet",
+      "requires_review": false
+    }
+  ],
+  "item_count": 3,
+  "skipped_rows": [],
+  "warnings": [
+    "Row 4: source-row identifier used; official line number not established",
+    "Row 5: source-row identifier used; official line number not established",
+    "Row 6: source-row identifier used; official line number not established"
+  ],
+  "row_audit": [
+    {
+      "row": 4,
+      "line_number": "ROW-4",
+      "official_line_number_present": false,
+      "selected_cells": {
+        "description": {
+          "coordinate": "A4",
+          "column_number": 1,
+          "value": "Puget Systems Clevo X560WNT1-G forensic laptop or equivalent",
+          "display_value": "Puget Systems Clevo X560WNT1-G forensic laptop or equivalent",
+          "formula": null,
+          "cached_value": null,
+          "number_format": "General",
+          "data_type": "s"
+        },
+        "quantity": {
+          "coordinate": "C4",
+          "column_number": 3,
+          "value": 36,
+          "display_value": "36",
+          "formula": null,
+          "cached_value": null,
+          "number_format": "General",
+          "data_type": "n"
+        }
+      },
+      "formula_cells": [
+        {
+          "coordinate": "D4",
+          "column_number": 4,
+          "value": 0,
+          "display_value": "0",
+          "formula": "=B4*C4",
+          "cached_value": 0,
+          "number_format": "_(\"$\"* #,##0.00_);_(\"$\"* \\(#,##0.00\\);_(\"$\"* \"-\"??_);_(@_)",
+          "data_type": "f"
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "line_number": "ROW-5",
+      "official_line_number_present": false,
+      "selected_cells": {
+        "description": {
+          "coordinate": "A5",
+          "column_number": 1,
+          "value": "Warranty and support coverage, if separately priced",
+          "display_value": "Warranty and support coverage, if separately priced",
+          "formula": null,
+          "cached_value": null,
+          "number_format": "General",
+          "data_type": "s"
+        },
+        "quantity": {
+          "coordinate": "C5",
+          "column_number": 3,
+          "value": 36,
+          "display_value": "36",
+          "formula": null,
+          "cached_value": null,
+          "number_format": "General",
+          "data_type": "n"
+        }
+      },
+      "formula_cells": [
+        {
+          "coordinate": "D5",
+          "column_number": 4,
+          "value": 0,
+          "display_value": "0",
+          "formula": "=B4*C4",
+          "cached_value": 0,
+          "number_format": "_(\"$\"* #,##0.00_);_(\"$\"* \\(#,##0.00\\);_(\"$\"* \"-\"??_);_(@_)",
+          "data_type": "f"
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "line_number": "ROW-6",
+      "official_line_number_present": false,
+      "selected_cells": {
+        "description": {
+          "coordinate": "A6",
+          "column_number": 1,
+          "value": "Shipping, FOB Destination",
+          "display_value": "Shipping, FOB Destination",
+          "formula": null,
+          "cached_value": null,
+          "number_format": "General",
+          "data_type": "s"
+        },
+        "quantity": {
+          "coordinate": "C6",
+          "column_number": 3,
+          "value": 1,
+          "display_value": "1",
+          "formula": null,
+          "cached_value": null,
+          "number_format": "General",
+          "data_type": "n"
+        }
+      },
+      "formula_cells": [
+        {
+          "coordinate": "D6",
+          "column_number": 4,
+          "value": 0,
+          "display_value": "0",
+          "formula": "=B4*C4",
+          "cached_value": 0,
+          "number_format": "_(\"$\"* #,##0.00_);_(\"$\"* \\(#,##0.00\\);_(\"$\"* \"-\"??_);_(@_)",
+          "data_type": "f"
+        }
+      ]
+    }
+  ]
+}
