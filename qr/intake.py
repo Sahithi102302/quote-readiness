@@ -15,6 +15,8 @@ from qr.llm import LocalLLM
 
 from qr.intake_schema import INTAKE_FIELDS
 from qr.intake_tools import seed_intake
+from qr.resolution import discover_resolution_evidence, readiness_status
+from datetime import date
 
 from qr.intake_agent_tools import (
     IntakeInvestigationTools,
@@ -85,6 +87,8 @@ IMPORTANT:
 Investigate only assigned fields.
 Existing notice candidates are not automatically controlling.
 Check amendments, cancellations and competing requirements.
+Resolution candidate hints are untrusted locators, not confirmed facts.
+Retrieve the underlying evidence before citing or recording a finding.
 
 Use exact evidence IDs and quotations from delivered evidence.
 Use confirmed for supported current values.
@@ -312,6 +316,7 @@ def investigate_group(
     max_steps=None,
     as_of=None,
     max_seconds=None,
+    resolution_discovery=None,
 ):
     """Run one model-directed structured investigation."""
 
@@ -393,7 +398,7 @@ def investigate_group(
 
     def base_messages():
 
-        return [
+        result = [
             {
                 "role": "system",
                 "content": SYSTEM,
@@ -416,6 +421,32 @@ def investigate_group(
                 }),
             },
         ]
+
+        payload = json.loads(result[1]["content"])
+        payload["resolution_candidate_hints"] = []
+        for hint in hints:
+            payload["resolution_candidate_hints"].append(hint)
+            result[1]["content"] = encoded(payload)
+            if estimate_tokens(specs, result) > budget - 1600:
+                payload["resolution_candidate_hints"].pop()
+                result[1]["content"] = encoded(payload)
+                break
+        return result
+
+    # Hints are locators only, not observed quotations or confirmed facts.
+    categories = {
+        "identification": ("explicit_cancellation", "controlling_identifier", "naics_change", "sources_sought"),
+        "dates": ("explicit_cancellation", "deadline_change", "amendment"),
+        "contract": ("controlling_identifier", "formula_correction", "amendment"),
+        "products": ("replacement_document", "explicit_cancellation", "amendment"),
+    }
+    hints = []
+    findings = (resolution_discovery or {}).get("findings", {})
+    for category in categories[group]:
+        candidates = sorted(findings.get(category, []), key=lambda item: item["source"].get("requires_review", False))
+        for item in candidates[:2]:
+            source = item["source"]
+            hints.append({"category": category, "source_file": source["file"], "location": source["location"]})
 
     messages = base_messages()
 
@@ -772,6 +803,7 @@ def build_result(
     settings,
     start,
     as_of=None,
+    resolution_discovery=None,
 ):
     """Create structured output without hiding incomplete fields."""
 
@@ -800,6 +832,11 @@ def build_result(
         ),
         "as_of": as_of,
         "model": settings.llm_model,
+        "resolution_discovery": relative_sources(resolution_discovery, recorder.solicitation_id),
+        "readiness": readiness_status(sheet, as_of) if as_of is not None else {
+            "status": "review_required", "as_of": None,
+            "reason": "No reference date supplied; deadline readiness not evaluated."
+        },
         "fields": fields,
         "summary": summary,
         "fields_without_sources": (
@@ -874,6 +911,10 @@ def run_intake(
         solicitation_id,
     )
 
+    if as_of is not None:
+        date.fromisoformat(as_of)
+    resolution_discovery = discover_resolution_evidence(index, solicitation_id)
+
     group_results = []
 
     result = build_result(
@@ -882,6 +923,7 @@ def run_intake(
         settings,
         start,
         as_of,
+        resolution_discovery,
     )
 
     if output:
@@ -912,6 +954,7 @@ def run_intake(
                 max_steps=max_steps,
                 as_of=as_of,
                 max_seconds=remaining,
+                resolution_discovery=resolution_discovery,
             )
 
         except KeyboardInterrupt:
@@ -928,6 +971,7 @@ def run_intake(
                 settings,
                 start,
                 as_of,
+                resolution_discovery,
             )
 
             if output:
@@ -943,6 +987,7 @@ def run_intake(
             settings,
             start,
             as_of,
+            resolution_discovery,
         )
 
         if output:
@@ -1000,6 +1045,12 @@ def main():
         and args.max_seconds <= 0
     ):
         parser.error("--max-seconds must be positive")
+
+    if args.as_of is not None:
+        try:
+            date.fromisoformat(args.as_of)
+        except ValueError:
+            parser.error("--as-of must be an ISO calendar date")
 
     settings = load_settings()
 

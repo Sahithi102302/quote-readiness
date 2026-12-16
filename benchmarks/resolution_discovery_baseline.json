@@ -1,0 +1,1318 @@
+{
+  "solicitation_count": 8,
+  "elapsed_seconds": 1.085,
+  "results": [
+    {
+      "solicitation_id": "140A2326Q0259",
+      "inspected_sources": [
+        "140A2326Q0259/attachments/Attachment_1_Characteristics__SIPI_Desktops.docx",
+        "140A2326Q0259/attachments/Attachment_2_DIAR_1452_280-2_Supplement.docx",
+        "140A2326Q0259/attachments/Attachment_3_IEE_Representation_Form.pdf",
+        "140A2326Q0259/attachments/Sol_140A2326Q0259.pdf",
+        "140A2326Q0259/notice.json"
+      ],
+      "scanned_blocks": 141,
+      "candidate_counts": {
+        "cancellation": 0,
+        "amendment": 3,
+        "deadline_change": 0,
+        "naics_change": 1,
+        "replacement_document": 0,
+        "sources_sought": 1
+      },
+      "findings": {
+        "cancellation": [],
+        "amendment": [
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "140A2326Q0259/attachments/Sol_140A2326Q0259.pdf",
+              "location": "Page 8",
+              "quote": "Office of Foreign Assets Control of the Department of the Treasury).\n\n       __ (52) 52.225-26, Contractors Performing Private Security Functions Outside the United States (Oct 2016)\n(Section 862, as amended, of the National Defense Authorization Act for Fiscal Year 2008; 10 U.S.C. Subtitle A, Part V,\nSubpart G Note).\n\n       __ (53) 52.226-4, Notice of Disaster or Emergency Area Set-Aside (Nov 2007) (42 U.S.C. 5150).\n\n       __ (54) 52.226-5, Restrictions on Subcontracting Outside Disaster or Emergency Area (NOV\n2007) (42 U.S.C. 5150).\n\n      _X_ (55) 52.226-8, Encouraging Contractor Policies to Ban",
+              "evidence_id": "ev_f096c203ad0ef4985537346507945eb4",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "140A2326Q0259/attachments/Sol_140A2326Q0259.pdf",
+              "location": "Page 11",
+              "quote": "52a).\n\n               (B) Alternate I (JAN 2017) of 52.224-3.\n\n              (xxiii) 52.225-26, Contractors Performing Private Security Functions Outside the United States (OCT\n2016) (Section 862, as amended, of the National Defense Authorization Act for Fiscal Year 2008; 10 U.S.C. Subtitle A,\nPart V, Subpart G Note).\n\n            (xxiv) 52.226-6, Promoting Excess Food Donation to Nonprofit Organizations (JUN 2020) (42 U.S.C. 1792).\nFlow down required in accordance with paragraph (e) of FAR clause 52.226-6.\n\n           (xxv) 52.232-40, Providing Accelerated Payments to Small Business Subcontractors (",
+              "evidence_id": "ev_55190d694285391ad3974762dd5bf3f1",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "140A2326Q0259/attachments/Sol_140A2326Q0259.pdf",
+              "location": "Page 21, segment 1",
+              "quote": "raphs __.\n\n        [Offeror to identify the applicable paragraphs at (c) through (v) of this provision that the offeror has completed\nfor the purposes of this solicitation only, if any.\n\n       These amended representation(s) and/or certification(s) are also incorporated in this offer and are current,\naccurate, and complete as of the date of this offer.\n\n      Any changes provided by the offeror are applicable to this solicitation only, and do not result in an update to the\nrepresentations and certifications posted electronically on SAM.]\n\n    (c) Offerors must complete the following representations ",
+              "evidence_id": "ev_0fa57293cdf24c6910dc94f9d45d2dbc",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ],
+        "deadline_change": [],
+        "naics_change": [
+          {
+            "category": "naics_change",
+            "status": "candidate",
+            "matched_text": "updated in the last 12 months, are\ncurrent, accurate, complete, and applicable to this solicitation (including the business size standard(s) applicable to the\nNAICS",
+            "source": {
+              "file": "140A2326Q0259/attachments/Sol_140A2326Q0259.pdf",
+              "location": "Page 21, segment 1",
+              "quote": "at the\nrepresentations and certifications currently posted electronically at FAR 52.212-3, Offeror Representations and\nCertifications-Commercial Products and Commercial Services, have been entered or updated in the last 12 months, are\ncurrent, accurate, complete, and applicable to this solicitation (including the business size standard(s) applicable to the\nNAICS code(s) referenced for this solicitation), at the time this offer is submitted and are incorporated in this offer by\nreference (see FAR 4.1201), except for paragraphs __.\n\n        [Offeror to identify the applicable paragraphs at (c) through (v) of this provision that the offeror has completed\nfor the purposes of this solicitation only, if any.\n\n       These amended representation(s) and/or certi",
+              "evidence_id": "ev_0fa57293cdf24c6910dc94f9d45d2dbc",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ],
+        "replacement_document": [],
+        "sources_sought": [
+          {
+            "category": "sources_sought",
+            "status": "candidate",
+            "matched_text": "Sources Sought",
+            "source": {
+              "file": "140A2326Q0259/attachments/Attachment_3_IEE_Representation_Form.pdf",
+              "location": "Page 1",
+              "quote": "  Indian Affairs Indian Economic Enterprise Representation Form\n\n\nSolicitation/Sources Sought/RFI Number:  Solicitation 140A2326Q0259\n                            Project Title: Desktops, SIPI\n             Date of Form Submission:\n\n\n\nIn accordance with 25 U.S.C. 47 of the Buy Indian Act, the signature in the Offeror Section below constitutes\nself-certification that the Offeror meets the definition of an \"Indian Economic Enterprise (IEE)\" as defined in\nDepartment of the Interior Acquisition",
+              "evidence_id": "ev_fd4db39a761127a4308606b6ac58f2a7",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ]
+      },
+      "limitations": "Pattern-based discovery identifies candidate evidence only. It does not establish cancellation, amendment precedence or current requirements."
+    },
+    {
+      "solicitation_id": "2031JW26Q00082",
+      "inspected_sources": [
+        "2031JW26Q00082/attachments/2031JW26Q00082 Att. 1  Price Sheet_ Amendment 0001.xlsx",
+        "2031JW26Q00082/attachments/2031JW26Q00082 Att. 2 Initial Staffing Plan.docx",
+        "2031JW26Q00082/attachments/2031JW26Q00082 Att. 3 Monthly Workforce Report.docx",
+        "2031JW26Q00082/attachments/2031JW26Q00082_0001.pdf",
+        "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+        "2031JW26Q00082/attachments/Redacted_TSF-1013 Sole Source Justification_Brand Name_Final_Redacted.pdf",
+        "2031JW26Q00082/notice.json"
+      ],
+      "scanned_blocks": 177,
+      "candidate_counts": {
+        "cancellation": 2,
+        "amendment": 16,
+        "deadline_change": 2,
+        "naics_change": 0,
+        "replacement_document": 0,
+        "sources_sought": 0
+      },
+      "findings": {
+        "cancellation": [
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "canceled",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 54",
+              "quote": "d by the Contracting Officer, for purposes of ascertaining\ncompliance with this clause;\n\n(3) In the event of the Contractor's or a subcontractor's noncompliance with this clause, this\ncontract may be canceled, terminated, or suspended in whole or in part, and the Contractor or\nsubcontractor may be declared ineligible for further Government contracts;\n\n(4) The Contractor will report any subcontractor's known or reasonably knowable conduct that\nmay violate this clause to the Contracting Officer and take any appropriate remedial actions\ndirected by the Contracting Officer; and\n\n(5) The Contractor will in",
+              "evidence_id": "ev_3a25d64cea695183c7c9850baadcdb00",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "Cancel",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 59",
+              "quote": "to minimize incurring costs allocable to the work covered by the\norder during the period of work stoppage. After receiving the final decision in the protest, the\nContracting Officer must either—\n\n(1) Cancel the stop-work order; or\n\n(2) Terminate the work covered by the order as provided in the Default, or the Termination for\nConvenience of the Government, clause of this contract.\n\n(b) If a stop-work order issued under this clause is canceled either before or after a final decision\nin the protest, the Contractor must resume work. The Contracting Officer must make an equitable\nadjustment in the delive",
+              "evidence_id": "ev_5694c200018b9776c84d1bc64a993f4f",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ],
+        "amendment": [
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "AMENDMENT",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_0001.pdf",
+              "location": "Page 1, segment 1",
+              "quote": "                                                                                                                  1. CONTRACT ID CODE                  PAGE OF PAGES\nAMENDMENT OF SOLICITATION/MODIFICATION OF CONTRACT\n                                                                                 1        1\n 2. AMENDMENT/MODIFICATION NO.                    3. EFFECTIVE DATE                    4. REQUISITION/PURCHASE REQ. NO.               5. PROJECT NO. (If applicable)\n0001                        07/31/2026\n 6. ISSUED BY                     CODE OCC                    ",
+              "evidence_id": "ev_8c8bc763b1f08e1c574913185655d9ce",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "AMENDMENT",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_0001.pdf",
+              "location": "Page 1, segment 2",
+              "quote": " and authority)\n\n\n\n E. IMPORTANT:     Contractor                   is not          is required to sign this document and return  __________________  copies to the issuing office.\n\n 14. DESCRIPTION OF AMENDMENT/MODIFICATION (Organized by UCF section headings, including solicitation/contract subject matter where feasible.)\nthis Amendment to the RFQ changes the Attachment 1. price Sheet. and added a new Response\ndate of September 14, 2026, at 14:00 eastern time.\n\n\n\n\n\n Except as provided herein, all terms and conditions of the document referenced in Item 9 A or 10A, as heretofore changed, remains unchanged",
+              "evidence_id": "ev_f652144b80600a10910f15386689a674",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 16",
+              "quote": "pment is properly protected.\nSuch measures include controls listed in the latest version of NIST SP 800-171, Protecting\nControlled Unclassified Information in Nonfederal Systems and Organizations, as amended,\nin the following areas: Access Control, Awareness and Training, Audit and Accountability,\nConfiguration Management, Identification and Authentication, Incident Response, Maintenance,\nMedia Protection, Personnel Security, Physical Protection, Risk Assessment, Security\nAssessment, System and Communications Protection, System and Information Integrity, and\nSupply Chain Risk Management.\nGeneral Use ",
+              "evidence_id": "ev_222979cdaa7bf5f3f33c171df6767569",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 19",
+              "quote": "          equipment previously approved by the OCC\n                    for this use) using the latest version of NIST\n              SP 800-88, Guidelines for Media\n                   Sanitization, as amended.\n\n\n               2. Training Deliverables\n    Section                     Deliverable               Frequency   Due Date\nIV. H. Training                                                            Initially                                                                                                 Initial: WithinRequirements.      List of IT Personnel on this Contract and       and as        ",
+              "evidence_id": "ev_7a6663bdfe201579701be518aed9ec54",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 36",
+              "quote": "\n(v) The Attorney General of the United States has certified that the work-release laws or\nregulations of the jurisdiction involved are in conformity with the requirements of Executive\nOrder11755, as amended by Executive Orders 12608 and 12943.\n\n                                  (End of clause)\n\n52.222-35 Equal Opportunity for Veterans. (NOV 2025)\n\n(a) Definitions. As used in this clause-\n\n\"Active duty wartime or campaign badge veteran,\" \"Armed Forces service medal veteran,\"\n\"disabled veteran,\" \"protected veteran,\" \"qualified disabled veteran,\" and \"recently separated\nveteran\" have the meanings given",
+              "evidence_id": "ev_f7b5cc63e1e7d3cee8bf28a82d6a5818",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 48",
+              "quote": "e\nattorney work product doctrine;\n\n(ii) Require any officer, director, owner, employee, or agent of the Contractor, including a sole\nproprietor, to waive his or her attorney client privilege or Fifth Amendment rights; or\n\n(iii) Restrict the Contractor from—\n\n(A) Conducting an internal investigation; or\n\n(B) Defending a proceeding or dispute arising under the contract or related to a potential or\ndisclosed violation.\n\n(h) Compliance plan.\n\n(1) This paragraph (h) applies to any portion of the contract that—\n\n(i) Is for supplies, other than commercially available off-the-shelf items, acquired outside the\n",
+              "evidence_id": "ev_be3461a6e6280aaf3383c4697931b2af",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 69",
+              "quote": "s that are not in SAM,\nwhich are effective and apply to the solicitation and resulting contract.\n\n(4) A FASCSA order issued after the date of solicitation applies to this contract only if added by\nan amendment to the solicitation or modification to the contract (see FAR 40.204-1(c)).\n\n(f) Reasonable inquiry. The contractor shall conduct a reasonable inquiry to determine if there\nare any prohibited products or services. The inquiry will look at any information in the entity’s\npossession but does not need to include an internal or third-party audit.\n\n(g) Removal of prohibited products and services. For F",
+              "evidence_id": "ev_91f7e6552fe71213c8c08c935b650255",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 78",
+              "quote": "ER OF THE CURRENCY CLAUSES\n\n\n1052.239-8000 (OCC) INFORMATION AND COMMUNICATION TECHNOLOGY\n(ICT) ACCESSIBILITY (JAN 2023)\nPursuant to Section 508 of the Rehabilitation Act of 1973 (29 U.S.C 794d) , as amended by the\nWorkforce Investment Act of 1998, all Information and Communication Technology (ICT)\nproducts and services developed, acquired, maintained, or used under this contract/order must\ncomply with the Information and Communication Technology (ICT) Accessibility Provisions,\nset forth by the Architectural and Transportation Barriers Compliance Board (also referred to as\nthe “Access Board”) in 36 C",
+              "evidence_id": "ev_f0ef8a1c5fffe3f19ae54451037ad2df",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 86",
+              "quote": "Government shall not be deemed to have consented to them.\n\n\n9. Representation. Any clause of this agreement requiring the commercial supplier or licensor to\ndefend or indemnify the end user is hereby amended to provide that the U.S. Department of\nJustice has the sole right to represent the United States in any such action, in accordance with 28\nU.S.C. § 516 or OCC under 12 U.S.C. § 93(d), unless otherwise provided by Federal law.\n\n\n10. Warranties and Disclaimers. OCC will accept the contractor’s commercial warranty but does\nnot accept a disclaimer of the implied warranty that the items delivered here",
+              "evidence_id": "ev_4d0a341efeb7d3f9a9352d017c91c917",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 87",
+              "quote": "ghts under the\nDisputes Clause of the contract or other applicable Federal statute while continuing\nperformance.\n\n\n15. Confidentiality. If the agreement includes a confidentiality clause, it shall be amended to\nstate that the Government and Government employee’s obligations with regard to confidentiality\nare governed by statute, such as, but not exclusively, the Trade Secrets Act, 18 U.S.C. § 1905\nand the Freedom of Information Act, 5 U.S.C. § 552. To the extent that the confidentiality\nlanguage conflicts or in any way purports to alter the Government or Government employee’s\nobligation with regard t",
+              "evidence_id": "ev_714c400ebb43228e8a88b1024d54aa11",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 88",
+              "quote": "                                    2031JW26Q00082\n                               Unit 42 Public Sector Expertise on Demand Subscription\n\n21. Assignment. Neither the Contract nor these agreements, as amended, shall be assigned, nor\nmay any rights or obligations be delegated, without OCC’s prior approval.\n\n\n22. Payment. The OCC Contract governs the purchase and payment of fees. Payment for\nawards made by the OCC are made in accordance with the Prompt Payment Act. 31 USC §§\n3901-05.\n\n\n23. Taxes. Any taxes or surcharges which the commercial supplier or licensor seeks to pass\nalong to the government as e",
+              "evidence_id": "ev_de5f541a4746d6c95b21f56f633df217",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 89",
+              "quote": "king or\nentering into this contract imposed by 31 U.S.C. 1352. Any person who makes an expenditure\nprohibited under this provision or who fails to file or amend the disclosure required to be filed or\namended by this provision, shall be subject to civil penalties as provided in 31 U.S.C. 1352. An\nimposition of a civil penalty does not prevent the Government from seeking any other remedy\nthat may be applicable.\n\n                                 (End of provision)\n\n     52.203-18 Prohibition on Contracting with Entities that Require Certain Internal\n           Confidentiality Agreements or Statements-Re",
+              "evidence_id": "ev_0c49c09ea14b683c79e253a5f491cdd3",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 98",
+              "quote": "ment processes so that\noffers cannot be received at the Government office designated for receipt of offers by the exact\ntime specified in the solicitation, and urgent Government requirements preclude amendment of\nthe solicitation or other notice of an extension of the closing date, the time specified for receipt\nof offers will be deemed to be extended to the same time of day specified in the solicitation on\nthe first work day on which normal Government processes resume.\n\n(4) Offerors may withdraw their offers by written notice to the Government received at any time\nbefore award.\n\n(d) Contract award (no",
+              "evidence_id": "ev_baf6e504c529cb2a9541ed8ad7a7d2a2",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 102",
+              "quote": " not in SAM but are\neffective and apply to the solicitation and resultant contract (see FAR 40.204-1(c)(2)).\n\n(iii) FASCSA orders issued after the date of solicitation do not apply unless added by an\namendment to the solicitation.\n\n(c) Covered telecommunications equipment or services representations. By submission of its\noffer, the Offeror represents that, after conducting a reasonable inquiry (that looks at any",
+              "evidence_id": "ev_0829c97b5c86912f3c803c2fc6179e02",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 106",
+              "quote": "THE COMPTROLLER OF THE CURRENCY PROVISION\n1052.239-8001 (OCC) INFORMATION AND COMMUNICATION TECHNOLOGY\n(ICT) ACCESSIBILITY (JAN 2023)\nSection 508 of the Rehabilitation Act of 1973 (29 U.S.C 794d), as amended by the Workforce\nInvestment Act of 1998, and the Architectural and Transportation Barriers Compliance Board\nInformation and Communication Technology (ICT) Accessibility Standards 36 CFR Part 1194\n(36 CFR 1194.1 and 36 CFR 1194.2), require that, unless an exception applies, all ICT products\nand services developed, acquired, maintained, or used by any federal department or agency\npermit—\nFederal em",
+              "evidence_id": "ev_09c5ac8e773110450649aa635e69915d",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "2031JW26Q00082/notice.json",
+              "location": "/attachments/1/name",
+              "quote": "2031JW26Q00082 Att. 1  Price Sheet_ Amendment 0001.xlsx",
+              "evidence_id": "ev_d7877dbf241d84348a7faa0eaa27cddd",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          }
+        ],
+        "deadline_change": [
+          {
+            "category": "deadline_change",
+            "status": "candidate",
+            "matched_text": "extend the payment due date",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 56",
+              "quote": " is unable to release one or more payments by EFT, the\nContractor agrees to either-\n\n(i) Accept payment by check or some other mutually agreeable method of payment; or\n\n(ii) Request the Government to extend the payment due date until such time as the Government\ncan make payment by EFT (but see paragraph (d) of this clause).\n\n(b) Contractor's EFT information. The Government shall make payment to the Contractor using\nthe EFT information contained in the System for Award Management (SAM). In the event that\nthe EFT information changes, the Contractor shall be responsible for providing the updated\ninformation to SAM.\n\n(c) Me",
+              "evidence_id": "ev_f4f1273d2fc2dcb110aa29c52b7fb527",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "deadline_change",
+            "status": "candidate",
+            "matched_text": "extension of the closing date",
+            "source": {
+              "file": "2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+              "location": "Page 98",
+              "quote": "the Government office designated for receipt of offers by the exact\ntime specified in the solicitation, and urgent Government requirements preclude amendment of\nthe solicitation or other notice of an extension of the closing date, the time specified for receipt\nof offers will be deemed to be extended to the same time of day specified in the solicitation on\nthe first work day on which normal Government processes resume.\n\n(4) Offerors may withdraw their offers by written notice to the Government received at any time\nbefore award.\n\n(d) Contract award (not applicable to Invitation for Bids). The Government intends to evaluate",
+              "evidence_id": "ev_baf6e504c529cb2a9541ed8ad7a7d2a2",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ],
+        "naics_change": [],
+        "replacement_document": [],
+        "sources_sought": []
+      },
+      "limitations": "Pattern-based discovery identifies candidate evidence only. It does not establish cancellation, amendment precedence or current requirements."
+    },
+    {
+      "solicitation_id": "36C24526Q0502",
+      "inspected_sources": [
+        "36C24526Q0502/attachments/2015-4265.pdf",
+        "36C24526Q0502/attachments/36C24526Q0502.pdf",
+        "36C24526Q0502/attachments/36C24526Q0502_1.docx",
+        "36C24526Q0502/attachments/ROBOTIC NEUROLOGY EQUIPMENT SOFTWARE LINE ITEMS.xlsx",
+        "36C24526Q0502/notice.json"
+      ],
+      "scanned_blocks": 336,
+      "candidate_counts": {
+        "cancellation": 2,
+        "amendment": 4,
+        "deadline_change": 1,
+        "naics_change": 1,
+        "replacement_document": 0,
+        "sources_sought": 0
+      },
+      "findings": {
+        "cancellation": [
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "canceled",
+            "source": {
+              "file": "36C24526Q0502/attachments/36C24526Q0502.pdf",
+              "location": "Page 44",
+              "quote": "y the Contracting Officer, for purposes of\nascertaining compliance with this clause;\n\n   (3) In the event of the Contractor's or a subcontractor's noncompliance with this clause, this\ncontract may be canceled, terminated, or suspended in whole or in part, and the Contractor or\nsubcontractor may be declared ineligible for further Government contracts;\n\n   (4) The Contractor will report any subcontractor's known or reasonably knowable conduct that\nmay violate this clause to the Contracting Officer and take any appropriate remedial actions\ndirected by the Contracting Officer; and\n\n   (5) The Contractor w",
+              "evidence_id": "ev_6f06b7ffcad876c1ea33e8cf47d756d2",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "Cancel",
+            "source": {
+              "file": "36C24526Q0502/attachments/36C24526Q0502.pdf",
+              "location": "Page 74",
+              "quote": " period of 90 days after a stop-work order is\ndelivered to the Contractor, or within any extension of that period to which the parties shall have\nagreed, the Contracting Officer shall either-\n\n   (1) Cancel the stop-work order; or\n\n   (2) Terminate the work covered by the order as provided in the Default, or the Termination for\nConvenience of the Government, clause of this contract.\n\n (b) If a stop-work order issued under this clause is canceled or the period of the order or any\nextension thereof expires, the Contractor shall resume work. The Contracting Officer shall make\nan equitable adjustment in",
+              "evidence_id": "ev_62cde1a4a33cfb236f166b6cfe5be53f",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ],
+        "amendment": [
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "AMENDMENT",
+            "source": {
+              "file": "36C24526Q0502/attachments/36C24526Q0502.pdf",
+              "location": "Page 5",
+              "quote": "36C24526Q0502\n\n\n         AMENDMENT NO                         DATE\n\n\n\n\n\nB.2 STATEMENT OF WORK\n\n\n1. Purpose:\n    1.1. This is an image-guided robotic stereotactic equipment system and software\n        solution to find confirm the location of tumors, in relation to other anatomies; and\n       subsequently removing them. The system allows the surgical team to complete\n       advanced/complicated Neurosurgery, such as brain, Pituitary",
+              "evidence_id": "ev_908dae0c728b8032af894a72b8e0bacc",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "36C24526Q0502/attachments/36C24526Q0502.pdf",
+              "location": "Page 55",
+              "quote": "hat are not in SAM,\nwhich are effective and apply to the solicitation and resulting contract.\n\n   (4) A FASCSA order issued after the date of solicitation applies to this contract only if added\nby an amendment to the solicitation or modification to the contract (see FAR 40.204-1(c)).\n\n (f)Reasonable inquiry. The contractor shall conduct a reasonable inquiry to determine if there\nare any prohibited products or services. The inquiry will look at any information in the entity’s\npossession but does not need to include an internal or third-party audit.\n\n\n\n                                                    ",
+              "evidence_id": "ev_6f493c61a4109030c991755641721780",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "36C24526Q0502/attachments/36C24526Q0502.pdf",
+              "location": "Page 72",
+              "quote": "ment processes so that\noffers cannot be received at the Government office designated for receipt of offers by the exact\ntime specified in the solicitation, and urgent Government requirements preclude amendment of\nthe solicitation or other notice of an extension of the closing date, the time specified for receipt\nof offers will be deemed to be extended to the same time of day specified in the solicitation on\nthe first work day on which normal Government processes resume.\n\n   (5) Offers may be withdrawn by written notice received at any time before the exact time set\nfor receipt of offers. Oral offers in",
+              "evidence_id": "ev_2717b88a7c4d5293a0644c79e946f836",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "36C24526Q0502/attachments/36C24526Q0502.pdf",
+              "location": "Page 77",
+              "quote": "n SAM but\nare effective and apply to the solicitation and resultant contract (see FAR 40.204-1(c)(2)).\n\n      (iii) FASCSA orders issued after the date of solicitation do not apply unless added by an\namendment to the solicitation.\n\n (c) Covered telecommunications equipment or services representations. By submission of its\noffer, the Offeror represents that, after conducting a reasonable inquiry (that looks at any\ninformation in the Offeror’s possession but does not need to include an internal or third-party\naudit)—\n\n   (1) It will not provide covered telecommunications equipment or services to the Gove",
+              "evidence_id": "ev_bb3abe8ccad1b4f6fc8f44f57556a6a1",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ],
+        "deadline_change": [
+          {
+            "category": "deadline_change",
+            "status": "candidate",
+            "matched_text": "extension of the closing date",
+            "source": {
+              "file": "36C24526Q0502/attachments/36C24526Q0502.pdf",
+              "location": "Page 72",
+              "quote": "the Government office designated for receipt of offers by the exact\ntime specified in the solicitation, and urgent Government requirements preclude amendment of\nthe solicitation or other notice of an extension of the closing date, the time specified for receipt\nof offers will be deemed to be extended to the same time of day specified in the solicitation on\nthe first work day on which normal Government processes resume.\n\n   (5) Offers may be withdrawn by written notice received at any time before the exact time set\nfor receipt of offers. Oral offers in response to oral solicitations may be withdrawn orally. If the\nsolicita",
+              "evidence_id": "ev_2717b88a7c4d5293a0644c79e946f836",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ],
+        "naics_change": [
+          {
+            "category": "naics_change",
+            "status": "candidate",
+            "matched_text": "updated in the last 12 months, are\ncurrent, accurate, complete, and applicable to this solicitation (including the business size\nstandard(s) applicable to the NAICS",
+            "source": {
+              "file": "36C24526Q0502/attachments/36C24526Q0502.pdf",
+              "location": "Page 89",
+              "quote": "at the representations and certifications currently posted\nelectronically at FAR 52.212–3, Offeror Representations and Certifications—Commercial\nProducts and Commercial Services, have been entered or updated in the last 12 months, are\ncurrent, accurate, complete, and applicable to this solicitation (including the business size\nstandard(s) applicable to the NAICS code(s) referenced for this solicitation), at the time this offer\nis submitted and are incorporated in this offer by reference (see FAR 4.1201), except for\nparagraphs .\n\n (c) Offerors must complete the following representations when the resulting contract is for\nsupplies to be delivered or services to be performed in the United States or its outlying areas, or\nwhen the contracting officer has app",
+              "evidence_id": "ev_94167e2d5f36a31a00ed0fb2e7674c12",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ],
+        "replacement_document": [],
+        "sources_sought": []
+      },
+      "limitations": "Pattern-based discovery identifies candidate evidence only. It does not establish cancellation, amendment precedence or current requirements."
+    },
+    {
+      "solicitation_id": "36C25626Q1283",
+      "inspected_sources": [
+        "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+        "36C25626Q1283/attachments/36C25626Q1283_1.docx",
+        "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+        "36C25626Q1283/attachments/Attachment D.1  BAA.pdf",
+        "36C25626Q1283/attachments/Brand Name Justification.pdf",
+        "36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+        "36C25626Q1283/notice.json"
+      ],
+      "scanned_blocks": 169,
+      "candidate_counts": {
+        "cancellation": 7,
+        "amendment": 20,
+        "deadline_change": 0,
+        "naics_change": 0,
+        "replacement_document": 0,
+        "sources_sought": 2
+      },
+      "findings": {
+        "cancellation": [
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "Cancellation",
+            "source": {
+              "file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+              "location": "Table 1, Row 1",
+              "quote": "SUBJECT* | BCMA Barcode Scanners Cancellation Amendment See attached/Within for details. ",
+              "evidence_id": "ev_a7f05d8105ddfa437ff39f1b66b74b51",
+              "extraction_method": "table",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "Cancellation",
+            "source": {
+              "file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+              "location": "Paragraph 10",
+              "quote": "See attached document: Amendment 36C25626Q1283 0001 - RFQ Cancellation.",
+              "evidence_id": "ev_cd529af295fe69aee87c8f0957b75375",
+              "extraction_method": "paragraph",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "cancel",
+            "source": {
+              "file": "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+              "location": "Page 1, segment 2",
+              "quote": "FICATION    (Organized by UCF section headings, including solicitation/contract subject matter where feasible.)\n\n\n\n\n\nThis amendment to RFQ solicitation 36C25626Q1283 – BCMA Barcode Scanners serves to cancel the solicitation in its entirety.\n\n\n\n\n\n Except as provided herein, all terms and conditions of the document referenced in Item 9A or 10A, as heretofore changed, remains unchanged and in full force and effect.\n\n 15A. NAME AND TITLE OF SIGNER     (Type or print)                                                    16A. NAME AND TITLE OF CONTRACTING OFFICER     (Type or print)\n                        ",
+              "evidence_id": "ev_782d855017246272d99a0dc75a52903b",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "cancel",
+            "source": {
+              "file": "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+              "location": "Page 1, segment 1",
+              "quote": "NT/MODIFICATION (Organized by UCF section headings, including solicitation/contract subject matter where feasible.)\n\nThis amendment to RFQ solicitation 36C2562601283 - BCMA Barcode Scanners serves to cancel the solicitation in its entirety.\n\nExcept as provided herein, all terms and conditions of the document referenced in Item 9A or 10A, as heretofore changed, remains unchanged and in full force and effect.\n\n15A. NAME AND TITLE OF SIGNER (Type or print) 16A. NAME AND TITLE OF CONTRACTING OFFICER (Type or print)\nSteven A. Berkeley\nContracting Officer\n\n15B. CONTRACTOR/OFFEROR 15C. DATE SIGNED 16B. UNI",
+              "evidence_id": "ev_74665d3cab7370fda75b4ddc665588f8",
+              "extraction_method": "ocr",
+              "requires_review": true
+            }
+          },
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "canceled",
+            "source": {
+              "file": "36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+              "location": "Page 18",
+              "quote": "y the Contracting Officer, for purposes of\nascertaining compliance with this clause;\n\n   (3) In the event of the Contractor's or a subcontractor's noncompliance with this clause, this\ncontract may be canceled, terminated, or suspended in whole or in part, and the Contractor or\nsubcontractor may be declared ineligible for further Government contracts;\n\n   (4) The Contractor will report any subcontractor's known or reasonably knowable conduct that\nmay violate this clause to the Contracting Officer and take any appropriate remedial actions\ndirected by the Contracting Officer; and\n\n   (5) The Contractor w",
+              "evidence_id": "ev_e48cfac2ff98253d2e1aded65d3651d4",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "Cancellation",
+            "source": {
+              "file": "36C25626Q1283/notice.json",
+              "location": "/title",
+              "quote": "6515--BCMA Barcode Scanners  Cancellation Amendment  See attached/Within for details.",
+              "evidence_id": "ev_f1403869b872e122152972b56e8f3047",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "Cancellation",
+            "source": {
+              "file": "36C25626Q1283/notice.json",
+              "location": "/attachments/0/name",
+              "quote": "Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+              "evidence_id": "ev_8f8157141f80c4f9bc0b50331457dc39",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          }
+        ],
+        "amendment": [
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+              "location": "Table 1, Row 1",
+              "quote": "SUBJECT* | BCMA Barcode Scanners Cancellation Amendment See attached/Within for details. ",
+              "evidence_id": "ev_a7f05d8105ddfa437ff39f1b66b74b51",
+              "extraction_method": "table",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+              "location": "Paragraph 9",
+              "quote": "See within/attached for amendment details. ",
+              "evidence_id": "ev_b144dd1efae98465c0a643c99779d299",
+              "extraction_method": "paragraph",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+              "location": "Paragraph 10",
+              "quote": "See attached document: Amendment 36C25626Q1283 0001 - RFQ Cancellation.",
+              "evidence_id": "ev_cd529af295fe69aee87c8f0957b75375",
+              "extraction_method": "paragraph",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+              "location": "Section 1, Header, Paragraph 1",
+              "quote": "Amendment to a Previous Combined Solicitation",
+              "evidence_id": "ev_2db9d310898c5720c8b72b1df103f4ef",
+              "extraction_method": "paragraph",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+              "location": "Section 1, Footer, Table 1, Row 1",
+              "quote": " | Amendment to a Previous Combined Solicitation",
+              "evidence_id": "ev_4c9e8f686b4266f3d329fb4a3b6f808c",
+              "extraction_method": "table",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+              "location": "Section 1, First Page Header, Paragraph 1",
+              "quote": "Amendment to a Previous Combined Solicitation",
+              "evidence_id": "ev_1cb559b90019e5e5e634daba866d237e",
+              "extraction_method": "paragraph",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/36C25626Q1283 0001_1.docx",
+              "location": "Section 1, First Page Footer, Table 1, Row 1",
+              "quote": "*= Required Field | Amendment to a Previous Combined Solicitation",
+              "evidence_id": "ev_012cfa4cf0b1bf0bbdd949b9b9724f57",
+              "extraction_method": "table",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "AMENDMENT",
+            "source": {
+              "file": "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+              "location": "Page 1, segment 1",
+              "quote": "AMENDMENT OF SOLICITATION/MODIFICATION OF CONTRACT     BPAN/ANO.                                 1.N/ACONTRACT ID CODE          PAGE1   OF  PAGES1\n\n 2. AMENDMENT/MODIFICATION NUMBER                                    3. EFFECTIVE DATE                   4. REQUISITION/PURCHASE REQ. NUMBER                                  5. PROJECT NUMBER (if applicable)\n                                                     ",
+              "evidence_id": "ev_ca365392661b91ed847c34aeb18b2383",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "AMENDMENT",
+            "source": {
+              "file": "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+              "location": "Page 1, segment 2",
+              "quote": "type of modification and authority)\n\n\nE. IMPORTANT:   Contractor   X   is not,        is required to sign this document and return ___________0      copies to the issuing office.\n\n 14. DESCRIPTION OF AMENDMENT/MODIFICATION    (Organized by UCF section headings, including solicitation/contract subject matter where feasible.)\n\n\n\n\n\nThis amendment to RFQ solicitation 36C25626Q1283 – BCMA Barcode Scanners serves to cancel the solicitation in its entirety.\n\n\n\n\n\n Except as provided herein, all terms and conditions of the document referenced in Item 9A or 10A, as heretofore changed, remains unchanged and in fu",
+              "evidence_id": "ev_782d855017246272d99a0dc75a52903b",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "AMENDMENT",
+            "source": {
+              "file": "36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+              "location": "Page 1, segment 1",
+              "quote": "AMENDMENT OF SOLICITATION/MODIFICATION OF CONTRACT | 2 “° 1 CONTRACT ID CODE PAGE i maces\n\nN/A N/A\n2. AMENDMENT/MODIFICATION NUMBER 3. EFFECTIVE DATE 4. REQUISITION/PURCHASE REQ. NUMBER 5. PROJECT NUMBER (if applicable)\nNone\n0001 08-27-2026 N/A\n6. ISSUED BY CODE |36C256 7. ADMINISTERED BY _ (|f other than Item 6) CODE | 36C256\nDepartment of Veterans Affairs Department of Veterans Affairs\nNetwork Contractin",
+              "evidence_id": "ev_74665d3cab7370fda75b4ddc665588f8",
+              "extraction_method": "ocr",
+              "requires_review": true
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/Attachment D.1  BAA.pdf",
+              "location": "Page 4",
+              "quote": "e information for Covered Entity to respond to an Individual’s\nrequest for access to PHI about him/her.\n\n   (2) Make available information for Covered Entity to respond to an Individual’s\nrequest for amendment of PHI about him/her and, as determined by and under the\ndirection of Covered Entity, incorporate any amendment to the PHI.\n\n   (3) Make available PHI for Covered Entity to respond to an Individual’s request for an\naccounting of Disclosures of PHI about him/her.\n\n J. Business Associate may not take any action concerning an individual’s request for\naccess, amendment, or accounting other than as in",
+              "evidence_id": "ev_f5aabe3d474b43a524258fd88e67d90d",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/Attachment D.1  BAA.pdf",
+              "location": "Page 5",
+              "quote": "tion to use or disclose PHI, if such change or revocation may limit Business\nAssociate’s Use and Disclosure of PHI or otherwise affect its ability to perform its\nobligations under this Agreement.\n\n5. Amendment. Business Associate and Covered Entity will take such action as is\nnecessary to amend this Agreement for Covered Entity to comply with the requirements\nof the HIPAA Rules or other applicable law.\n\n6. Termination.\n\n A. Automatic Termination. This Agreement will automatically terminate upon\ncompletion of Business Associate’s duties under all underlying Agreements or by\ntermination of such underlyin",
+              "evidence_id": "ev_81acc035ee469dfa505d62dd1fcd06fc",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "AMENDMENT",
+            "source": {
+              "file": "36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+              "location": "Page 2",
+              "quote": "use 852.232-72 Electronic Submission of Payment\nRequests.\n\n 5.ACKNOWLEDGMENT OF AMENDMENTS: The offeror acknowledges receipt of\namendments to the Solicitation numbered and dated as follows:\n\n         AMENDMENT NO                        DATE\n\n\n\n\n\n                                                                           Page 2 of 38",
+              "evidence_id": "ev_bf75aa3a55c797e10a2fb5ae03fc133b",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+              "location": "Page 26",
+              "quote": "hat are not in SAM,\nwhich are effective and apply to the solicitation and resulting contract.\n\n   (4) A FASCSA order issued after the date of solicitation applies to this contract only if added\nby an amendment to the solicitation or modification to the contract (see FAR 40.204-1(c)).\n\n (f)Reasonable inquiry. The contractor shall conduct a reasonable inquiry to determine if there\nare any prohibited products or services. The inquiry will look at any information in the entity’s\npossession but does not need to include an internal or third-party audit.\n\n (g) Removal of prohibited products and services. For ",
+              "evidence_id": "ev_c83ca15239f9c934751a42241063354a",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+              "location": "Page 32, segment 1",
+              "quote": " 2026, at 2pm CT. All inquiries about this solicitation must be sent to the\n    Contracting Officer email at steven.berkeley@va.gov. All responses to questions will be\n    incorporated into a written amendment to this solicitation.\n\n3.  Period of Acceptance of Offers: The Offeror agrees to hold prices in its offer firm for a\n    period of Thirty (30) calendar days from the date specified for the receipt of offers.\n\n4.  Electronic Quote: Offerors shall submit their scanned documents electronically via email to\n   steven.berkeley@va.gov. Faxed quotes will NOT be accepted. All submitted documents\n   must ",
+              "evidence_id": "ev_39828622ecaea99fa30583f73b6d8993",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+              "location": "Page 33",
+              "quote": "g excluded from further consideration:\n\n    a.  Complete B.1 Contract Administration Data, Contractor information.\n    b.  Complete Section B number 5 Acknowledgement of Amendments and sign all\n      Amendment(s) to the solicitation, if applicable.\n    c.  Complete B.4 Price/Cost Schedule\n    d.  Complete Attachment D.1 BAA (An offeror who already has a BAA in place with the\n     VA nationally can submit that document to satisfy this requirement.)\n    e.  Submit proof of authorization as a reseller directly from the Original Equipment\n       Manufacturer (OEM). Third-party documentation will not be acc",
+              "evidence_id": "ev_9a2e5e2224be390b6638bfd865038e93",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+              "location": "Page 35",
+              "quote": "n SAM but\nare effective and apply to the solicitation and resultant contract (see FAR 40.204-1(c)(2)).\n\n      (iii) FASCSA orders issued after the date of solicitation do not apply unless added by an\namendment to the solicitation.\n\n (c) Covered telecommunications equipment or services representations. By submission of its\noffer, the Offeror represents that, after conducting a reasonable inquiry (that looks at any\ninformation in the Offeror’s possession but does not need to include an internal or third-party\naudit)—\n\n   (1) It will not provide covered telecommunications equipment or services to the Gove",
+              "evidence_id": "ev_d4b2fb8d83e97a053e5a281d1c9eff50",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "36C25626Q1283/notice.json",
+              "location": "/title",
+              "quote": "6515--BCMA Barcode Scanners  Cancellation Amendment  See attached/Within for details.",
+              "evidence_id": "ev_f1403869b872e122152972b56e8f3047",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "36C25626Q1283/notice.json",
+              "location": "/description",
+              "quote": "See within/attached for amendment details.",
+              "evidence_id": "ev_c873033e6cc22c569818a4c91959687d",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "36C25626Q1283/notice.json",
+              "location": "/attachments/0/name",
+              "quote": "Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+              "evidence_id": "ev_8f8157141f80c4f9bc0b50331457dc39",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          }
+        ],
+        "deadline_change": [],
+        "naics_change": [],
+        "replacement_document": [],
+        "sources_sought": [
+          {
+            "category": "sources_sought",
+            "status": "candidate",
+            "matched_text": "Sources Sought",
+            "source": {
+              "file": "36C25626Q1283/attachments/Brand Name Justification.pdf",
+              "location": "Page 1",
+              "quote": "er SAT).\n\n. Description of market research conducted and results or statement why it was not\n\nconducted: MEDVAMC is requesting a one-time purchase of 185 BCMA scanners for use\nwithin the facility.\n\nA Sources Sought notice was posted to sam.gov on July 9, 2026, with a response deadline\nof July 14, 2026. The notice remains active until July 24, 2026, before it is archived. The\nintent of the RFI was to 1) Determine the availability of sources who could provide the exact\nbrand name for the required BCMA scanners and 2) Determine the availability of sources\nwho could provide item determined to be equivalent BCMA",
+              "evidence_id": "ev_7c7debaa1bf6ec9af6cc14b16e33de6f",
+              "extraction_method": "ocr",
+              "requires_review": true
+            }
+          },
+          {
+            "category": "sources_sought",
+            "status": "candidate",
+            "matched_text": "Sources Sought",
+            "source": {
+              "file": "36C25626Q1283/attachments/Brand Name Justification.pdf",
+              "location": "Page 1, supplementary table OCR",
+              "quote": "er SAT).\n\n5. Description of market research conducted and results or statement why it was not\nconducted: MEDVAMC is requesting a one-time purchase of 185 BCMA scanners for use\nwithin the facility.\n\nA Sources Sought notice was posted to sam.gov on July 9, 2026, with a response deadline\nof July 14, 2026. The notice remains active until July 24, 2026, before it is archived. The\nintent of the RFI was to 1) Determine the availability of sources who could provide the exact\nbrand name for the required BCMA scanners and 2) Determine the availability of sources\nwho could provide item determined to be equivalent BCMA",
+              "evidence_id": "ev_b7f502e981acdce449872d7a724401bf",
+              "extraction_method": "ocr",
+              "requires_review": true
+            }
+          }
+        ]
+      },
+      "limitations": "Pattern-based discovery identifies candidate evidence only. It does not establish cancellation, amendment precedence or current requirements."
+    },
+    {
+      "solicitation_id": "36C26226Q1184",
+      "inspected_sources": [
+        "36C26226Q1184/attachments/36C26226Q1184.docx",
+        "36C26226Q1184/attachments/Announcment Info Teleradiology Interpretation Services.pdf",
+        "36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+        "36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+        "36C26226Q1184/notice.json"
+      ],
+      "scanned_blocks": 220,
+      "candidate_counts": {
+        "cancellation": 1,
+        "amendment": 2,
+        "deadline_change": 0,
+        "naics_change": 0,
+        "replacement_document": 0,
+        "sources_sought": 6
+      },
+      "findings": {
+        "cancellation": [
+          {
+            "category": "cancellation",
+            "status": "candidate",
+            "matched_text": "cancelled",
+            "source": {
+              "file": "36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+              "location": "Page 11",
+              "quote": "           Christmas Day                    December 25\n\n3.4.  Continuity of services under contact:\n\n      3.4.1.  Unless a state of emergency has been declared or clinics are otherwise\n             cancelled by the VISN 22 Healthcare System the Contractor shall provide\n             the services specified under this contract.\n\n      3.4.2.  Contractor is responsible for providing qualified personnel to read films.\n          The VA must be informed at least fifteen (15) calendar days in advance if\n             there will be a significant change in contractor’s ability to perform to allow\n             f",
+              "evidence_id": "ev_2b27950b498da79ef689b58c8cc1b844",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ],
+        "amendment": [
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+              "location": "Page 2",
+              "quote": "HA Handbook 1100.17: National Practitioner Data Bank (NPDB) Reports\n      1.6.14. VHA Handbook 1400.04: Supervision of Associated Health Trainees:\n      1.6.15. Privacy Act of 1974 (5 U.S.C. 552a) as amended:\n            http://www.justice.gov/oip/foia_updates/Vol_XVII_4/page2.htm\n1.7.  Acronyms/Definitions: Terms used in this contract shall be interpreted as follows\n     unless the context expressly requires a different construction and/or interpretation.\n     In case of a conflict in language between the Definitions and other sections of this\n      contract, the language in this section shall gover",
+              "evidence_id": "ev_729afb8c90b8ecf9c8b6cc4805b5baa1",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amended",
+            "source": {
+              "file": "36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+              "location": "Page 7, segment 1",
+              "quote": "        2.1.9.1. The Contractor certifies that the Contractor shall comply with any\n              and all legal provisions contained in the Immigration and\n                Nationality Act of 1952, As Amended; its related laws and\n                 regulations that are enforced by Homeland Security, Immigration\n              and Customs Enforcement and the U.S Department of Labor as\n                these may relate to non-immigrant foreign nationals working under\n                 contract or subcontract for the Contractor while providing services\n                 to Department of Veterans Affairs patie",
+              "evidence_id": "ev_c5ff73442bd3efb2296a8b0b3b7d3322",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ],
+        "deadline_change": [],
+        "naics_change": [],
+        "replacement_document": [],
+        "sources_sought": [
+          {
+            "category": "sources_sought",
+            "status": "candidate",
+            "matched_text": "Sources Sought",
+            "source": {
+              "file": "36C26226Q1184/attachments/36C26226Q1184.docx",
+              "location": "Section 2, Header, Paragraph 1",
+              "quote": "Sources Sought Notice",
+              "evidence_id": "ev_3ae77b3b14152babc418e7f7fff3b7c2",
+              "extraction_method": "paragraph",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "sources_sought",
+            "status": "candidate",
+            "matched_text": "Sources Sought",
+            "source": {
+              "file": "36C26226Q1184/attachments/36C26226Q1184.docx",
+              "location": "Section 2, Footer, Table 1, Row 1",
+              "quote": " | Sources Sought Notice",
+              "evidence_id": "ev_0ea3e80c81921e701a2899c66ac02355",
+              "extraction_method": "table",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "sources_sought",
+            "status": "candidate",
+            "matched_text": "Sources Sought",
+            "source": {
+              "file": "36C26226Q1184/attachments/36C26226Q1184.docx",
+              "location": "Section 2, First Page Header, Paragraph 1",
+              "quote": "Sources Sought Notice",
+              "evidence_id": "ev_79062120798e3241b319a162e9a3d8cb",
+              "extraction_method": "paragraph",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "sources_sought",
+            "status": "candidate",
+            "matched_text": "Sources Sought",
+            "source": {
+              "file": "36C26226Q1184/attachments/36C26226Q1184.docx",
+              "location": "Section 2, First Page Footer, Table 1, Row 1",
+              "quote": "*= Required Field | Sources Sought Notice",
+              "evidence_id": "ev_c25084dc6c1c1669039ffb96484ccd67",
+              "extraction_method": "table",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "sources_sought",
+            "status": "candidate",
+            "matched_text": "SOURCES SOUGHT",
+            "source": {
+              "file": "36C26226Q1184/attachments/Announcment Info Teleradiology Interpretation Services.pdf",
+              "location": "Page 1",
+              "quote": " submission.\nThe attached Draft Cost Worksheet outlines the estimated annual amounts and types of\ninterpretations that are needed. Please include your estimated costs with your submission.\n\nThis is a SOURCES SOUGHT ANNOUNCEMENT ONLY.  It is neither a solicitation\nannouncement nor a request for proposals or quotes and does not obligate the Government to\naward a contract. Requests for a solicitation will not receive a response. Responses to this\nsources sought must be in writing. The purpose of this sources sought announcement is for\nmarket research to make appropriate acquisition decisions and to gain knowle",
+              "evidence_id": "ev_da156782dc5b7e51598b993b6f92d691",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "sources_sought",
+            "status": "candidate",
+            "matched_text": "Sources Sought",
+            "source": {
+              "file": "36C26226Q1184/notice.json",
+              "location": "/notice_type",
+              "quote": "Sources Sought",
+              "evidence_id": "ev_44ef4a46976b7ae0a596d1354554aa02",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          }
+        ]
+      },
+      "limitations": "Pattern-based discovery identifies candidate evidence only. It does not establish cancellation, amendment precedence or current requirements."
+    },
+    {
+      "solicitation_id": "70Z02326Q72130001",
+      "inspected_sources": [
+        "70Z02326Q72130001/attachments/Pricing Worksheet.xlsx",
+        "70Z02326Q72130001/attachments/Questions for RFQ 70Z02326Q72110005.xlsx",
+        "70Z02326Q72130001/attachments/Statement of Requirements.docx",
+        "70Z02326Q72130001/attachments/final Combined Synopsis Solicitation.pdf",
+        "70Z02326Q72130001/notice.json"
+      ],
+      "scanned_blocks": 179,
+      "candidate_counts": {
+        "cancellation": 0,
+        "amendment": 4,
+        "deadline_change": 0,
+        "naics_change": 0,
+        "replacement_document": 0,
+        "sources_sought": 0
+      },
+      "findings": {
+        "cancellation": [],
+        "amendment": [
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amended",
+            "source": {
+              "file": "70Z02326Q72130001/attachments/final Combined Synopsis Solicitation.pdf",
+              "location": "Page 3",
+              "quote": "0032\nMail Stop: 7331\n\nFOB point: Destination\n\nFAR Provision 52.212-1\n\nFAR provision 52.212-1, Instructions to Offerors, Commercial Products and Commercial\nServices, applies to this acquisition and is amended to supplement the provision with the following\nterms and conditions.\n\nQuote Content and Submission Instructions\n\nQuotes shall be divided into two separate, independent volumes and organized as follows:\n\nVolume I: Technical Capability\n\nVolume I shall be submitted in PDF format using 12-point font. The page length of Volume I shall be\nlimited to four (4) pages, inclusive of assumptions.\n\nVolume I s",
+              "evidence_id": "ev_9ba06ea6bee1e74f928a53205a321a15",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "70Z02326Q72130001/attachments/final Combined Synopsis Solicitation.pdf",
+              "location": "Page 4",
+              "quote": ":\n\nKiya Young\nContract Specialist\nEmail: Kiya.A.Young@uscg.mil\n\nWendy L. Paulo\nContracting Officer\nEmail: wendy.L.paulo@uscg.mil\nPhone: 571-608-9799\n\nThe Government may post responses to questions by amendment, if determined necessary.\n\n\nQuote Submission\n\nOfferors shall submit two separate volumes via email to the Contract Specialist, Kiya Young,\nat Kiya.A.Young@uscg.mil, and the Contracting Officer, Wendy L. Paulo,\nat wendy.L.paulo@uscg.mil, no later than September 11, 2026.\n\nAll submissions shall reference the Offeror’s company name and RFQ\nnumber 70Z02326Q72110005 in the email subject line.\n\nThe dat",
+              "evidence_id": "ev_ec0cfdb8a0d915f00b8a8786ac49372b",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "70Z02326Q72130001/notice.json",
+              "location": "/description, segment 1",
+              "quote": "Amemdment 1:  Amendment 0001 is issued to provide the Government’s responses to vendor questions received for RFQ No. 70Z02326Q72110005, clarify the controlling RFQ number for quotation submissions, and clarify that offerors may correct formulas in Attachment 2, Pricing Schedule. All other terms and conditions remain unchanged.\n\nThis is a combined synopsis/solicitation for commercial products or commercial services prep",
+              "evidence_id": "ev_34b28043fe2d3d4aabf0f486fb1f24ee",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "70Z02326Q72130001/notice.json",
+              "location": "/description, segment 2",
+              "quote": "ya Young\n\nContract Specialist\n\nEmail: Kiya.A.Young@uscg.mil\n\nWendy L. Paulo\n\nContracting Officer\n\nEmail: wendy.L.paulo@uscg.mil\n\nPhone: 571-608-9799\n\nThe Government may post responses to questions by amendment, if determined necessary",
+              "evidence_id": "ev_889f074c40b8f97cfe640ee87e00e57b",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          }
+        ],
+        "deadline_change": [],
+        "naics_change": [],
+        "replacement_document": [],
+        "sources_sought": []
+      },
+      "limitations": "Pattern-based discovery identifies candidate evidence only. It does not establish cancellation, amendment precedence or current requirements."
+    },
+    {
+      "solicitation_id": "7571TE26Q00072",
+      "inspected_sources": [
+        "7571TE26Q00072/attachments/BOM.xlsx",
+        "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+        "7571TE26Q00072/attachments/SOW Cisco Network Hardware and Software.pdf",
+        "7571TE26Q00072/notice.json"
+      ],
+      "scanned_blocks": 132,
+      "candidate_counts": {
+        "cancellation": 0,
+        "amendment": 0,
+        "deadline_change": 0,
+        "naics_change": 0,
+        "replacement_document": 0,
+        "sources_sought": 1
+      },
+      "findings": {
+        "cancellation": [],
+        "amendment": [],
+        "deadline_change": [],
+        "naics_change": [],
+        "replacement_document": [],
+        "sources_sought": [
+          {
+            "category": "sources_sought",
+            "status": "candidate",
+            "matched_text": "Sources Sought",
+            "source": {
+              "file": "7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+              "location": "Page 3, segment 2",
+              "quote": "ion resulting from this solicitation will be from such a\nconcern. As required by HHSAR § 352.226-7(b), offerors shall include a completed Indian Economic Enterprise\nRepresentation form in response to Sources Sought Notices, Request for Information (RFI) and as part of the\nproposal submission. The Indian Economic Enterprise Representation form, available on the IHS DAP public\nwebsite ( www.IHS.gov/DAP ), shall be included in synopses, presolicitation notices, and solicitations for the\nacquisitions under the Buy Indian Act. Offers received from enterprises that are not both Indian Economic\nEnterprises and sma",
+              "evidence_id": "ev_ee6db54696d6d039ebb453a05252b11f",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          }
+        ]
+      },
+      "limitations": "Pattern-based discovery identifies candidate evidence only. It does not establish cancellation, amendment precedence or current requirements."
+    },
+    {
+      "solicitation_id": "FA460026Q0077",
+      "inspected_sources": [
+        "FA460026Q0077/attachments/Attachment 01 - Statement of Need - 26 June 2026.pdf",
+        "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+        "FA460026Q0077/notice.json"
+      ],
+      "scanned_blocks": 78,
+      "candidate_counts": {
+        "cancellation": 0,
+        "amendment": 3,
+        "deadline_change": 2,
+        "naics_change": 1,
+        "replacement_document": 0,
+        "sources_sought": 0
+      },
+      "findings": {
+        "cancellation": [],
+        "amendment": [
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+              "location": "Page 1",
+              "quote": "rd.\n\nQUESTIONS DUE DATE AND TIME\n\nAll questions concerning this solicitation shall be sent in writing to the Contracting Office by 6\nAugust 2026, 11:00 AM. Answers to all questions will be posted via amendment to\nwww.sam.gov as soon as readily available.\n\nOFFER DUE DATE AND TIME\n\nAll offers must be submitted to the Contracting Office by 18 August 2026, 11:00 AM CDT.\n\nCONTRACTING OFFICE CONTACT INFORMATION\n\nAll information regarding this solicitation shall be sent by email to:\n\nContract Specialist – 1st Lt Joi Harvey, joi.harvey.2@us.af.mil\n\nContracting Officer – Tyler Imhoff, tyler.imhoff.1@us.af.mil",
+              "evidence_id": "ev_20f7a44598eaead36d5b5d7b90effde4",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "amendment",
+            "source": {
+              "file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+              "location": "Page 3",
+              "quote": "ment processes so\nthat offers cannot be received at the Government office designated for receipt of offers by the\nexact time specified in the solicitation, and urgent Government requirements preclude\namendment of the solicitation or other notice of an extension of the closing date, the time\nspecified for receipt of offers will be deemed to be extended to the same time of day specified in\nthe solicitation on the first work day on which normal Government processes resume.\n        (4) Offerors may withdraw their offers by written notice to the Government received at\nany time before award.\n\n(d) Contract aw",
+              "evidence_id": "ev_719ec86e48b8ac2efacd75e2f75d0cd4",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "amendment",
+            "status": "candidate",
+            "matched_text": "Amendment",
+            "source": {
+              "file": "FA460026Q0077/notice.json",
+              "location": "/description",
+              "quote": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026): The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule class waiver for this NAICS.\n\n---\n\nThis is a combined pres",
+              "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          }
+        ],
+        "deadline_change": [
+          {
+            "category": "deadline_change",
+            "status": "candidate",
+            "matched_text": "extension of the closing date",
+            "source": {
+              "file": "FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+              "location": "Page 3",
+              "quote": "the Government office designated for receipt of offers by the\nexact time specified in the solicitation, and urgent Government requirements preclude\namendment of the solicitation or other notice of an extension of the closing date, the time\nspecified for receipt of offers will be deemed to be extended to the same time of day specified in\nthe solicitation on the first work day on which normal Government processes resume.\n        (4) Offerors may withdraw their offers by written notice to the Government received at\nany time before award.\n\n(d) Contract award. The Government intends to evaluate offers and award a contract with",
+              "evidence_id": "ev_719ec86e48b8ac2efacd75e2f75d0cd4",
+              "extraction_method": "native_text",
+              "requires_review": false
+            }
+          },
+          {
+            "category": "deadline_change",
+            "status": "candidate",
+            "matched_text": "extend the solicitation due date",
+            "source": {
+              "file": "FA460026Q0077/notice.json",
+              "location": "/description",
+              "quote": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026): The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule class waiver for this NAICS.\n\n---\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with the format in Re",
+              "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          }
+        ],
+        "naics_change": [
+          {
+            "category": "naics_change",
+            "status": "candidate",
+            "matched_text": "update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule class waiver for this NAICS",
+            "source": {
+              "file": "FA460026Q0077/notice.json",
+              "location": "/description",
+              "quote": "tend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026): The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule class waiver for this NAICS.\n\n---\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with the format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart 12.202(b)(1), as supplemented with additional information included in the notice. This announcement constitutes the only solicitation; quotes are being requested, and a separate solicitation will not be issued.\n\nThe ",
+              "evidence_id": "ev_827f650355c90ff3e4892e706c75904d",
+              "extraction_method": "json_field",
+              "requires_review": false
+            }
+          }
+        ],
+        "replacement_document": [],
+        "sources_sought": []
+      },
+      "limitations": "Pattern-based discovery identifies candidate evidence only. It does not establish cancellation, amendment precedence or current requirements."
+    }
+  ]
+}

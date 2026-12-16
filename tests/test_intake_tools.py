@@ -318,8 +318,17 @@ def test_conflicting_values_preserved():
 
 def test_amendment_resolution_recorded():
 
-    first = make_block("/original", "334515")
-    second = make_block("/amended", "334511")
+    from qr.resolution import resolve_reviewed_amendment
+
+    first = make_block(
+        "/original",
+        "334515",
+    )
+
+    second = make_block(
+        "/amended",
+        "Amendment 0001 changes the NAICS code to 334511",
+    )
 
     recorder = FieldRecorder(
         FakeIndex([first, second]),
@@ -332,20 +341,28 @@ def test_amendment_resolution_recorded():
         [source_from_block(first)],
     )
 
-    result = recorder.record(
-        "naics_code",
-        "334511",
-        [
-            source_from_block(first),
-            source_from_block(second),
+    result = resolve_reviewed_amendment(
+        recorder=recorder,
+        name="naics_code",
+        value="334511",
+        sources=[
+            source_from_block(second, "334511"),
         ],
-        status="resolved_by_amendment",
-        reason="Later amendment supersedes original code",
+        amendment_source=source_from_block(second),
+        reason="Reviewed amendment explicitly changes the NAICS code.",
     )
 
     assert result.value == "334511"
     assert result.status == "resolved_by_amendment"
-    assert len(recorder.history) == 2
+    assert len(result.sources) == 3
+
+    assert recorder.history[-1]["resolution_method"] == (
+        "explicit_review"
+    )
+
+    assert recorder.history[-1]["previous"]["value"] == (
+        "334515"
+    )
 
 
 def test_complete_document_pagination():

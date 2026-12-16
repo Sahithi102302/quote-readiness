@@ -420,3 +420,171 @@ def test_missing_sources_prevent_complete_status():
     )
 
     assert result["status"] == "partial"
+
+# --------------------------------------------------
+# Phase 6.4: Resolution and readiness integration
+# --------------------------------------------------
+
+def test_resolution_discovery_in_output():
+
+    result = run_intake(
+        FakeIndex(),
+        None,
+        settings(),
+        "synthetic",
+        groups=[],
+        as_of="2026-08-10",
+    )
+
+    discovery = result["resolution_discovery"]
+
+    assert discovery["solicitation_id"] == "synthetic"
+
+    assert discovery["scanned_blocks"] == 1
+
+    assert discovery["inspected_sources"] == [
+        "notice.json"
+    ]
+
+    assert "explicit_cancellation" in (
+        discovery["candidate_counts"]
+    )
+
+    assert discovery["candidate_counts"][
+        "explicit_cancellation"
+    ] == 0
+
+
+def test_readiness_in_output():
+
+    result = run_intake(
+        FakeIndex(),
+        None,
+        settings(),
+        "synthetic",
+        groups=[],
+        as_of="2026-08-10",
+    )
+
+    readiness = result["readiness"]
+
+    assert readiness["as_of"] == "2026-08-10"
+
+    assert readiness["status"] == (
+        "review_required"
+    )
+
+    assert readiness["deadline_status"] == (
+        "unknown"
+    )
+
+    assert "response_deadline" in (
+        readiness["unresolved_fields"]
+    )
+
+
+def test_readiness_without_reference_date():
+
+    result = run_intake(
+        FakeIndex(),
+        None,
+        settings(),
+        "synthetic",
+        groups=[],
+    )
+
+    assert result["readiness"]["as_of"] is None
+
+    assert result["readiness"]["status"] == (
+        "review_required"
+    )
+
+
+def test_resolution_candidates_not_confirmed():
+
+    index = FakeIndex()
+
+    index.block = EvidenceBlock.create(
+        solicitation_id="synthetic",
+        source_file="synthetic/notice.json",
+        source_type="json",
+        location="/description",
+        text=(
+            "This amendment serves to cancel "
+            "the solicitation in its entirety."
+        ),
+        extraction_method="json_field",
+        metadata={
+            "json_pointer": "/description",
+            "value": (
+                "This amendment serves to cancel "
+                "the solicitation in its entirety."
+            ),
+        },
+    )
+
+    result = run_intake(
+        index,
+        None,
+        settings(),
+        "synthetic",
+        groups=[],
+        as_of="2026-08-10",
+    )
+
+    assert result["resolution_discovery"][
+        "candidate_counts"
+    ]["explicit_cancellation"] == 1
+
+    assert result["fields"]["notice_type"][
+        "status"
+    ] == "unverified"
+
+    assert result["readiness"]["status"] == (
+        "review_required"
+    )
+
+
+def test_resolution_saved_with_partial_output(tmp_path):
+
+    output = tmp_path / "intake.json"
+
+    result = run_intake(
+        FakeIndex(),
+        None,
+        settings(),
+        "synthetic",
+        groups=[],
+        as_of="2026-08-10",
+        output=output,
+    )
+
+    saved = json.loads(
+        output.read_text(encoding="utf-8")
+    )
+
+    assert saved["resolution_discovery"] == (
+        result["resolution_discovery"]
+    )
+
+    assert saved["readiness"] == (
+        result["readiness"]
+    )
+
+    assert saved["status"] == "partial"
+
+
+def test_invalid_reference_date_rejected():
+
+    import pytest
+
+    with pytest.raises(ValueError):
+
+        run_intake(
+            FakeIndex(),
+            None,
+            settings(),
+            "synthetic",
+            groups=[],
+            as_of="invalid-date",
+        )

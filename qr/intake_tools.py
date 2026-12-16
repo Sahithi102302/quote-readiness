@@ -117,6 +117,9 @@ class FieldRecorder:
     ):
         """Record a validated field and retain revision history."""
 
+        if status == "resolved_by_amendment":
+            raise ValueError("Use the reviewed amendment resolution function")
+
         value = validate_field_value(name, value)
 
         verified_sources = [
@@ -162,9 +165,28 @@ class FieldRecorder:
 
         previous = self.sheet.fields[name]
 
+        # Preserve unresolved conflicts and established values across later attempts.
+        from qr.resolution import merge_sources
+        if previous.status == "conflicting":
+            entry = FieldEntry(
+                value=None, status="conflicting",
+                sources=merge_sources(previous.sources, verified_sources),
+                reason=previous.reason,
+                inspected_sources=sorted(set(previous.inspected_sources + inspected_sources)),
+            )
+        elif previous.value is not None and value is None and status != "conflicting":
+            entry = previous.model_copy(deep=True)
+        elif previous.value is not None and previous.value == value:
+            entry.sources = merge_sources(previous.sources, verified_sources)
+            entry.inspected_sources = sorted(set(previous.inspected_sources + inspected_sources))
+            if previous.status in ("confirmed", "resolved_by_amendment"):
+                entry.status = previous.status
+                entry.reason = previous.reason
+
         # Do not silently replace an existing different value.
         if (
-            previous.value is not None
+            previous.status != "conflicting"
+            and previous.value is not None
             and value is not None
             and previous.value != value
             and status != "resolved_by_amendment"

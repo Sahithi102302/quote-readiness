@@ -225,3 +225,15 @@ recovery (348.141s) experiments. Recovery improved worksheet discovery
 but not tool progression. Repeated-call protection worked correctly.
 Incomplete results are retained without inventing missing values.
 Further model optimization was deferred to prioritize deliverables.
+
+### D014 — Conservative amendment resolution
+
+Preserve competing field evidence and prevent later null or repeated recordings from silently erasing existing findings. Amendment resolution requires explicit review, validated citations and a recorded rationale. Automatic semantic precedence and collection replacement remain limitations.
+
+### D015 — Resolution evidence discovery
+
+Use general procurement-language patterns to discover amendment, cancellation, deadline, NAICS, replacement document, controlling identifier, formula correction and Sources Sought candidates. The improved benchmark scanned all 1,432 indexed evidence blocks across eight solicitations in 0.985 seconds without model inference. Pattern matches are candidates, not verified controlling requirements.
+
+### D016 — Intake and readiness integration
+
+Integrate resolution discovery into structured intake, provide bounded candidate hints to the model, and retain discovery and readiness information in partial outputs. Readiness uses an explicit reference date and distinguishes candidate deadlines from confirmed deadlines. All 194 regression tests passed. Four real-data seed-only integration runs preserved expected discovery counts. Live model use of resolution hints and complete autonomous intake remain unvalidated.

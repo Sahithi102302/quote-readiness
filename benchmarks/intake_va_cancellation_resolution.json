@@ -1,0 +1,1045 @@
+{
+  "solicitation_id": "36C25626Q1283",
+  "status": "partial",
+  "as_of": "2026-08-10",
+  "model": "qwen3.5:4b",
+  "resolution_discovery": {
+    "solicitation_id": "36C25626Q1283",
+    "inspected_sources": [
+      "attachments/36C25626Q1283 0001_1.docx",
+      "attachments/36C25626Q1283_1.docx",
+      "attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+      "attachments/Attachment D.1  BAA.pdf",
+      "attachments/Brand Name Justification.pdf",
+      "attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+      "notice.json"
+    ],
+    "scanned_blocks": 169,
+    "candidate_counts": {
+      "cancellation": 7,
+      "explicit_cancellation": 2,
+      "amendment": 20,
+      "deadline_change": 0,
+      "naics_change": 0,
+      "replacement_document": 0,
+      "controlling_identifier": 0,
+      "formula_correction": 0,
+      "sources_sought": 2
+    },
+    "findings": {
+      "cancellation": [
+        {
+          "category": "cancellation",
+          "status": "candidate",
+          "matched_text": "Cancellation",
+          "source": {
+            "file": "attachments/36C25626Q1283 0001_1.docx",
+            "location": "Table 1, Row 1",
+            "quote": "SUBJECT* | BCMA Barcode Scanners Cancellation Amendment See attached/Within for details. ",
+            "evidence_id": "ev_a7f05d8105ddfa437ff39f1b66b74b51",
+            "extraction_method": "table",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "cancellation",
+          "status": "candidate",
+          "matched_text": "Cancellation",
+          "source": {
+            "file": "attachments/36C25626Q1283 0001_1.docx",
+            "location": "Paragraph 10",
+            "quote": "See attached document: Amendment 36C25626Q1283 0001 - RFQ Cancellation.",
+            "evidence_id": "ev_cd529af295fe69aee87c8f0957b75375",
+            "extraction_method": "paragraph",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "cancellation",
+          "status": "candidate",
+          "matched_text": "cancel",
+          "source": {
+            "file": "attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+            "location": "Page 1, segment 2",
+            "quote": "FICATION    (Organized by UCF section headings, including solicitation/contract subject matter where feasible.)\n\n\n\n\n\nThis amendment to RFQ solicitation 36C25626Q1283 – BCMA Barcode Scanners serves to cancel the solicitation in its entirety.\n\n\n\n\n\n Except as provided herein, all terms and conditions of the document referenced in Item 9A or 10A, as heretofore changed, remains unchanged and in full force and effect.\n\n 15A. NAME AND TITLE OF SIGNER     (Type or print)                                                    16A. NAME AND TITLE OF CONTRACTING OFFICER     (Type or print)\n                        ",
+            "evidence_id": "ev_782d855017246272d99a0dc75a52903b",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "cancellation",
+          "status": "candidate",
+          "matched_text": "cancel",
+          "source": {
+            "file": "attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+            "location": "Page 1, segment 1",
+            "quote": "NT/MODIFICATION (Organized by UCF section headings, including solicitation/contract subject matter where feasible.)\n\nThis amendment to RFQ solicitation 36C2562601283 - BCMA Barcode Scanners serves to cancel the solicitation in its entirety.\n\nExcept as provided herein, all terms and conditions of the document referenced in Item 9A or 10A, as heretofore changed, remains unchanged and in full force and effect.\n\n15A. NAME AND TITLE OF SIGNER (Type or print) 16A. NAME AND TITLE OF CONTRACTING OFFICER (Type or print)\nSteven A. Berkeley\nContracting Officer\n\n15B. CONTRACTOR/OFFEROR 15C. DATE SIGNED 16B. UNI",
+            "evidence_id": "ev_74665d3cab7370fda75b4ddc665588f8",
+            "extraction_method": "ocr",
+            "requires_review": true
+          }
+        },
+        {
+          "category": "cancellation",
+          "status": "candidate",
+          "matched_text": "canceled",
+          "source": {
+            "file": "attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+            "location": "Page 18",
+            "quote": "y the Contracting Officer, for purposes of\nascertaining compliance with this clause;\n\n   (3) In the event of the Contractor's or a subcontractor's noncompliance with this clause, this\ncontract may be canceled, terminated, or suspended in whole or in part, and the Contractor or\nsubcontractor may be declared ineligible for further Government contracts;\n\n   (4) The Contractor will report any subcontractor's known or reasonably knowable conduct that\nmay violate this clause to the Contracting Officer and take any appropriate remedial actions\ndirected by the Contracting Officer; and\n\n   (5) The Contractor w",
+            "evidence_id": "ev_e48cfac2ff98253d2e1aded65d3651d4",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "cancellation",
+          "status": "candidate",
+          "matched_text": "Cancellation",
+          "source": {
+            "file": "notice.json",
+            "location": "/title",
+            "quote": "6515--BCMA Barcode Scanners  Cancellation Amendment  See attached/Within for details.",
+            "evidence_id": "ev_f1403869b872e122152972b56e8f3047",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "cancellation",
+          "status": "candidate",
+          "matched_text": "Cancellation",
+          "source": {
+            "file": "notice.json",
+            "location": "/attachments/0/name",
+            "quote": "Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+            "evidence_id": "ev_8f8157141f80c4f9bc0b50331457dc39",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        }
+      ],
+      "explicit_cancellation": [
+        {
+          "category": "explicit_cancellation",
+          "status": "candidate",
+          "matched_text": "serves to cancel the solicitation",
+          "source": {
+            "file": "attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+            "location": "Page 1, segment 2",
+            "quote": "DMENT/MODIFICATION    (Organized by UCF section headings, including solicitation/contract subject matter where feasible.)\n\n\n\n\n\nThis amendment to RFQ solicitation 36C25626Q1283 – BCMA Barcode Scanners serves to cancel the solicitation in its entirety.\n\n\n\n\n\n Except as provided herein, all terms and conditions of the document referenced in Item 9A or 10A, as heretofore changed, remains unchanged and in full force and effect.\n\n 15A. NAME AND TITLE OF SIGNER     (Type or print)                                                    16A. NAME AND TITLE OF CONTRACTING OFFICER     (Type or print)\n                                         ",
+            "evidence_id": "ev_782d855017246272d99a0dc75a52903b",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "explicit_cancellation",
+          "status": "candidate",
+          "matched_text": "serves to cancel the solicitation",
+          "source": {
+            "file": "attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+            "location": "Page 1, segment 1",
+            "quote": "OF AMENDMENT/MODIFICATION (Organized by UCF section headings, including solicitation/contract subject matter where feasible.)\n\nThis amendment to RFQ solicitation 36C2562601283 - BCMA Barcode Scanners serves to cancel the solicitation in its entirety.\n\nExcept as provided herein, all terms and conditions of the document referenced in Item 9A or 10A, as heretofore changed, remains unchanged and in full force and effect.\n\n15A. NAME AND TITLE OF SIGNER (Type or print) 16A. NAME AND TITLE OF CONTRACTING OFFICER (Type or print)\nSteven A. Berkeley\nContracting Officer\n\n15B. CONTRACTOR/OFFEROR 15C. DATE SIGNED 16B. UNITED STATES OF AME",
+            "evidence_id": "ev_74665d3cab7370fda75b4ddc665588f8",
+            "extraction_method": "ocr",
+            "requires_review": true
+          }
+        }
+      ],
+      "amendment": [
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "Amendment",
+          "source": {
+            "file": "attachments/36C25626Q1283 0001_1.docx",
+            "location": "Table 1, Row 1",
+            "quote": "SUBJECT* | BCMA Barcode Scanners Cancellation Amendment See attached/Within for details. ",
+            "evidence_id": "ev_a7f05d8105ddfa437ff39f1b66b74b51",
+            "extraction_method": "table",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "amendment",
+          "source": {
+            "file": "attachments/36C25626Q1283 0001_1.docx",
+            "location": "Paragraph 9",
+            "quote": "See within/attached for amendment details. ",
+            "evidence_id": "ev_b144dd1efae98465c0a643c99779d299",
+            "extraction_method": "paragraph",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "Amendment",
+          "source": {
+            "file": "attachments/36C25626Q1283 0001_1.docx",
+            "location": "Paragraph 10",
+            "quote": "See attached document: Amendment 36C25626Q1283 0001 - RFQ Cancellation.",
+            "evidence_id": "ev_cd529af295fe69aee87c8f0957b75375",
+            "extraction_method": "paragraph",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "Amendment",
+          "source": {
+            "file": "attachments/36C25626Q1283 0001_1.docx",
+            "location": "Section 1, Header, Paragraph 1",
+            "quote": "Amendment to a Previous Combined Solicitation",
+            "evidence_id": "ev_2db9d310898c5720c8b72b1df103f4ef",
+            "extraction_method": "paragraph",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "Amendment",
+          "source": {
+            "file": "attachments/36C25626Q1283 0001_1.docx",
+            "location": "Section 1, Footer, Table 1, Row 1",
+            "quote": " | Amendment to a Previous Combined Solicitation",
+            "evidence_id": "ev_4c9e8f686b4266f3d329fb4a3b6f808c",
+            "extraction_method": "table",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "Amendment",
+          "source": {
+            "file": "attachments/36C25626Q1283 0001_1.docx",
+            "location": "Section 1, First Page Header, Paragraph 1",
+            "quote": "Amendment to a Previous Combined Solicitation",
+            "evidence_id": "ev_1cb559b90019e5e5e634daba866d237e",
+            "extraction_method": "paragraph",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "Amendment",
+          "source": {
+            "file": "attachments/36C25626Q1283 0001_1.docx",
+            "location": "Section 1, First Page Footer, Table 1, Row 1",
+            "quote": "*= Required Field | Amendment to a Previous Combined Solicitation",
+            "evidence_id": "ev_012cfa4cf0b1bf0bbdd949b9b9724f57",
+            "extraction_method": "table",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "AMENDMENT",
+          "source": {
+            "file": "attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+            "location": "Page 1, segment 1",
+            "quote": "AMENDMENT OF SOLICITATION/MODIFICATION OF CONTRACT     BPAN/ANO.                                 1.N/ACONTRACT ID CODE          PAGE1   OF  PAGES1\n\n 2. AMENDMENT/MODIFICATION NUMBER                                    3. EFFECTIVE DATE                   4. REQUISITION/PURCHASE REQ. NUMBER                                  5. PROJECT NUMBER (if applicable)\n                                                     ",
+            "evidence_id": "ev_ca365392661b91ed847c34aeb18b2383",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "AMENDMENT",
+          "source": {
+            "file": "attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+            "location": "Page 1, segment 2",
+            "quote": "type of modification and authority)\n\n\nE. IMPORTANT:   Contractor   X   is not,        is required to sign this document and return ___________0      copies to the issuing office.\n\n 14. DESCRIPTION OF AMENDMENT/MODIFICATION    (Organized by UCF section headings, including solicitation/contract subject matter where feasible.)\n\n\n\n\n\nThis amendment to RFQ solicitation 36C25626Q1283 – BCMA Barcode Scanners serves to cancel the solicitation in its entirety.\n\n\n\n\n\n Except as provided herein, all terms and conditions of the document referenced in Item 9A or 10A, as heretofore changed, remains unchanged and in fu",
+            "evidence_id": "ev_782d855017246272d99a0dc75a52903b",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "AMENDMENT",
+          "source": {
+            "file": "attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+            "location": "Page 1, segment 1",
+            "quote": "AMENDMENT OF SOLICITATION/MODIFICATION OF CONTRACT | 2 “° 1 CONTRACT ID CODE PAGE i maces\n\nN/A N/A\n2. AMENDMENT/MODIFICATION NUMBER 3. EFFECTIVE DATE 4. REQUISITION/PURCHASE REQ. NUMBER 5. PROJECT NUMBER (if applicable)\nNone\n0001 08-27-2026 N/A\n6. ISSUED BY CODE |36C256 7. ADMINISTERED BY _ (|f other than Item 6) CODE | 36C256\nDepartment of Veterans Affairs Department of Veterans Affairs\nNetwork Contractin",
+            "evidence_id": "ev_74665d3cab7370fda75b4ddc665588f8",
+            "extraction_method": "ocr",
+            "requires_review": true
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "amendment",
+          "source": {
+            "file": "attachments/Attachment D.1  BAA.pdf",
+            "location": "Page 4",
+            "quote": "e information for Covered Entity to respond to an Individual’s\nrequest for access to PHI about him/her.\n\n   (2) Make available information for Covered Entity to respond to an Individual’s\nrequest for amendment of PHI about him/her and, as determined by and under the\ndirection of Covered Entity, incorporate any amendment to the PHI.\n\n   (3) Make available PHI for Covered Entity to respond to an Individual’s request for an\naccounting of Disclosures of PHI about him/her.\n\n J. Business Associate may not take any action concerning an individual’s request for\naccess, amendment, or accounting other than as in",
+            "evidence_id": "ev_f5aabe3d474b43a524258fd88e67d90d",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "Amendment",
+          "source": {
+            "file": "attachments/Attachment D.1  BAA.pdf",
+            "location": "Page 5",
+            "quote": "tion to use or disclose PHI, if such change or revocation may limit Business\nAssociate’s Use and Disclosure of PHI or otherwise affect its ability to perform its\nobligations under this Agreement.\n\n5. Amendment. Business Associate and Covered Entity will take such action as is\nnecessary to amend this Agreement for Covered Entity to comply with the requirements\nof the HIPAA Rules or other applicable law.\n\n6. Termination.\n\n A. Automatic Termination. This Agreement will automatically terminate upon\ncompletion of Business Associate’s duties under all underlying Agreements or by\ntermination of such underlyin",
+            "evidence_id": "ev_81acc035ee469dfa505d62dd1fcd06fc",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "AMENDMENT",
+          "source": {
+            "file": "attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+            "location": "Page 2",
+            "quote": "use 852.232-72 Electronic Submission of Payment\nRequests.\n\n 5.ACKNOWLEDGMENT OF AMENDMENTS: The offeror acknowledges receipt of\namendments to the Solicitation numbered and dated as follows:\n\n         AMENDMENT NO                        DATE\n\n\n\n\n\n                                                                           Page 2 of 38",
+            "evidence_id": "ev_bf75aa3a55c797e10a2fb5ae03fc133b",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "amendment",
+          "source": {
+            "file": "attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+            "location": "Page 26",
+            "quote": "hat are not in SAM,\nwhich are effective and apply to the solicitation and resulting contract.\n\n   (4) A FASCSA order issued after the date of solicitation applies to this contract only if added\nby an amendment to the solicitation or modification to the contract (see FAR 40.204-1(c)).\n\n (f)Reasonable inquiry. The contractor shall conduct a reasonable inquiry to determine if there\nare any prohibited products or services. The inquiry will look at any information in the entity’s\npossession but does not need to include an internal or third-party audit.\n\n (g) Removal of prohibited products and services. For ",
+            "evidence_id": "ev_c83ca15239f9c934751a42241063354a",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "amendment",
+          "source": {
+            "file": "attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+            "location": "Page 32, segment 1",
+            "quote": " 2026, at 2pm CT. All inquiries about this solicitation must be sent to the\n    Contracting Officer email at steven.berkeley@va.gov. All responses to questions will be\n    incorporated into a written amendment to this solicitation.\n\n3.  Period of Acceptance of Offers: The Offeror agrees to hold prices in its offer firm for a\n    period of Thirty (30) calendar days from the date specified for the receipt of offers.\n\n4.  Electronic Quote: Offerors shall submit their scanned documents electronically via email to\n   steven.berkeley@va.gov. Faxed quotes will NOT be accepted. All submitted documents\n   must ",
+            "evidence_id": "ev_39828622ecaea99fa30583f73b6d8993",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "Amendment",
+          "source": {
+            "file": "attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+            "location": "Page 33",
+            "quote": "g excluded from further consideration:\n\n    a.  Complete B.1 Contract Administration Data, Contractor information.\n    b.  Complete Section B number 5 Acknowledgement of Amendments and sign all\n      Amendment(s) to the solicitation, if applicable.\n    c.  Complete B.4 Price/Cost Schedule\n    d.  Complete Attachment D.1 BAA (An offeror who already has a BAA in place with the\n     VA nationally can submit that document to satisfy this requirement.)\n    e.  Submit proof of authorization as a reseller directly from the Original Equipment\n       Manufacturer (OEM). Third-party documentation will not be acc",
+            "evidence_id": "ev_9a2e5e2224be390b6638bfd865038e93",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "amendment",
+          "source": {
+            "file": "attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+            "location": "Page 35",
+            "quote": "n SAM but\nare effective and apply to the solicitation and resultant contract (see FAR 40.204-1(c)(2)).\n\n      (iii) FASCSA orders issued after the date of solicitation do not apply unless added by an\namendment to the solicitation.\n\n (c) Covered telecommunications equipment or services representations. By submission of its\noffer, the Offeror represents that, after conducting a reasonable inquiry (that looks at any\ninformation in the Offeror’s possession but does not need to include an internal or third-party\naudit)—\n\n   (1) It will not provide covered telecommunications equipment or services to the Gove",
+            "evidence_id": "ev_d4b2fb8d83e97a053e5a281d1c9eff50",
+            "extraction_method": "native_text",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "Amendment",
+          "source": {
+            "file": "notice.json",
+            "location": "/title",
+            "quote": "6515--BCMA Barcode Scanners  Cancellation Amendment  See attached/Within for details.",
+            "evidence_id": "ev_f1403869b872e122152972b56e8f3047",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "amendment",
+          "source": {
+            "file": "notice.json",
+            "location": "/description",
+            "quote": "See within/attached for amendment details.",
+            "evidence_id": "ev_c873033e6cc22c569818a4c91959687d",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        },
+        {
+          "category": "amendment",
+          "status": "candidate",
+          "matched_text": "Amendment",
+          "source": {
+            "file": "notice.json",
+            "location": "/attachments/0/name",
+            "quote": "Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+            "evidence_id": "ev_8f8157141f80c4f9bc0b50331457dc39",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        }
+      ],
+      "deadline_change": [],
+      "naics_change": [],
+      "replacement_document": [],
+      "controlling_identifier": [],
+      "formula_correction": [],
+      "sources_sought": [
+        {
+          "category": "sources_sought",
+          "status": "candidate",
+          "matched_text": "Sources Sought",
+          "source": {
+            "file": "attachments/Brand Name Justification.pdf",
+            "location": "Page 1",
+            "quote": "er SAT).\n\n. Description of market research conducted and results or statement why it was not\n\nconducted: MEDVAMC is requesting a one-time purchase of 185 BCMA scanners for use\nwithin the facility.\n\nA Sources Sought notice was posted to sam.gov on July 9, 2026, with a response deadline\nof July 14, 2026. The notice remains active until July 24, 2026, before it is archived. The\nintent of the RFI was to 1) Determine the availability of sources who could provide the exact\nbrand name for the required BCMA scanners and 2) Determine the availability of sources\nwho could provide item determined to be equivalent BCMA",
+            "evidence_id": "ev_7c7debaa1bf6ec9af6cc14b16e33de6f",
+            "extraction_method": "ocr",
+            "requires_review": true
+          }
+        },
+        {
+          "category": "sources_sought",
+          "status": "candidate",
+          "matched_text": "Sources Sought",
+          "source": {
+            "file": "attachments/Brand Name Justification.pdf",
+            "location": "Page 1, supplementary table OCR",
+            "quote": "er SAT).\n\n5. Description of market research conducted and results or statement why it was not\nconducted: MEDVAMC is requesting a one-time purchase of 185 BCMA scanners for use\nwithin the facility.\n\nA Sources Sought notice was posted to sam.gov on July 9, 2026, with a response deadline\nof July 14, 2026. The notice remains active until July 24, 2026, before it is archived. The\nintent of the RFI was to 1) Determine the availability of sources who could provide the exact\nbrand name for the required BCMA scanners and 2) Determine the availability of sources\nwho could provide item determined to be equivalent BCMA",
+            "evidence_id": "ev_b7f502e981acdce449872d7a724401bf",
+            "extraction_method": "ocr",
+            "requires_review": true
+          }
+        }
+      ]
+    },
+    "limitations": "Pattern-based discovery identifies candidate evidence only. It does not establish cancellation, amendment precedence or current requirements."
+  },
+  "readiness": {
+    "status": "review_required",
+    "as_of": "2026-08-10",
+    "deadline_status": "candidate_future",
+    "conflicting_fields": [],
+    "unresolved_fields": [
+      "solicitation_number",
+      "title",
+      "notice_type",
+      "agency",
+      "office",
+      "contacts",
+      "issue_date",
+      "response_deadline",
+      "questions_deadline",
+      "set_aside",
+      "naics_code",
+      "size_standard",
+      "product_service_code",
+      "place_of_delivery",
+      "delivery_or_period_of_performance",
+      "contract_type",
+      "evaluation_basis",
+      "brand_requirement",
+      "submission_method",
+      "required_submission_documents",
+      "other_requirements",
+      "line_items",
+      "amendments",
+      "suitable_for_it_reseller"
+    ],
+    "notice_type_status": "unverified",
+    "reason": "Readiness is based on recorded fields; absence of cancellation evidence does not establish active status."
+  },
+  "fields": {
+    "solicitation_number": {
+      "value": "36C25626Q1283",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/solicitation_number",
+          "quote": "36C25626Q1283",
+          "evidence_id": "ev_c78974411a60fdfac9e32e1bb762156c",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "title": {
+      "value": "6515--BCMA Barcode Scanners  Cancellation Amendment  See attached/Within for details.",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/title",
+          "quote": "6515--BCMA Barcode Scanners  Cancellation Amendment  See attached/Within for details.",
+          "evidence_id": "ev_f1403869b872e122152972b56e8f3047",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "notice_type": {
+      "value": "Combined Synopsis/Solicitation",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/notice_type",
+          "quote": "Combined Synopsis/Solicitation",
+          "evidence_id": "ev_7c8e2cb9c5d6e84c1f770149e65dd4f8",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "agency": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "office": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "contacts": {
+      "value": [
+        {
+          "name": "Steven A. Berkeley",
+          "role": "primary",
+          "email": "Steven.berkeley@va.gov",
+          "phone": "Steven.berkeley@va.gov"
+        }
+      ],
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/fullName",
+          "quote": "Steven A. Berkeley",
+          "evidence_id": "ev_3b7435aee5c60f6d69bcdf4392e0c4c2",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/type",
+          "quote": "primary",
+          "evidence_id": "ev_fbdb5d193a2d890f06ce7f087360c131",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/email",
+          "quote": "Steven.berkeley@va.gov",
+          "evidence_id": "ev_d74453550cb81bfb057a20e532dc50b7",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/contacts/0/phone",
+          "quote": "Steven.berkeley@va.gov",
+          "evidence_id": "ev_03d4031984531b7d5673b1a867cc4577",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice contact candidates; submission instructions review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "issue_date": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "response_deadline": {
+      "value": {
+        "datetime": "2026-08-27T17:00:00-05:00",
+        "timezone": "America/Chicago"
+      },
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/response_deadline",
+          "quote": "2026-08-27T17:00:00-05:00",
+          "evidence_id": "ev_d5d4d66032a39dca78237da47f807316",
+          "extraction_method": "json_field",
+          "requires_review": false
+        },
+        {
+          "file": "notice.json",
+          "location": "/response_deadline_time_zone",
+          "quote": "America/Chicago",
+          "evidence_id": "ev_52551d82065ea06c3a5dfa6cc65f391e",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice deadline candidate; amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "questions_deadline": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "set_aside": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "naics_code": {
+      "value": "334111",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/naics/0",
+          "quote": "334111",
+          "evidence_id": "ev_0bafebdaba917453f552a0d68e076e39",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Notice NAICS candidate; amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "size_standard": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "product_service_code": {
+      "value": "6515",
+      "status": "unverified",
+      "sources": [
+        {
+          "file": "notice.json",
+          "location": "/product_service_code",
+          "quote": "6515",
+          "evidence_id": "ev_6b309a0acf5ba86541f75dd94be43e34",
+          "extraction_method": "json_field",
+          "requires_review": false
+        }
+      ],
+      "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+      "inspected_sources": [
+        "notice.json"
+      ]
+    },
+    "place_of_delivery": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "delivery_or_period_of_performance": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "contract_type": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "evaluation_basis": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "brand_requirement": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "submission_method": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "required_submission_documents": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "other_requirements": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "line_items": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "amendments": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    },
+    "suitable_for_it_reseller": {
+      "value": null,
+      "status": "unverified",
+      "sources": [],
+      "reason": "Field has not yet been investigated.",
+      "inspected_sources": []
+    }
+  },
+  "summary": {
+    "total_fields": 24,
+    "non_null_fields": 7,
+    "status_counts": {
+      "confirmed": 0,
+      "resolved_by_amendment": 0,
+      "conflicting": 0,
+      "not_found": 0,
+      "unverified": 24
+    },
+    "all_fields_investigated": false
+  },
+  "fields_without_sources": [
+    "agency",
+    "office",
+    "issue_date",
+    "questions_deadline",
+    "set_aside",
+    "size_standard",
+    "place_of_delivery",
+    "delivery_or_period_of_performance",
+    "contract_type",
+    "evaluation_basis",
+    "brand_requirement",
+    "submission_method",
+    "required_submission_documents",
+    "other_requirements",
+    "line_items",
+    "amendments",
+    "suitable_for_it_reseller"
+  ],
+  "groups": [],
+  "revision_history": [
+    {
+      "field": "solicitation_number",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "36C25626Q1283",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/solicitation_number",
+            "quote": "36C25626Q1283",
+            "evidence_id": "ev_c78974411a60fdfac9e32e1bb762156c",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "36C25626Q1283/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "title",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "6515--BCMA Barcode Scanners  Cancellation Amendment  See attached/Within for details.",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/title",
+            "quote": "6515--BCMA Barcode Scanners  Cancellation Amendment  See attached/Within for details.",
+            "evidence_id": "ev_f1403869b872e122152972b56e8f3047",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "36C25626Q1283/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "notice_type",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "Combined Synopsis/Solicitation",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/notice_type",
+            "quote": "Combined Synopsis/Solicitation",
+            "evidence_id": "ev_7c8e2cb9c5d6e84c1f770149e65dd4f8",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "36C25626Q1283/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "product_service_code",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "6515",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/product_service_code",
+            "quote": "6515",
+            "evidence_id": "ev_6b309a0acf5ba86541f75dd94be43e34",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Explicit notice metadata candidate; attachment and amendment review pending.",
+        "inspected_sources": [
+          "36C25626Q1283/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "naics_code",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": "334111",
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/naics/0",
+            "quote": "334111",
+            "evidence_id": "ev_0bafebdaba917453f552a0d68e076e39",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice NAICS candidate; amendment review pending.",
+        "inspected_sources": [
+          "36C25626Q1283/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "response_deadline",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": {
+          "datetime": "2026-08-27T17:00:00-05:00",
+          "timezone": "America/Chicago"
+        },
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/response_deadline",
+            "quote": "2026-08-27T17:00:00-05:00",
+            "evidence_id": "ev_d5d4d66032a39dca78237da47f807316",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/response_deadline_time_zone",
+            "quote": "America/Chicago",
+            "evidence_id": "ev_52551d82065ea06c3a5dfa6cc65f391e",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice deadline candidate; amendment review pending.",
+        "inspected_sources": [
+          "36C25626Q1283/notice.json"
+        ]
+      }
+    },
+    {
+      "field": "contacts",
+      "previous": {
+        "value": null,
+        "status": "unverified",
+        "sources": [],
+        "reason": "Field has not yet been investigated.",
+        "inspected_sources": []
+      },
+      "recorded": {
+        "value": [
+          {
+            "name": "Steven A. Berkeley",
+            "role": "primary",
+            "email": "Steven.berkeley@va.gov",
+            "phone": "Steven.berkeley@va.gov"
+          }
+        ],
+        "status": "unverified",
+        "sources": [
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/contacts/0/fullName",
+            "quote": "Steven A. Berkeley",
+            "evidence_id": "ev_3b7435aee5c60f6d69bcdf4392e0c4c2",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/contacts/0/type",
+            "quote": "primary",
+            "evidence_id": "ev_fbdb5d193a2d890f06ce7f087360c131",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/contacts/0/email",
+            "quote": "Steven.berkeley@va.gov",
+            "evidence_id": "ev_d74453550cb81bfb057a20e532dc50b7",
+            "extraction_method": "json_field",
+            "requires_review": false
+          },
+          {
+            "file": "36C25626Q1283/notice.json",
+            "location": "/contacts/0/phone",
+            "quote": "Steven.berkeley@va.gov",
+            "evidence_id": "ev_03d4031984531b7d5673b1a867cc4577",
+            "extraction_method": "json_field",
+            "requires_review": false
+          }
+        ],
+        "reason": "Notice contact candidates; submission instructions review pending.",
+        "inspected_sources": [
+          "36C25626Q1283/notice.json"
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": 0.157
+}
